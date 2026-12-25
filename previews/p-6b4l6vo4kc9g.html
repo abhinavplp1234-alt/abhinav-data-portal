@@ -1,559 +1,558 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Preview #AD-0689 — US B2B Agencies &amp; High-Intent Hiring Companies | Abhinav Data Systems</title>
+  <title>Preview #AD-8689 — US B2B Agencies &amp; High-Intent Hiring Companies | Abhinav Data Systems</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Geist', 'Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
   <style>
-    :root {
-      --bg: #000000;
-      --surface: #0A0A0A;
-      --border: rgba(255, 255, 255, 0.10);
-      --border-hover: rgba(255, 255, 255, 0.24);
-      --text: #FFFFFF;
-      --muted: #A1A1AA;
-      --dim: #71717A;
-      --ease: cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { background: var(--bg); }
-    body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.5;
-      -webkit-font-smoothing: antialiased;
-      padding-bottom: 92px;
+    html, body {
+      background-color: #000000;
+      color: #ffffff;
+      font-family: 'Geist', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       overflow-x: hidden;
+      padding-bottom: 84px;
+      -webkit-font-smoothing: antialiased;
     }
-    a { color: inherit; text-decoration: none; }
-    code, .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
-
-    .ambient-beam {
-      position: fixed; inset: 0 0 auto 0; height: 480px; pointer-events: none; z-index: 0;
-      background: radial-gradient(65% 58% at 50% -10%, rgba(255,255,255,0.10), transparent 72%);
+    .volumetric-ray {
+      background:
+        radial-gradient(64% 46% at 50% -6%, rgba(255,255,255,0.13), rgba(255,255,255,0.03) 48%, transparent 76%),
+        radial-gradient(42% 48% at 76% 12%, rgba(255,255,255,0.05), transparent 72%);
     }
-
-    .container { position: relative; z-index: 1; max-width: 1120px; margin: 0 auto; padding: 20px 18px 48px; }
-
-    .topbar {
-      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
-      gap: 12px; padding: 12px 18px; border: 1px solid var(--border);
-      background: rgba(10, 10, 10, 0.85); backdrop-filter: blur(14px);
-      border-radius: 14px; margin-bottom: 28px;
-    }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 0.92rem; letter-spacing: -0.015em; }
-    .brand-mark {
-      width: 26px; height: 26px; border-radius: 6px; background: #FFFFFF; color: #000000;
-      display: grid; place-items: center; font-size: 0.7rem; font-weight: 700; font-family: 'JetBrains Mono', monospace;
-    }
-    .order-pill {
-      display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
-      border: 1px solid var(--border); background: rgba(255,255,255,0.03);
-      padding: 5px 6px 5px 12px; border-radius: 999px; font-size: 0.8rem; color: var(--muted);
-    }
-    .order-pill strong { color: #FFFFFF; font-family: 'JetBrains Mono', monospace; }
-    .copy-btn {
-      background: #FFFFFF; color: #000000; border: none; border-radius: 999px;
-      padding: 5px 12px; font-size: 0.74rem; font-weight: 600; cursor: pointer;
-      transition: transform 0.2s var(--ease);
-    }
-    .copy-btn:hover { transform: translateY(-1px); }
-
-    .reveal {
-      opacity: 0; transform: translate3d(0, 18px, 0); filter: blur(6px);
-      transition: opacity 0.8s var(--ease), transform 0.8s var(--ease), filter 0.8s var(--ease);
-    }
-    .reveal.in-view { opacity: 1; transform: translate3d(0, 0, 0); filter: blur(0px); }
-    .delay-1 { transition-delay: 0.08s; }
-    .delay-2 { transition-delay: 0.16s; }
-
-    .hero { margin-bottom: 24px; }
-    .eyebrow {
-      font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--dim);
-      text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 10px;
-    }
-    h1 {
-      font-size: clamp(1.6rem, 3.6vw, 2.55rem); letter-spacing: -0.035em; font-weight: 600;
-      margin-bottom: 10px; line-height: 1.1;
-      background: linear-gradient(180deg, #FFFFFF 40%, #8E8E93 100%);
-      -webkit-background-clip: text; background-clip: text; color: transparent;
-    }
-    .meta-row {
-      display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
-      color: var(--muted); font-size: 0.88rem;
-    }
-    .timer-pill {
-      display: inline-flex; align-items: center; gap: 7px;
-      border: 1px solid rgba(255,255,255,0.22); background: rgba(255,255,255,0.04);
-      padding: 4px 12px; border-radius: 999px; font-size: 0.78rem; color: #FFFFFF;
-      font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums;
-    }
-
-    .table-wrap {
-      position: relative; border: 1px solid var(--border); border-radius: 16px;
-      overflow: hidden; background: var(--surface); margin-bottom: 24px;
-    }
-    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-    table { width: 100%; border-collapse: collapse; min-width: 720px; font-size: 0.84rem; }
-    th, td { padding: 12px 14px; border-bottom: 1px solid rgba(255,255,255,0.06); text-align: left; }
-    th {
-      background: #050505; color: var(--dim); font-family: 'JetBrains Mono', monospace;
-      font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 500;
-    }
-    td.num { color: var(--dim); font-family: 'JetBrains Mono', monospace; width: 46px; font-size: 0.76rem; }
-    td.company { color: #FFFFFF; font-weight: 500; }
-    td.email { color: #FFFFFF; font-family: 'JetBrains Mono', monospace; font-size: 0.79rem; }
-    td.muted { color: var(--muted); }
-    .link { color: #D4D4D8; border-bottom: 1px solid rgba(255,255,255,0.25); }
-    .link:hover { color: #FFFFFF; border-color: #FFFFFF; }
-
-    .masked-row td { color: rgba(255,255,255,0.3); user-select: none; }
-    .blur-cell { filter: blur(4.5px); font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; }
-
-    .vault-overlay {
-      padding: 26px 20px; text-align: center;
-      border-top: 1px solid var(--border);
-      background: linear-gradient(180deg, rgba(0,0,0,0.65), rgba(0,0,0,0.96));
-      backdrop-filter: blur(8px);
-    }
-    .vault-overlay strong { display: block; font-size: 0.98rem; font-weight: 600; margin-bottom: 6px; color: #FFFFFF; }
-    .vault-overlay p { font-size: 0.84rem; color: var(--muted); max-width: 620px; margin: 0 auto 16px; }
-
-    .note-box {
-      border: 1px solid var(--border); background: var(--surface); border-radius: 14px;
-      padding: 16px 18px; font-size: 0.86rem; color: var(--muted); margin-bottom: 24px;
-    }
-    .note-box strong { color: #FFFFFF; }
-
     .spotlight-card {
-      position: relative; background: var(--surface); border: 1px solid var(--border);
-      border-radius: 16px; padding: 24px; overflow: hidden;
-      transition: border-color 0.3s var(--ease), transform 0.3s var(--ease);
+      position: relative;
+      background: #09090b;
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      transition: border-color 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     }
     .spotlight-card::before {
-      content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0;
-      transition: opacity 0.35s var(--ease);
-      background: radial-gradient(400px circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,0.085), transparent 45%);
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,0.085), transparent 44%);
     }
-    .spotlight-card:hover { border-color: var(--border-hover); transform: translateY(-2px); }
+    .spotlight-card:hover { border-color: rgba(255, 255, 255, 0.24); }
     .spotlight-card:hover::before { opacity: 1; }
-    .spotlight-card > * { position: relative; z-index: 1; }
-
-    .pricing-grid {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 28px;
-    }
-    .tier { display: flex; flex-direction: column; justify-content: space-between; gap: 22px; }
-    .tier.featured {
-      border-color: rgba(255,255,255,0.28);
-      background: linear-gradient(180deg, rgba(255,255,255,0.05), var(--surface) 45%);
-    }
-    .tier-label {
-      font-family: 'JetBrains Mono', monospace; font-size: 0.72rem;
-      text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 10px;
-    }
-    .price { font-size: 2.2rem; font-weight: 600; letter-spacing: -0.04em; color: #FFFFFF; margin-bottom: 14px; }
-    .price span { font-size: 0.86rem; color: var(--muted); font-weight: 400; }
-    .tier ul { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.84rem; color: #D4D4D8; }
-    .tier li { display: flex; gap: 8px; }
-    .tier li::before { content: "—"; color: var(--dim); font-family: 'JetBrains Mono', monospace; }
-
-    .cta {
-      position: relative; display: inline-flex; align-items: center; justify-content: center;
-      padding: 11px 18px; border-radius: 999px; font-size: 0.86rem; font-weight: 600;
-      border: 1px solid var(--border); background: rgba(255,255,255,0.03); color: #FFFFFF;
-      overflow: hidden; transition: transform 0.2s var(--ease), border-color 0.2s var(--ease);
-    }
-    .cta:hover { transform: translateY(-1px); border-color: var(--border-hover); }
-    .cta.primary { background: #FFFFFF; color: #000000; border-color: #FFFFFF; }
-    .cta.primary::after {
+    .btn-shimmer { position: relative; overflow: hidden; }
+    .btn-shimmer::after {
       content: ""; position: absolute; inset: 0; pointer-events: none;
-      background: linear-gradient(110deg, transparent 22%, rgba(0,0,0,0.14) 48%, transparent 72%);
-      transform: translateX(-120%); animation: shimmer 4.6s var(--ease) infinite;
+      background: linear-gradient(110deg, transparent 22%, rgba(0,0,0,0.16) 48%, transparent 74%);
+      transform: translateX(-130%);
+      animation: shimmerSweep 4.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
     }
-    @keyframes shimmer {
-      0%, 62% { transform: translateX(-120%); }
-      100% { transform: translateX(120%); }
+    @keyframes shimmerSweep {
+      0%, 60% { transform: translateX(-130%); }
+      100% { transform: translateX(130%); }
     }
-
-    .footer-grid {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
-      border-top: 1px solid var(--border); padding-top: 24px; font-size: 0.83rem; color: var(--muted);
-    }
-    .footer-grid h4 { color: #FFFFFF; font-size: 0.9rem; font-weight: 600; margin-bottom: 8px; }
-    .footer-grid ul { list-style: none; display: flex; flex-direction: column; gap: 5px; }
-    .footer-grid a { color: #D4D4D8; border-bottom: 1px solid rgba(255,255,255,0.2); }
-
-    .sticky-mobile-bar {
-      position: fixed; left: 0; right: 0; bottom: 0; z-index: 99;
-      background: rgba(0,0,0,0.92); backdrop-filter: blur(14px);
-      border-top: 1px solid var(--border);
-      padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    }
-    .sticky-info { font-size: 0.78rem; color: var(--muted); }
-    .sticky-info strong { display: block; color: #FFFFFF; font-size: 0.86rem; font-family: 'JetBrains Mono', monospace; }
-
-    @media (max-width: 860px) {
-      .pricing-grid, .footer-grid { grid-template-columns: 1fr; }
+    .vault-stage { perspective: 1500px; }
+    .vault-frame-3d {
+      transform-style: preserve-3d;
+      will-change: transform;
+      box-shadow: 0 36px 110px -20px rgba(0,0,0,0.95), 0 0 70px -24px rgba(255,255,255,0.1);
     }
     @media (prefers-reduced-motion: reduce) {
-      .reveal { opacity: 1; transform: none; filter: none; transition: none; }
-      .cta.primary::after { animation: none; }
+      .btn-shimmer::after { animation: none; }
     }
   </style>
 </head>
-<body>
-  <div class="ambient-beam" aria-hidden="true"></div>
+<body class="bg-black text-white selection:bg-white selection:text-black">
+  <div id="scroll-progress" class="fixed top-0 left-0 right-0 h-[1.5px] bg-gradient-to-r from-zinc-600 via-white to-zinc-400 origin-left scale-x-0 z-[100] pointer-events-none"></div>
+  <canvas id="bg-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-70"></canvas>
+  <div class="volumetric-ray fixed inset-x-0 top-0 h-[620px] pointer-events-none z-0"></div>
 
-  <div class="container">
-    <div class="topbar">
-      <div class="brand">
-        <span class="brand-mark">AD</span>
+  <!-- Sticky Topbar -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-black/80 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-3">
+      <div class="flex items-center gap-2.5 text-sm font-semibold tracking-tight text-white">
+        <span class="grid h-7 w-7 place-items-center rounded-md bg-white font-mono text-[11px] font-bold text-black">AD</span>
         <span>Abhinav Data Systems</span>
       </div>
-      <div class="order-pill">
-        <span><strong>Order #<span id="orderIdText">AD-0689</span></strong></span>
-        <button class="copy-btn" type="button" onclick="copyOrderId()">Copy Order ID for Payment Note</button>
+      <div class="flex flex-wrap items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] py-1 pl-3.5 pr-1.5 text-xs">
+        <span class="font-mono text-white"><strong>Order #<span id="orderIdText">AD-8689</span></strong></span>
+        <button class="copy-btn inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1 font-sans text-[11px] font-semibold text-black transition hover:bg-zinc-200" type="button" onclick="copyOrderId()">
+          <i data-lucide="copy" class="h-3 w-3"></i>
+          <span>Copy Order ID for Payment Note</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10 mx-auto max-w-6xl px-5 pt-12 pb-16">
+    <!-- Hero -->
+    <div class="mb-10">
+      <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 font-mono text-[11px] text-zinc-300">
+        <i data-lucide="shield-check" class="h-3.5 w-3.5 text-white"></i>
+        <span>PRIVATE CLIENT PREVIEW &middot; 100% PUBLIC US B2B</span>
+      </div>
+      <h1 class="mt-5 text-4xl font-semibold tracking-[-0.04em] leading-[1.06] sm:text-5xl lg:text-6xl bg-gradient-to-b from-white via-white to-zinc-500 bg-clip-text text-transparent">
+        US B2B Agencies &amp; High-Intent Hiring Companies for Live Preview Demo
+      </h1>
+      <div class="mt-4 flex flex-wrap items-center gap-3 text-sm text-zinc-400">
+        <span>Showing <strong class="text-white">15 live verified rows</strong> &middot; 985 remaining masked in offline vault</span>
+        <span class="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/[0.05] px-3 py-1 font-mono text-xs text-white tabular-nums">
+          <i data-lucide="clock" class="h-3.5 w-3.5"></i>
+          <span>EXPIRES IN <span id="countdown">24:00:00</span></span>
+        </span>
       </div>
     </div>
 
-    <div class="hero reveal">
-      <div class="eyebrow">Private Client Preview &middot; Public B2B Compliance</div>
-      <h1>US B2B Agencies &amp; High-Intent Hiring Companies for Live Preview Demo</h1>
-      <div class="meta-row">
-        <span>Showing <strong>6 live verified rows</strong> &middot; 985 remaining locked in private vault</span>
-        <span class="timer-pill">EXPIRES IN <span id="countdown">24:00:00</span></span>
-      </div>
-    </div>
-
-    <div class="table-wrap reveal delay-1">
-      <div class="table-scroll">
-        <table>
-          <thead>
-            <tr>
-              <th>#</th>
-              <th>Company Name</th>
-              <th>Website</th>
-              <th>Verified Email</th>
-              <th>Category / Role</th>
-              <th>US Location / Source</th>
-            </tr>
-          </thead>
-          <tbody>
-            
-    <tr class="data-row">
-      <td class="num">01</td>
-      <td class="company">Foundation Inc</td>
-      <td><a href="https://foundationinc.co" target="_blank" rel="noopener noreferrer" class="link">foundationinc.co</a></td>
-      <td class="email">team@foundationinc.co</td>
-      <td class="muted">B2B Content Agency</td>
-      <td class="muted">New York</td>
-    </tr>
-  
-
-    <tr class="data-row">
-      <td class="num">02</td>
-      <td class="company">KlientBoost</td>
-      <td><a href="https://www.klientboost.com" target="_blank" rel="noopener noreferrer" class="link">klientboost.com</a></td>
-      <td class="email">friends@klientboost.com</td>
-      <td class="muted">B2B Performance Agency</td>
-      <td class="muted">Costa Mesa</td>
-    </tr>
-  
-
-    <tr class="data-row">
-      <td class="num">03</td>
-      <td class="company">PostHog</td>
-      <td><a href="https://posthog.com" target="_blank" rel="noopener noreferrer" class="link">posthog.com</a></td>
-      <td class="email">sales@posthog.com</td>
-      <td class="muted">Talent Partner</td>
-      <td class="muted">Remote | AshbyHQ</td>
-    </tr>
-  
-
-    <tr class="data-row">
-      <td class="num">04</td>
-      <td class="company">SimpleTiger</td>
-      <td><a href="https://www.simpletiger.com" target="_blank" rel="noopener noreferrer" class="link">simpletiger.com</a></td>
-      <td class="email">sales@simpletiger.com</td>
-      <td class="muted">SaaS SEO Agency</td>
-      <td class="muted">Sarasota</td>
-    </tr>
-  
-
-    <tr class="data-row">
-      <td class="num">05</td>
-      <td class="company">Walker Sands</td>
-      <td><a href="https://www.walkersands.com" target="_blank" rel="noopener noreferrer" class="link">walkersands.com</a></td>
-      <td class="email">hello@walkersands.com</td>
-      <td class="muted">B2B Marketing Agency</td>
-      <td class="muted">Chicago</td>
-    </tr>
-  
-
-    <tr class="data-row">
-      <td class="num">06</td>
-      <td class="company">Linear</td>
-      <td><a href="https://linear.app" target="_blank" rel="noopener noreferrer" class="link">linear.app</a></td>
-      <td class="email">hello@linear.app</td>
-      <td class="muted">Account Executive</td>
-      <td class="muted">Growth</td>
-    </tr>
-  
-            
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">07</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">08</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">09</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">10</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">11</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">12</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">13</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">14</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">15</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">16</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">17</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">18</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">19</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">20</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">21</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">22</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">23</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-
-    <tr class="masked-row" aria-hidden="true">
-      <td class="num">24</td>
-      <td class="blur-cell">████████ Inc.</td>
-      <td class="blur-cell">██████████.com</td>
-      <td class="blur-cell">████@██████.com</td>
-      <td class="blur-cell">██████████</td>
-      <td class="blur-cell">████, ██ | Public</td>
-    </tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="vault-overlay">
-        <strong>Rows 7–1,050 are masked &amp; stored offline in our private vault</strong>
-        <p>Unpurchased rows are never included in this page's HTML source. Complete Wise checkout with Order #AD-0689 to receive the clean UTF-8 BOM CSV, 1-click Google Sheets view, and Paid P0802 Invoice.</p>
-        <a class="cta primary" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer">Unlock All 1,050 Leads &mdash; $49</a>
-      </div>
-    </div>
-
-    <div class="note-box reveal delay-2">
-      <strong>Instant automated delivery:</strong> Click any Wise checkout button, enter the tier amount, and paste <strong>Order #AD-0689</strong> in the Wise payment note (or simply reply to our email after paying).
-    </div>
-
-    <div class="pricing-grid">
-      <div class="spotlight-card tier featured reveal">
-        <div>
-          <div class="tier-label">Starter Instant Pack</div>
-          <div class="price">$49 <span>one-time</span></div>
-          <ul>
-            <li>Unlock all 1,050 verified leads</li>
-            <li>UTF-8 BOM CSV + Google Sheets view</li>
-            <li>Paid Invoice Receipt (Purpose Code P0802)</li>
-          </ul>
+    <!-- 3D Floating Anti-Theft Vault Table -->
+    <div class="vault-stage mb-10">
+      <div id="vault-3d-frame" class="vault-frame-3d overflow-hidden rounded-2xl border border-white/15 bg-[#070709]/95 backdrop-blur-2xl">
+        <div class="flex items-center justify-between border-b border-white/10 bg-white/[0.025] px-4 py-3">
+          <div class="flex items-center gap-2 font-mono text-[11px] text-zinc-400">
+            <span class="h-2.5 w-2.5 rounded-full bg-zinc-700"></span>
+            <span class="h-2.5 w-2.5 rounded-full bg-zinc-700"></span>
+            <span class="h-2.5 w-2.5 rounded-full bg-zinc-700"></span>
+            <span class="ml-2 text-zinc-300">vault/batches/AD-8689.csv &mdash; UTF-8 BOM</span>
+          </div>
+          <span class="font-mono text-[11px] text-zinc-400">TOP 15 UNLOCKED</span>
         </div>
-        <a class="cta primary" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" style="width:100%;">Unlock via Wise &mdash; $49</a>
-      </div>
 
-      <div class="spotlight-card tier reveal delay-1">
-        <div>
-          <div class="tier-label">Growth Weekly Autopilot</div>
-          <div class="price">$199<span>/mo</span></div>
-          <ul>
-            <li>1,000 fresh non-duplicate leads every Monday</li>
-            <li>Zero overlap with prior deliveries</li>
-            <li>2x bounce-replacement guarantee</li>
-          </ul>
-        </div>
-        <a class="cta" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" style="width:100%;">Start Growth &mdash; $199/mo</a>
-      </div>
+        <div class="overflow-x-auto">
+          <table class="w-full min-w-[740px] border-collapse text-left">
+            <thead>
+              <tr class="border-b border-white/10 bg-black/70 font-mono text-[10px] uppercase tracking-wider text-zinc-500">
+                <th class="px-4 py-3">#</th>
+                <th class="px-4 py-3">Company Name</th>
+                <th class="px-4 py-3">Website</th>
+                <th class="px-4 py-3">Verified Email</th>
+                <th class="px-4 py-3">Category / Role</th>
+                <th class="px-4 py-3">US Location / Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+    <tr class="border-b border-white/[0.06] transition-colors hover:bg-white/[0.025]">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-500">01</td>
+      <td class="px-4 py-3 text-sm font-medium text-white">Foundation Inc</td>
+      <td class="px-4 py-3 text-xs"><a href="https://foundationinc.co" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline decoration-white/25 underline-offset-4 hover:text-white">foundationinc.co</a></td>
+      <td class="px-4 py-3 font-mono text-xs text-white">team@foundationinc.co</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">B2B Content Agency</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">New York</td>
+    </tr>
+  
 
-      <div class="spotlight-card tier reveal delay-2">
-        <div>
-          <div class="tier-label">VIP Agency Sync</div>
-          <div class="price">$499<span>/mo</span></div>
-          <ul>
-            <li>Daily automated pipeline refreshes</li>
-            <li>Custom niche &amp; hiring-signal feeds</li>
-            <li>Priority 2x replacements</li>
-          </ul>
+    <tr class="border-b border-white/[0.06] transition-colors hover:bg-white/[0.025]">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-500">02</td>
+      <td class="px-4 py-3 text-sm font-medium text-white">KlientBoost</td>
+      <td class="px-4 py-3 text-xs"><a href="https://www.klientboost.com" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline decoration-white/25 underline-offset-4 hover:text-white">klientboost.com</a></td>
+      <td class="px-4 py-3 font-mono text-xs text-white">friends@klientboost.com</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">B2B Performance Agency</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">Costa Mesa</td>
+    </tr>
+  
+
+    <tr class="border-b border-white/[0.06] transition-colors hover:bg-white/[0.025]">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-500">03</td>
+      <td class="px-4 py-3 text-sm font-medium text-white">PostHog</td>
+      <td class="px-4 py-3 text-xs"><a href="https://posthog.com" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline decoration-white/25 underline-offset-4 hover:text-white">posthog.com</a></td>
+      <td class="px-4 py-3 font-mono text-xs text-white">sales@posthog.com</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">Talent Partner</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">Remote | AshbyHQ</td>
+    </tr>
+  
+
+    <tr class="border-b border-white/[0.06] transition-colors hover:bg-white/[0.025]">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-500">04</td>
+      <td class="px-4 py-3 text-sm font-medium text-white">SimpleTiger</td>
+      <td class="px-4 py-3 text-xs"><a href="https://www.simpletiger.com" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline decoration-white/25 underline-offset-4 hover:text-white">simpletiger.com</a></td>
+      <td class="px-4 py-3 font-mono text-xs text-white">sales@simpletiger.com</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">SaaS SEO Agency</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">Sarasota</td>
+    </tr>
+  
+
+    <tr class="border-b border-white/[0.06] transition-colors hover:bg-white/[0.025]">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-500">05</td>
+      <td class="px-4 py-3 text-sm font-medium text-white">Walker Sands</td>
+      <td class="px-4 py-3 text-xs"><a href="https://www.walkersands.com" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline decoration-white/25 underline-offset-4 hover:text-white">walkersands.com</a></td>
+      <td class="px-4 py-3 font-mono text-xs text-white">hello@walkersands.com</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">B2B Marketing Agency</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">Chicago</td>
+    </tr>
+  
+
+    <tr class="border-b border-white/[0.06] transition-colors hover:bg-white/[0.025]">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-500">06</td>
+      <td class="px-4 py-3 text-sm font-medium text-white">Linear</td>
+      <td class="px-4 py-3 text-xs"><a href="https://linear.app" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline decoration-white/25 underline-offset-4 hover:text-white">linear.app</a></td>
+      <td class="px-4 py-3 font-mono text-xs text-white">hello@linear.app</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">Account Executive</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">Growth</td>
+    </tr>
+  
+
+    <tr class="border-b border-white/[0.06] transition-colors hover:bg-white/[0.025]">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-500">07</td>
+      <td class="px-4 py-3 text-sm font-medium text-white">Pilothouse</td>
+      <td class="px-4 py-3 text-xs"><a href="https://pilothouse.co" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline decoration-white/25 underline-offset-4 hover:text-white">pilothouse.co</a></td>
+      <td class="px-4 py-3 font-mono text-xs text-white">partnerships@pilothouse.co</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">E-commerce</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">USA | MX Verified</td>
+    </tr>
+  
+
+    <tr class="border-b border-white/[0.06] transition-colors hover:bg-white/[0.025]">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-500">08</td>
+      <td class="px-4 py-3 text-sm font-medium text-white">Common Thread Collective</td>
+      <td class="px-4 py-3 text-xs"><a href="https://commonthreadco.com" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline decoration-white/25 underline-offset-4 hover:text-white">commonthreadco.com</a></td>
+      <td class="px-4 py-3 font-mono text-xs text-white">hello@commonthreadco.com</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">E-commerce</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">USA | MX Verified</td>
+    </tr>
+  
+
+    <tr class="border-b border-white/[0.06] transition-colors hover:bg-white/[0.025]">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-500">09</td>
+      <td class="px-4 py-3 text-sm font-medium text-white">Scion Staffing</td>
+      <td class="px-4 py-3 text-xs"><a href="https://scionstaffing.com" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline decoration-white/25 underline-offset-4 hover:text-white">scionstaffing.com</a></td>
+      <td class="px-4 py-3 font-mono text-xs text-white">info@scionstaffing.com</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">Recruiting</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">USA | MX Verified</td>
+    </tr>
+  
+
+    <tr class="border-b border-white/[0.06] transition-colors hover:bg-white/[0.025]">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-500">10</td>
+      <td class="px-4 py-3 text-sm font-medium text-white">Redfish Technology</td>
+      <td class="px-4 py-3 text-xs"><a href="https://redfishtech.com" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline decoration-white/25 underline-offset-4 hover:text-white">redfishtech.com</a></td>
+      <td class="px-4 py-3 font-mono text-xs text-white">info@redfishtech.com</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">Recruiting</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">USA | MX Verified</td>
+    </tr>
+  
+
+    <tr class="border-b border-white/[0.06] transition-colors hover:bg-white/[0.025]">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-500">11</td>
+      <td class="px-4 py-3 text-sm font-medium text-white">True Search</td>
+      <td class="px-4 py-3 text-xs"><a href="https://truesearch.com" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline decoration-white/25 underline-offset-4 hover:text-white">trueplatform.com</a></td>
+      <td class="px-4 py-3 font-mono text-xs text-white">hello@trueplatform.com</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">Recruiting</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">USA | MX Verified</td>
+    </tr>
+  
+
+    <tr class="border-b border-white/[0.06] transition-colors hover:bg-white/[0.025]">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-500">12</td>
+      <td class="px-4 py-3 text-sm font-medium text-white">Hirewell</td>
+      <td class="px-4 py-3 text-xs"><a href="https://hirewell.com" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline decoration-white/25 underline-offset-4 hover:text-white">hirewell.com</a></td>
+      <td class="px-4 py-3 font-mono text-xs text-white">contact@hirewell.com</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">Recruiting</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">USA | MX Verified</td>
+    </tr>
+  
+
+    <tr class="border-b border-white/[0.06] transition-colors hover:bg-white/[0.025]">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-500">13</td>
+      <td class="px-4 py-3 text-sm font-medium text-white">Burtch Works</td>
+      <td class="px-4 py-3 text-xs"><a href="https://burtchworks.com" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline decoration-white/25 underline-offset-4 hover:text-white">burtchworks.com</a></td>
+      <td class="px-4 py-3 font-mono text-xs text-white">info@burtchworks.com</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">Recruiting</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">USA | MX Verified</td>
+    </tr>
+  
+
+    <tr class="border-b border-white/[0.06] transition-colors hover:bg-white/[0.025]">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-500">14</td>
+      <td class="px-4 py-3 text-sm font-medium text-white">Keller Executive Search</td>
+      <td class="px-4 py-3 text-xs"><a href="https://kellerexecutivesearch.com" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline decoration-white/25 underline-offset-4 hover:text-white">kellerexecutivesearch.com</a></td>
+      <td class="px-4 py-3 font-mono text-xs text-white">contact@kellerexecutivesearch.com</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">Recruiting</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">USA | MX Verified</td>
+    </tr>
+  
+
+    <tr class="border-b border-white/[0.06] transition-colors hover:bg-white/[0.025]">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-500">15</td>
+      <td class="px-4 py-3 text-sm font-medium text-white">Bay Leaf Digital</td>
+      <td class="px-4 py-3 text-xs"><a href="https://bayleafdigital.com" target="_blank" rel="noopener noreferrer" class="text-zinc-300 underline decoration-white/25 underline-offset-4 hover:text-white">bayleafdigital.com</a></td>
+      <td class="px-4 py-3 font-mono text-xs text-white">hello@bayleafdigital.com</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">B2B Marketing</td>
+      <td class="px-4 py-3 text-xs text-zinc-400">USA | MX Verified</td>
+    </tr>
+  
+              
+    <tr class="masked-row select-none border-b border-white/[0.05] text-zinc-600" aria-hidden="true">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-700">16</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████████ Inc.</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████@██████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row select-none border-b border-white/[0.05] text-zinc-600" aria-hidden="true">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-700">17</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████████ Inc.</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████@██████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row select-none border-b border-white/[0.05] text-zinc-600" aria-hidden="true">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-700">18</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████████ Inc.</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████@██████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row select-none border-b border-white/[0.05] text-zinc-600" aria-hidden="true">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-700">19</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████████ Inc.</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████@██████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row select-none border-b border-white/[0.05] text-zinc-600" aria-hidden="true">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-700">20</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████████ Inc.</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████@██████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row select-none border-b border-white/[0.05] text-zinc-600" aria-hidden="true">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-700">21</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████████ Inc.</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████@██████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row select-none border-b border-white/[0.05] text-zinc-600" aria-hidden="true">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-700">22</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████████ Inc.</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████@██████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row select-none border-b border-white/[0.05] text-zinc-600" aria-hidden="true">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-700">23</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████████ Inc.</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████@██████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row select-none border-b border-white/[0.05] text-zinc-600" aria-hidden="true">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-700">24</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████████ Inc.</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████@██████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row select-none border-b border-white/[0.05] text-zinc-600" aria-hidden="true">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-700">25</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████████ Inc.</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████@██████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row select-none border-b border-white/[0.05] text-zinc-600" aria-hidden="true">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-700">26</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████████ Inc.</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████@██████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row select-none border-b border-white/[0.05] text-zinc-600" aria-hidden="true">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-700">27</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████████ Inc.</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████@██████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row select-none border-b border-white/[0.05] text-zinc-600" aria-hidden="true">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-700">28</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████████ Inc.</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████@██████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row select-none border-b border-white/[0.05] text-zinc-600" aria-hidden="true">
+      <td class="px-4 py-3 font-mono text-xs text-zinc-700">29</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████████ Inc.</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████@██████.com</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">██████████</td>
+      <td class="px-4 py-3 font-mono text-xs blur-[4.5px]">████, ██ | Public</td>
+    </tr>
+            </tbody>
+          </table>
         </div>
-        <a class="cta" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" style="width:100%;">Start VIP &mdash; $499/mo</a>
+
+        <!-- Frosted Dark Glass Lock Overlay -->
+        <div class="relative border-t border-white/15 bg-gradient-to-b from-black/75 via-black/95 to-black px-6 py-8 text-center backdrop-blur-md">
+          <div class="mx-auto mb-3 grid h-10 w-10 place-items-center rounded-full border border-white/20 bg-white/[0.06]">
+            <i data-lucide="lock" class="h-4 w-4 text-white"></i>
+          </div>
+          <strong class="block text-base font-semibold text-white">Rows 16&ndash;1,050 are masked &amp; stored offline in our private vault</strong>
+          <p class="mx-auto mt-1.5 max-w-xl text-xs leading-relaxed text-zinc-400">
+            Unpurchased rows are never included in this page's HTML source. Paste <strong class="text-white">Order #AD-8689</strong> in your Wise payment note (or reply to our email after paying) for automated CSV + Google Sheets + Paid P0802 Invoice delivery.
+          </p>
+          <a class="btn-shimmer mt-5 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:bg-zinc-200" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer">
+            <span>Unlock All 1,050 Leads &mdash; $49</span>
+            <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+          </a>
+        </div>
       </div>
     </div>
 
-    <div class="footer-grid reveal">
+    <!-- Wise Note Instructions -->
+    <div class="mb-10 flex items-start gap-3 rounded-2xl border border-white/10 bg-[#09090b] p-4 text-xs leading-relaxed text-zinc-300">
+      <i data-lucide="zap" class="mt-0.5 h-4 w-4 shrink-0 text-white"></i>
       <div>
-        <h4>5 Verified Public Apify Store APIs</h4>
-        <ul>
-          <li><a href="https://apify.com/abhinav1/shopify-store-product-price-extractor" target="_blank" rel="noopener noreferrer">Shopify Store Product &amp; Price Extractor</a></li>
-<li><a href="https://apify.com/abhinav1/ashbyhq-jobs-extractor" target="_blank" rel="noopener noreferrer">AshbyHQ Jobs &amp; Hiring Companies B2B Lead Extractor</a></li>
-<li><a href="https://apify.com/abhinav1/substack-leads-extractor" target="_blank" rel="noopener noreferrer">Substack Creators, Newsletters &amp; Posts Lead Extractor</a></li>
-<li><a href="https://apify.com/abhinav1/business-website-lead-extractor" target="_blank" rel="noopener noreferrer">Business Website Contact, Email &amp; Social Lead Extractor</a></li>
-<li><a href="https://apify.com/abhinav1/local-business-osm-lead-finder" target="_blank" rel="noopener noreferrer">Local Business Directory &amp; OpenStreetMap Lead Finder</a></li>
+        <strong class="text-white">Instant Automated Delivery:</strong> Click any Wise checkout button below, enter the tier amount, and paste <strong class="font-mono text-white">Order #AD-8689</strong> in the Wise payment note (or simply reply to our email after paying).
+      </div>
+    </div>
+
+    <!-- 3-Tier Wise Checkout Bento -->
+    <div class="bento-grid mb-12 grid grid-cols-1 gap-4 lg:grid-cols-3">
+      <div class="bento-card spotlight-card flex flex-col justify-between rounded-2xl border-white/25 bg-gradient-to-b from-white/[0.06] to-[#09090b] p-6">
+        <div>
+          <div class="font-mono text-[11px] uppercase tracking-wider text-zinc-300">Starter Instant Pack</div>
+          <div class="mt-3 flex items-baseline gap-1.5">
+            <span class="text-4xl font-semibold tracking-[-0.04em] text-white">$49</span>
+            <span class="text-xs text-zinc-400">one-time</span>
+          </div>
+          <ul class="mt-5 space-y-2.5 border-t border-white/10 pt-4 text-xs text-zinc-300">
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-3.5 w-3.5 text-white"></i><span>Unlock all 1,050 verified leads</span></li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-3.5 w-3.5 text-white"></i><span>UTF-8 BOM CSV + Google Sheets view</span></li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-3.5 w-3.5 text-white"></i><span>Paid Invoice Receipt (Purpose Code P0802)</span></li>
+          </ul>
+        </div>
+        <a class="btn-shimmer mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-white py-2.5 text-xs font-semibold text-black transition hover:bg-zinc-200" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer">
+          <span>Unlock via Wise &mdash; $49</span>
+          <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+        </a>
+      </div>
+
+      <div class="bento-card spotlight-card flex flex-col justify-between rounded-2xl p-6">
+        <div>
+          <div class="font-mono text-[11px] uppercase tracking-wider text-zinc-400">Growth Weekly Autopilot</div>
+          <div class="mt-3 flex items-baseline gap-1">
+            <span class="text-4xl font-semibold tracking-[-0.04em] text-white">$199</span>
+            <span class="text-xs text-zinc-400">/mo</span>
+          </div>
+          <ul class="mt-5 space-y-2.5 border-t border-white/10 pt-4 text-xs text-zinc-300">
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-3.5 w-3.5 text-zinc-400"></i><span>1,000 fresh non-duplicate leads every Monday</span></li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-3.5 w-3.5 text-zinc-400"></i><span>Zero overlap with prior deliveries</span></li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-3.5 w-3.5 text-zinc-400"></i><span>2x bounce-replacement guarantee</span></li>
+          </ul>
+        </div>
+        <a class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.03] py-2.5 text-xs font-medium text-white transition hover:border-white/30" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer">
+          <span>Start Growth &mdash; $199/mo</span>
+          <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+        </a>
+      </div>
+
+      <div class="bento-card spotlight-card flex flex-col justify-between rounded-2xl p-6">
+        <div>
+          <div class="font-mono text-[11px] uppercase tracking-wider text-zinc-400">VIP Agency Sync</div>
+          <div class="mt-3 flex items-baseline gap-1">
+            <span class="text-4xl font-semibold tracking-[-0.04em] text-white">$499</span>
+            <span class="text-xs text-zinc-400">/mo</span>
+          </div>
+          <ul class="mt-5 space-y-2.5 border-t border-white/10 pt-4 text-xs text-zinc-300">
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-3.5 w-3.5 text-zinc-400"></i><span>Daily automated pipeline refreshes</span></li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-3.5 w-3.5 text-zinc-400"></i><span>Custom niche &amp; hiring-signal feeds</span></li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="h-3.5 w-3.5 text-zinc-400"></i><span>Priority 2x replacements</span></li>
+          </ul>
+        </div>
+        <a class="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.03] py-2.5 text-xs font-medium text-white transition hover:border-white/30" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer">
+          <span>Start VIP &mdash; $499/mo</span>
+          <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Secondary Verification & Guarantee Footer Box -->
+    <div class="grid grid-cols-1 gap-6 border-t border-white/10 pt-8 text-xs text-zinc-400 md:grid-cols-3">
+      <div>
+        <h4 class="mb-3 flex items-center gap-1.5 font-semibold text-white"><i data-lucide="boxes" class="h-3.5 w-3.5"></i> 5 Verified Public Apify Store APIs</h4>
+        <ul class="space-y-1.5">
+          <li><a href="https://apify.com/abhinav1/shopify-store-product-price-extractor" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-zinc-300 hover:text-white hover:underline"><i data-lucide="arrow-up-right" class="h-3 w-3 text-zinc-500"></i><span>Shopify Store Product &amp; Price Extractor</span></a></li>
+<li><a href="https://apify.com/abhinav1/ashbyhq-jobs-extractor" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-zinc-300 hover:text-white hover:underline"><i data-lucide="arrow-up-right" class="h-3 w-3 text-zinc-500"></i><span>AshbyHQ Jobs &amp; Hiring Companies B2B Lead Extractor</span></a></li>
+<li><a href="https://apify.com/abhinav1/substack-leads-extractor" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-zinc-300 hover:text-white hover:underline"><i data-lucide="arrow-up-right" class="h-3 w-3 text-zinc-500"></i><span>Substack Creators, Newsletters &amp; Posts Lead Extractor</span></a></li>
+<li><a href="https://apify.com/abhinav1/business-website-lead-extractor" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-zinc-300 hover:text-white hover:underline"><i data-lucide="arrow-up-right" class="h-3 w-3 text-zinc-500"></i><span>Business Website Contact, Email &amp; Social Lead Extractor</span></a></li>
+<li><a href="https://apify.com/abhinav1/local-business-osm-lead-finder" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-zinc-300 hover:text-white hover:underline"><i data-lucide="arrow-up-right" class="h-3 w-3 text-zinc-500"></i><span>Local Business Directory &amp; OpenStreetMap Lead Finder</span></a></li>
         </ul>
       </div>
       <div>
-        <h4>2x Free Bounce-Replacement Guarantee</h4>
-        <p>Every verified hard bounce from a delivered pack is replaced with 2 fresh public B2B records at zero extra cost.</p>
+        <h4 class="mb-3 flex items-center gap-1.5 font-semibold text-white"><i data-lucide="repeat" class="h-3.5 w-3.5"></i> 2x Free Bounce-Replacement Guarantee</h4>
+        <p class="leading-relaxed">Every verified hard bounce from a delivered pack is replaced with 2 fresh public B2B records at zero extra cost.</p>
       </div>
       <div>
-        <h4>100% Public B2B Compliance</h4>
-        <p>Public business sources only. Operated by Mukesh Kumar Sharma, India (RBI Purpose Code <code>P0802</code>).</p>
+        <h4 class="mb-3 flex items-center gap-1.5 font-semibold text-white"><i data-lucide="shield-check" class="h-3.5 w-3.5"></i> 100% Public B2B Compliance</h4>
+        <p class="leading-relaxed">Public business sources only. Operated by Mukesh Kumar Sharma, India (RBI Purpose Code <code class="text-zinc-200">P0802</code>).</p>
       </div>
     </div>
-  </div>
+  </main>
 
-  <div class="sticky-mobile-bar">
-    <div class="sticky-info">
-      <strong>$49 &middot; Order #AD-0689</strong>
-      <span>Expires in <span id="countdownMobile">24:00:00</span></span>
+  <!-- Sticky Mobile Bottom Conversion Bar -->
+  <div class="sticky-mobile-bar md:hidden fixed inset-x-0 bottom-0 z-50 flex items-center justify-between gap-3 border-t border-white/10 bg-black/90 px-4 py-2.5 backdrop-blur-xl">
+    <div class="text-xs text-zinc-400">
+      <strong class="block font-mono text-white">$49 &middot; Order #AD-8689</strong>
+      <span>Expires in <span id="countdownMobile" class="font-mono text-zinc-300">24:00:00</span></span>
     </div>
-    <a class="cta primary" style="padding:9px 16px; white-space:nowrap;" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer">Unlock via Wise</a>
+    <a class="btn-shimmer inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-xs font-semibold text-black whitespace-nowrap" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer">
+      <span>Unlock via Wise</span>
+      <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
+    </a>
   </div>
 
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script>
     (function () {
-      var orderId = "AD-0689";
+      if (window.lucide) window.lucide.createIcons();
+
+      // 24h First-Open Countdown Timer
+      var orderId = "AD-8689";
       var storageKey = 'ad_preview_start_' + orderId;
       var durationMs = 24 * 60 * 60 * 1000;
       var startMs = Number(localStorage.getItem(storageKey));
@@ -585,7 +584,7 @@
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(text).catch(function () {});
         }
-        var btn = document.querySelector('.copy-btn');
+        var btn = document.querySelector('.copy-btn span');
         if (btn) {
           var prev = btn.textContent;
           btn.textContent = 'Copied ' + text;
@@ -593,24 +592,80 @@
         }
       };
 
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('in-view');
-            io.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.08 });
-      document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
-
+      // Cursor Spotlight Glow
       if (window.matchMedia('(pointer: fine)').matches) {
         document.querySelectorAll('.spotlight-card').forEach(function (card) {
           card.addEventListener('pointermove', function (e) {
-            var rect = card.getBoundingClientRect();
-            card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
-            card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+            var r = card.getBoundingClientRect();
+            card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+            card.style.setProperty('--my', (e.clientY - r.top) + 'px');
           }, { passive: true });
         });
+      }
+
+      // Starfield Canvas
+      var canvas = document.getElementById('bg-canvas');
+      if (canvas && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        var ctx = canvas.getContext('2d');
+        var w = 0, h = 0, stars = [];
+        function resize() {
+          w = canvas.width = window.innerWidth;
+          h = canvas.height = window.innerHeight;
+          stars = Array.from({ length: w < 640 ? 40 : 80 }, function () {
+            return { x: Math.random() * w, y: Math.random() * h, r: Math.random() * 1.1 + 0.3, v: Math.random() * 0.16 + 0.04, a: Math.random() * 0.45 + 0.12 };
+          });
+        }
+        resize();
+        window.addEventListener('resize', resize, { passive: true });
+        function draw() {
+          ctx.clearRect(0, 0, w, h);
+          for (var j = 0; j < stars.length; j++) {
+            var s = stars[j];
+            s.y -= s.v;
+            if (s.y < -2) { s.y = h + 2; s.x = Math.random() * w; }
+            ctx.fillStyle = 'rgba(255,255,255,' + s.a + ')';
+            ctx.beginPath();
+            ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          requestAnimationFrame(draw);
+        }
+        requestAnimationFrame(draw);
+      }
+
+      // Lenis + GSAP ScrollTrigger
+      if (window.gsap && window.ScrollTrigger) {
+        gsap.registerPlugin(ScrollTrigger);
+        if (window.Lenis && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          var lenis = new Lenis({ duration: 1.1, smoothWheel: true });
+          lenis.on('scroll', ScrollTrigger.update);
+          gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
+          gsap.ticker.lagSmoothing(0);
+        }
+        gsap.to('#scroll-progress', {
+          scaleX: 1,
+          ease: 'none',
+          scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: true }
+        });
+        gsap.fromTo('#vault-3d-frame',
+          { rotateX: 8, scale: 0.98 },
+          {
+            rotateX: 0,
+            scale: 1,
+            ease: 'none',
+            scrollTrigger: { trigger: '#vault-3d-frame', start: 'top 95%', end: 'top 35%', scrub: 0.7 }
+          }
+        );
+        gsap.fromTo('.bento-card',
+          { y: 20 },
+          {
+            y: 0,
+            duration: 0.6,
+            stagger: 0.06,
+            ease: 'power3.out',
+            scrollTrigger: { trigger: '.bento-grid', start: 'top 90%', once: true }
+          }
+        );
       }
     })();
   </script>

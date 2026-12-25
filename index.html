@@ -1,842 +1,666 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Abhinav Data Systems — Verified Public B2B Data Infrastructure</title>
-  <meta name="description" content="Pure public B2B lead datasets, automated extraction pipelines, and 5 verified Apify Store bots with a 2x bounce-replacement guarantee." />
+  <meta name="description" content="Pure public US B2B lead datasets, 5 verified Apify Store extraction pipelines, and automated compliance filtering with a 2x bounce-replacement guarantee." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Geist', 'Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
   <style>
-    :root {
-      --bg: #000000;
-      --surface: #0A0A0A;
-      --surface-elevated: #111111;
-      --border: rgba(255, 255, 255, 0.10);
-      --border-hover: rgba(255, 255, 255, 0.24);
-      --text: #FFFFFF;
-      --muted: #A1A1AA;
-      --dim: #71717A;
-      --ease: cubic-bezier(0.16, 1, 0.3, 1);
-      --max: 1120px;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; background: var(--bg); }
-
-    body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
+    html, body {
+      background-color: #000000;
+      color: #ffffff;
+      font-family: 'Geist', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
     }
 
-    a { color: inherit; text-decoration: none; }
-    code, .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace; }
-
-    /* Ambient Top Spotlight Beam (Resend signature) */
-    .ambient-beam {
-      position: fixed;
-      inset: 0 0 auto 0;
-      height: 560px;
-      pointer-events: none;
-      z-index: 0;
+    /* Silky volumetric top spotlight (zero hard seams) */
+    .volumetric-ray {
       background:
-        radial-gradient(64% 58% at 50% -10%, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.025) 45%, transparent 74%),
-        linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent 40%);
+        radial-gradient(64% 46% at 50% -6%, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.03) 48%, transparent 76%),
+        radial-gradient(42% 48% at 76% 12%, rgba(255, 255, 255, 0.05), transparent 72%);
     }
 
-    .grid-mask {
-      position: fixed;
-      inset: 0 0 auto 0;
-      height: 520px;
-      pointer-events: none;
-      z-index: 0;
-      background-image:
-        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-      background-size: 64px 64px;
-      mask-image: radial-gradient(60% 70% at 50% 0%, #000 0%, transparent 100%);
-      -webkit-mask-image: radial-gradient(60% 70% at 50% 0%, #000 0%, transparent 100%);
-    }
-
-    .container {
-      position: relative;
-      z-index: 1;
-      width: 100%;
-      max-width: var(--max);
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    /* Header */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      background: rgba(0, 0, 0, 0.76);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 64px;
-      gap: 16px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 600;
-      font-size: 0.94rem;
-      letter-spacing: -0.015em;
-    }
-
-    .brand-mark {
-      width: 28px;
-      height: 28px;
-      border-radius: 7px;
-      background: #FFFFFF;
-      color: #000000;
-      display: grid;
-      place-items: center;
-      font-size: 0.72rem;
-      font-weight: 700;
-      font-family: 'JetBrains Mono', monospace;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-      font-size: 0.875rem;
-      color: var(--muted);
-    }
-
-    .nav-links a { transition: color 0.2s var(--ease); }
-    .nav-links a:hover { color: var(--text); }
-
-    /* Buttons */
-    .btn {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 10px 18px;
-      border-radius: 999px;
-      font-size: 0.875rem;
-      font-weight: 500;
-      letter-spacing: -0.01em;
-      cursor: pointer;
-      transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), background 0.25s var(--ease);
-      border: 1px solid transparent;
-      overflow: hidden;
-      white-space: nowrap;
-    }
-
-    .btn:hover { transform: translateY(-1px); }
-
-    .btn-primary {
-      background: #FFFFFF;
-      color: #000000;
-      font-weight: 600;
-    }
-
-    .btn-primary::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(110deg, transparent 22%, rgba(0, 0, 0, 0.14) 48%, transparent 72%);
-      transform: translateX(-120%);
-      animation: shimmer 4.6s var(--ease) infinite;
-      pointer-events: none;
-    }
-
-    @keyframes shimmer {
-      0%, 62% { transform: translateX(-120%); }
-      100% { transform: translateX(120%); }
-    }
-
-    .btn-secondary {
-      background: rgba(255, 255, 255, 0.03);
-      border-color: var(--border);
-      color: #FFFFFF;
-    }
-
-    .btn-secondary:hover {
-      background: rgba(255, 255, 255, 0.07);
-      border-color: var(--border-hover);
-    }
-
-    /* Scroll Reveal (60fps GPU composited) */
-    .reveal {
-      opacity: 0;
-      transform: translate3d(0, 22px, 0);
-      filter: blur(8px);
-      transition: opacity 0.85s var(--ease), transform 0.85s var(--ease), filter 0.85s var(--ease);
-      will-change: opacity, transform, filter;
-    }
-
-    .reveal.in-view {
-      opacity: 1;
-      transform: translate3d(0, 0, 0);
-      filter: blur(0px);
-    }
-
-    .delay-1 { transition-delay: 0.07s; }
-    .delay-2 { transition-delay: 0.14s; }
-    .delay-3 { transition-delay: 0.21s; }
-    .delay-4 { transition-delay: 0.28s; }
-
-    /* Hero */
-    .hero {
-      padding: 96px 0 72px;
-      text-align: center;
-    }
-
-    .eyebrow-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.78rem;
-      color: var(--muted);
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border);
-      margin-bottom: 28px;
-    }
-
-    .status-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: #FFFFFF;
-      box-shadow: 0 0 12px rgba(255, 255, 255, 0.8);
-    }
-
-    h1 {
-      font-size: clamp(2.45rem, 5.4vw, 4.35rem);
-      line-height: 1.04;
-      letter-spacing: -0.04em;
-      font-weight: 600;
-      max-width: 820px;
-      margin: 0 auto 22px;
-      background: linear-gradient(180deg, #FFFFFF 35%, #8E8E93 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
-
-    .hero p {
-      color: var(--muted);
-      font-size: clamp(1rem, 1.6vw, 1.125rem);
-      max-width: 610px;
-      margin: 0 auto 34px;
-      font-weight: 400;
-    }
-
-    .hero-actions {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 58px;
-    }
-
-    /* Count-up Metrics Row */
-    .metrics {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.008));
-      overflow: hidden;
-    }
-
-    .metric {
-      padding: 26px 20px;
-      text-align: center;
-      border-right: 1px solid var(--border);
-    }
-
-    .metric:last-child { border-right: none; }
-
-    .metric-val {
-      font-size: clamp(1.6rem, 3vw, 2.25rem);
-      font-weight: 600;
-      letter-spacing: -0.035em;
-      color: #FFFFFF;
-      font-variant-numeric: tabular-nums;
-      margin-bottom: 4px;
-    }
-
-    .metric-label {
-      font-size: 0.82rem;
-      color: var(--muted);
-      font-family: 'JetBrains Mono', monospace;
-    }
-
-    /* Sections */
-    section {
-      padding: 76px 0;
-      border-top: 1px solid rgba(255, 255, 255, 0.06);
-    }
-
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      flex-wrap: wrap;
-      gap: 16px;
-      margin-bottom: 36px;
-    }
-
-    .section-kicker {
-      display: block;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--dim);
-      margin-bottom: 10px;
-    }
-
-    h2 {
-      font-size: clamp(1.7rem, 3vw, 2.35rem);
-      letter-spacing: -0.03em;
-      font-weight: 600;
-      color: #FFFFFF;
-      line-height: 1.15;
-    }
-
-    .section-sub {
-      color: var(--muted);
-      font-size: 0.95rem;
-      max-width: 520px;
-      margin-top: 8px;
-    }
-
-    /* Cursor-Tracking Spotlight Cards */
+    /* Cursor-tracking spotlight card */
     .spotlight-card {
       position: relative;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 26px;
-      overflow: hidden;
-      transition: border-color 0.3s var(--ease), transform 0.3s var(--ease);
+      background: #09090b;
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      transition: border-color 0.35s cubic-bezier(0.16, 1, 0.3, 1), transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
     }
-
     .spotlight-card::before {
       content: "";
       position: absolute;
       inset: 0;
+      border-radius: inherit;
       pointer-events: none;
       opacity: 0;
-      transition: opacity 0.35s var(--ease);
-      background: radial-gradient(
-        420px circle at var(--mx, 50%) var(--my, 50%),
-        rgba(255, 255, 255, 0.085),
-        transparent 45%
-      );
+      transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+      background: radial-gradient(460px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, 0.09), transparent 44%);
+    }
+    .spotlight-card:hover { border-color: rgba(255, 255, 255, 0.26); }
+    .spotlight-card:hover::before { opacity: 1; }
+
+    /* Primary white shimmer sweep */
+    .btn-shimmer { position: relative; overflow: hidden; }
+    .btn-shimmer::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 22%, rgba(0, 0, 0, 0.16) 48%, transparent 74%);
+      transform: translateX(-130%);
+      animation: shimmerSweep 4.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+      pointer-events: none;
+    }
+    @keyframes shimmerSweep {
+      0%, 58% { transform: translateX(-130%); }
+      100% { transform: translateX(130%); }
     }
 
-    .spotlight-card:hover {
-      border-color: var(--border-hover);
-      transform: translateY(-2px);
+    /* 3D Perspective Stage for floating terminal */
+    .hero-stage { perspective: 1500px; }
+    .hero-terminal-3d {
+      transform-style: preserve-3d;
+      will-change: transform;
+      box-shadow:
+        0 40px 120px -20px rgba(0, 0, 0, 0.96),
+        0 0 90px -26px rgba(255, 255, 255, 0.14);
     }
 
-    .spotlight-card:hover::before {
-      opacity: 1;
-    }
-
-    .spotlight-card > * {
-      position: relative;
-      z-index: 1;
-    }
-
-    .grid-bots {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-      gap: 16px;
-    }
-
-    .bot-card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 22px;
-      min-height: 220px;
-    }
-
-    .bot-index {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
-      color: var(--dim);
-      letter-spacing: 0.06em;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 14px;
-    }
-
-    .bot-badge {
-      padding: 3px 8px;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.68rem;
-    }
-
-    .bot-card h3 {
-      font-size: 1.05rem;
-      font-weight: 600;
-      letter-spacing: -0.015em;
-      margin-bottom: 8px;
-      color: #FFFFFF;
-    }
-
-    .bot-card p {
-      font-size: 0.88rem;
-      color: var(--muted);
-      line-height: 1.55;
-    }
-
-    .bot-link {
-      font-size: 0.84rem;
-      font-weight: 500;
-      color: #FFFFFF;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      opacity: 0.86;
-      transition: opacity 0.2s var(--ease), gap 0.2s var(--ease);
-    }
-
-    .bot-link:hover { opacity: 1; gap: 10px; }
-
-    /* Pricing */
-    .grid-pricing {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-    }
-
-    .price-card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 26px;
-    }
-
-    .price-card.featured {
-      border-color: rgba(255, 255, 255, 0.28);
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.055), var(--surface) 45%);
-    }
-
-    .tier-name {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.74rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-bottom: 12px;
-    }
-
-    .price {
-      font-size: 2.5rem;
-      font-weight: 600;
-      letter-spacing: -0.04em;
-      color: #FFFFFF;
-      line-height: 1;
-      margin-bottom: 8px;
-    }
-
-    .price span {
-      font-size: 0.9rem;
-      font-weight: 400;
-      color: var(--muted);
-      letter-spacing: 0;
-    }
-
-    .tier-desc {
-      font-size: 0.9rem;
-      color: var(--muted);
-      margin-bottom: 20px;
-    }
-
-    .tier-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      font-size: 0.86rem;
-      color: #D4D4D8;
-      border-top: 1px solid var(--border);
-      padding-top: 18px;
-    }
-
-    .tier-list li {
-      display: flex;
-      gap: 10px;
-      align-items: flex-start;
-    }
-
-    .tier-list li::before {
-      content: "—";
-      color: var(--dim);
-      font-family: 'JetBrains Mono', monospace;
-    }
-
-    /* Compliance Strip */
-    .compliance-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-    }
-
-    .compliance-item h3 {
-      font-size: 0.98rem;
-      font-weight: 600;
-      margin-bottom: 8px;
-      letter-spacing: -0.015em;
-    }
-
-    .compliance-item p {
-      font-size: 0.87rem;
-      color: var(--muted);
-    }
-
-    /* Footer */
-    footer {
-      border-top: 1px solid var(--border);
-      padding: 36px 0 54px;
-      font-size: 0.84rem;
-      color: var(--dim);
-    }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 22px;
-      flex-wrap: wrap;
-    }
-
-    .footer-links a:hover { color: #FFFFFF; }
-
-    @media (max-width: 860px) {
-      .grid-pricing, .compliance-grid { grid-template-columns: 1fr; }
-    }
-
-    @media (max-width: 680px) {
-      .nav-links { display: none; }
-      .hero { padding: 68px 0 48px; }
-      .metrics { grid-template-columns: 1fr; }
-      .metric { border-right: none; border-bottom: 1px solid var(--border); }
-      .metric:last-child { border-bottom: none; }
-      section { padding: 54px 0; }
+    /* Metallic word reveal */
+    .word-mask { display: inline-block; padding: 0 0.02em; }
+    .word-inner {
+      display: inline-block;
+      background: linear-gradient(180deg, #FFFFFF 35%, #A1A1AA 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      will-change: transform, opacity;
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .reveal { opacity: 1; transform: none; filter: none; transition: none; }
-      .btn-primary::after { animation: none; }
+      .btn-shimmer::after { animation: none; }
     }
   </style>
 </head>
-<body>
-  <div class="ambient-beam" aria-hidden="true"></div>
-  <div class="grid-mask" aria-hidden="true"></div>
+<body class="bg-black text-white selection:bg-white selection:text-black">
+  <!-- Scroll-Driven Top Progress Beam -->
+  <div id="scroll-progress" class="fixed top-0 left-0 right-0 h-[1.5px] bg-gradient-to-r from-zinc-600 via-white to-zinc-400 origin-left scale-x-0 z-[100] pointer-events-none"></div>
 
-  <header>
-    <div class="container nav">
-      <a href="#top" class="brand">
-        <span class="brand-mark">AD</span>
+  <!-- Interactive 3D Starfield + Perspective Grid Canvas -->
+  <canvas id="bg-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-75"></canvas>
+  <div class="volumetric-ray fixed inset-x-0 top-0 h-[660px] pointer-events-none z-0"></div>
+
+  <!-- Sticky Monochrome Header -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-black/80 backdrop-blur-xl">
+    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
+      <a href="#top" class="flex items-center gap-2.5 text-sm font-semibold tracking-tight text-white">
+        <span class="grid h-7 w-7 place-items-center rounded-md bg-white font-mono text-[11px] font-bold text-black">AD</span>
         <span>Abhinav Data Systems</span>
       </a>
-      <nav class="nav-links">
-        <a href="#pipelines">Pipelines</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#compliance">Compliance</a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm text-zinc-400">
+        <a href="#pipelines" class="transition-colors hover:text-white">Pipelines</a>
+        <a href="#architecture" class="transition-colors hover:text-white">Compliance</a>
+        <a href="#pricing" class="transition-colors hover:text-white">Pricing</a>
+        <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="transition-colors hover:text-white">Apify Store</a>
       </nav>
-      <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-        Apify Store
-      </a>
+
+      <div class="flex items-center gap-3">
+        <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-white/25 hover:text-white">
+          <i data-lucide="terminal" class="h-3.5 w-3.5"></i>
+          <span>Inspect Bots</span>
+        </a>
+        <a href="#pricing" class="btn-shimmer inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-1.5 text-xs font-semibold text-black transition hover:bg-zinc-200">
+          <span>Unlock $49</span>
+          <i data-lucide="arrow-right" class="h-3.5 w-3.5"></i>
+        </a>
+      </div>
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero" style="border-top:none;">
-      <div class="container">
-        <div class="eyebrow-pill reveal">
-          <span class="status-dot"></span>
-          100% Public B2B Compliance &middot; 2x Bounce-Replacement Guarantee
+  <main id="top" class="relative z-10">
+    <!-- HERO SECTION -->
+    <section class="relative pt-16 pb-20 sm:pt-24 sm:pb-28">
+      <div class="mx-auto max-w-6xl px-6 text-center">
+        <div class="hero-fade inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-4 py-1.5 text-xs text-zinc-200 backdrop-blur-md">
+          <i data-lucide="shield-check" class="h-3.5 w-3.5 text-white"></i>
+          <span>100% Public B2B Compliance &middot; 2x Bounce-Replacement Guarantee</span>
         </div>
-        <h1 class="reveal delay-1">
-          Verified B2B data<br />for outbound teams
+
+        <h1 id="hero-title" class="mx-auto mt-6 max-w-4xl text-5xl font-semibold tracking-[-0.04em] leading-[1.12] sm:text-6xl lg:text-[72px] text-white">
+          Verified B2B data for outbound teams
         </h1>
-        <p class="reveal delay-2">
-          Clean, MX-verified corporate records extracted strictly from public US sources, job boards, and open directories. Inspect our five live pipelines directly on Apify before you order.
+
+        <p class="hero-fade mx-auto mt-6 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+          Clean, MX-verified US corporate leads extracted strictly from public job boards, storefronts, and open directories. Inspect our 5 live pipelines on Apify before unlocking a single record.
         </p>
-        <div class="hero-actions reveal delay-3">
-          <a href="#pricing" class="btn btn-primary">Unlock 1,050 Leads &mdash; $49</a>
-          <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Inspect Live Apify Store &rarr;</a>
+
+        <div class="hero-fade mt-8 flex flex-wrap items-center justify-center gap-3.5">
+          <a href="#pricing" class="btn-shimmer inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-black transition hover:scale-[1.02]">
+            <span>Unlock 1,050 Leads &mdash; $49</span>
+            <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+          </a>
+          <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-6 py-3 text-sm font-medium text-zinc-200 backdrop-blur-md transition hover:border-white/30 hover:bg-white/[0.08]">
+            <i data-lucide="boxes" class="h-4 w-4 text-zinc-400"></i>
+            <span>Inspect Live Apify Store</span>
+          </a>
         </div>
 
-        <div class="metrics reveal delay-4">
-          <div class="metric">
-            <div class="metric-val" data-target="99.4" data-decimals="1" data-suffix="%">0%</div>
-            <div class="metric-label">MX Verified</div>
+        <!-- Floating 3D Dark-Glass Terminal & Data Engine Mockup (GSAP ScrollTrigger rotateX scrub) -->
+        <div class="hero-stage mt-14 sm:mt-16">
+          <div id="hero-3d-mockup" class="hero-terminal-3d mx-auto max-w-4xl overflow-hidden rounded-2xl border border-white/15 border-t-white/30 bg-[#070709]/95 text-left backdrop-blur-2xl">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 bg-white/[0.025] px-4 py-3">
+              <div class="flex items-center gap-2">
+                <span class="h-2.5 w-2.5 rounded-full bg-zinc-700"></span>
+                <span class="h-2.5 w-2.5 rounded-full bg-zinc-700"></span>
+                <span class="h-2.5 w-2.5 rounded-full bg-zinc-700"></span>
+                <span class="ml-2 font-mono text-[11px] text-zinc-400">abhinav-engine &mdash; pipeline-verify.json</span>
+              </div>
+              <div class="flex items-center gap-1.5 font-mono text-[11px]">
+                <button type="button" data-tab="ashby" class="term-tab rounded-md border border-white/25 bg-white/10 px-2.5 py-1 text-white transition">AshbyHQ</button>
+                <button type="button" data-tab="shopify" class="term-tab rounded-md border border-transparent px-2.5 py-1 text-zinc-400 transition hover:text-white">Shopify</button>
+                <button type="button" data-tab="osm" class="term-tab rounded-md border border-transparent px-2.5 py-1 text-zinc-400 transition hover:text-white">OSM US</button>
+              </div>
+            </div>
+
+            <div class="grid md:grid-cols-5">
+              <div class="border-b border-white/10 p-5 font-mono text-xs leading-relaxed text-zinc-300 md:col-span-3 md:border-b-0 md:border-r">
+                <div class="mb-2 flex items-center justify-between text-[11px] text-zinc-500">
+                  <span>PUBLIC EXTRACTION PAYLOAD</span>
+                  <span class="inline-flex items-center gap-1 text-white"><i data-lucide="check-circle-2" class="h-3 w-3"></i> MX VERIFIED</span>
+                </div>
+                <pre id="terminal-code" class="overflow-x-auto text-[11.5px] leading-6 text-zinc-300"><code><span class="text-zinc-500">1</span>  {
+<span class="text-zinc-500">2</span>    <span class="text-zinc-400">"actor"</span>: <span class="text-white">"abhinav1/ashbyhq-jobs-extractor"</span>,
+<span class="text-zinc-500">3</span>    <span class="text-zinc-400">"signal"</span>: <span class="text-white">"Actively hiring US SDR / Sales"</span>,
+<span class="text-zinc-500">4</span>    <span class="text-zinc-400">"compliance"</span>: <span class="text-white">"US-ONLY | Public Corporate"</span>,
+<span class="text-zinc-500">5</span>    <span class="text-zinc-400">"mx_status"</span>: <span class="text-white">"VERIFIED (250 OK)"</span>,
+<span class="text-zinc-500">6</span>    <span class="text-zinc-400">"export_format"</span>: <span class="text-white">"UTF-8 BOM CSV + Sheets"</span>
+<span class="text-zinc-500">7</span>  }</code></pre>
+              </div>
+
+              <div class="flex flex-col justify-between bg-white/[0.015] p-5 md:col-span-2">
+                <div>
+                  <div class="mb-3 flex items-center justify-between font-mono text-[11px] text-zinc-500">
+                    <span>QUALITY GATE</span>
+                    <span class="text-zinc-300">SCORE 100/100</span>
+                  </div>
+                  <div class="space-y-2.5 text-xs">
+                    <div class="flex items-center justify-between rounded-lg border border-white/10 bg-black/70 px-3 py-2">
+                      <span class="flex items-center gap-2 text-zinc-300"><i data-lucide="globe" class="h-3.5 w-3.5 text-zinc-400"></i> Non-US TLD Filter</span>
+                      <span class="font-mono text-[11px] text-white">PASS</span>
+                    </div>
+                    <div class="flex items-center justify-between rounded-lg border border-white/10 bg-black/70 px-3 py-2">
+                      <span class="flex items-center gap-2 text-zinc-300"><i data-lucide="server" class="h-3.5 w-3.5 text-zinc-400"></i> Live DNS MX Check</span>
+                      <span class="font-mono text-[11px] text-white">PASS</span>
+                    </div>
+                    <div class="flex items-center justify-between rounded-lg border border-white/10 bg-black/70 px-3 py-2">
+                      <span class="flex items-center gap-2 text-zinc-300"><i data-lucide="lock" class="h-3.5 w-3.5 text-zinc-400"></i> 60d Domain Lock</span>
+                      <span class="font-mono text-[11px] text-white">ACTIVE</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="mt-4 flex items-center justify-between border-t border-white/10 pt-3 font-mono text-[11px] text-zinc-500">
+                  <span>RBI PURPOSE: P0802</span>
+                  <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="text-white hover:underline">apify.com/abhinav1 &rarr;</a>
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="metric">
-            <div class="metric-val" data-target="1050" data-comma="true">0</div>
-            <div class="metric-label">Leads / Pack</div>
+        </div>
+
+        <!-- Count-Up Trust Metrics -->
+        <div class="mx-auto mt-12 grid max-w-4xl grid-cols-1 overflow-hidden rounded-2xl border border-white/10 bg-[#09090b] sm:grid-cols-3">
+          <div class="border-b border-white/10 px-6 py-7 sm:border-b-0 sm:border-r">
+            <div class="text-3xl font-semibold tracking-[-0.04em] text-white tabular-nums" data-count="99.4" data-decimals="1" data-suffix="%">99.4%</div>
+            <div class="mt-1 font-mono text-xs text-zinc-400">MX Domain Verified</div>
           </div>
-          <div class="metric">
-            <div class="metric-val" data-prefix="<" data-target="24" data-suffix="h">&lt;0h</div>
-            <div class="metric-label">Extraction Freshness</div>
+          <div class="border-b border-white/10 px-6 py-7 sm:border-b-0 sm:border-r">
+            <div class="text-3xl font-semibold tracking-[-0.04em] text-white tabular-nums" data-count="1050" data-comma="true">1,050</div>
+            <div class="mt-1 font-mono text-xs text-zinc-400">Verified Leads / Pack</div>
+          </div>
+          <div class="px-6 py-7">
+            <div class="text-3xl font-semibold tracking-[-0.04em] text-white tabular-nums" data-prefix="<" data-count="24" data-suffix="h">&lt;24h</div>
+            <div class="mt-1 font-mono text-xs text-zinc-400">Extraction Freshness</div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="pipelines">
-      <div class="container">
-        <div class="section-head reveal">
+    <!-- BENTO GRID: 5 VERIFIED APIFY PIPELINES -->
+    <section id="pipelines" class="border-t border-white/10 py-20">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="mb-12 flex flex-wrap items-end justify-between gap-6">
           <div>
-            <span class="section-kicker">Verified Public Infrastructure</span>
-            <h2>Five live Apify Store pipelines</h2>
-            <p class="section-sub">Every actor is publicly published under <code>apify.com/abhinav1</code> and independently inspectable. No private or leaked databases.</p>
+            <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-zinc-500">Live Infrastructure</span>
+            <h2 class="mt-2 text-3xl font-semibold tracking-[-0.03em] sm:text-5xl bg-gradient-to-b from-white to-zinc-400 bg-clip-text text-transparent">
+              Five verified Apify Store bots
+            </h2>
+            <p class="mt-3 max-w-xl text-sm leading-relaxed text-zinc-400 sm:text-base">
+              Every pipeline is published publicly under <code class="text-zinc-200">apify.com/abhinav1</code>. Inspect schemas, sample runs, and public extraction behavior before buying.
+            </p>
           </div>
-          <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View All on Apify &rarr;</a>
+          <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.03] px-4 py-2 text-xs font-medium text-white transition hover:border-white/30">
+            <span>View Store Profile</span>
+            <i data-lucide="external-link" class="h-3.5 w-3.5"></i>
+          </a>
         </div>
 
-        <div class="grid-bots">
-          <article class="spotlight-card bot-card reveal">
+        <div class="bento-grid grid grid-cols-1 gap-4 md:grid-cols-6">
+          <!-- Card 1 (Wide) -->
+          <article class="bento-card spotlight-card flex flex-col justify-between rounded-2xl p-6 md:col-span-3">
             <div>
-              <div class="bot-index">
-                <span>01 / E-COMMERCE</span>
-                <span class="bot-badge">LIVE</span>
+              <div class="mb-5 flex items-center justify-between">
+                <div class="grid h-10 w-10 place-items-center rounded-xl border border-white/10 bg-white/[0.04]">
+                  <i data-lucide="shopping-bag" class="h-5 w-5 text-white"></i>
+                </div>
+                <span class="rounded-full border border-white/10 bg-black px-2.5 py-1 font-mono text-[10px] text-zinc-400">ACTOR 01</span>
               </div>
-              <h3>Shopify Store Product &amp; Price Extractor</h3>
-              <p>Extracts products, prices, compare-at prices, availability, images, and variant counts from public Shopify stores via <code>/products.json</code>.</p>
+              <div class="mb-5 rounded-xl border border-white/10 bg-black/80 p-3.5 font-mono text-[11px] text-zinc-400">
+                <div class="flex justify-between text-zinc-500"><span>GET /products.json</span><span class="text-zinc-300">200 OK</span></div>
+                <div class="mt-1.5 text-zinc-200">variants: 14 &middot; compare_at_price: $128.00</div>
+              </div>
+              <h3 class="text-lg font-semibold tracking-tight text-white">Shopify Store Product &amp; Price Extractor</h3>
+              <p class="mt-2 text-sm text-zinc-400">Extracts products, prices, compare-at prices, availability, images, and variant counts from public Shopify stores via <code class="text-zinc-300">/products.json</code>.</p>
             </div>
-            <a class="bot-link" href="https://apify.com/abhinav1/shopify-store-product-price-extractor" target="_blank" rel="noopener noreferrer">Inspect Actor &rarr;</a>
+            <a href="https://apify.com/abhinav1/shopify-store-product-price-extractor" target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex items-center gap-1.5 text-xs font-medium text-white hover:underline">
+              <span>Inspect Actor</span><i data-lucide="arrow-right" class="h-3.5 w-3.5"></i>
+            </a>
           </article>
 
-          <article class="spotlight-card bot-card reveal delay-1">
+          <!-- Card 2 (Wide) -->
+          <article class="bento-card spotlight-card flex flex-col justify-between rounded-2xl p-6 md:col-span-3">
             <div>
-              <div class="bot-index">
-                <span>02 / HIRING SIGNALS</span>
-                <span class="bot-badge">LIVE</span>
+              <div class="mb-5 flex items-center justify-between">
+                <div class="grid h-10 w-10 place-items-center rounded-xl border border-white/10 bg-white/[0.04]">
+                  <i data-lucide="briefcase" class="h-5 w-5 text-white"></i>
+                </div>
+                <span class="rounded-full border border-white/10 bg-black px-2.5 py-1 font-mono text-[10px] text-zinc-400">ACTOR 02</span>
               </div>
-              <h3>AshbyHQ Jobs &amp; Hiring Companies Extractor</h3>
-              <p>Extracts live AshbyHQ job postings, hiring teams, remote status, and published salary/equity ranges from AI &amp; SaaS companies via JSON API.</p>
+              <div class="mb-5 rounded-xl border border-white/10 bg-black/80 p-3.5 font-mono text-[11px] text-zinc-400">
+                <div class="flex justify-between text-zinc-500"><span>AshbyHQ Job Board JSON</span><span class="text-zinc-300">HIRING SIGNAL</span></div>
+                <div class="mt-1.5 text-zinc-200">role: "Account Executive (US)" &middot; comp: $140k-$190k</div>
+              </div>
+              <h3 class="text-lg font-semibold tracking-tight text-white">AshbyHQ Jobs &amp; Hiring Companies B2B Lead Extractor</h3>
+              <p class="mt-2 text-sm text-zinc-400">Extracts live AshbyHQ job postings, hiring teams, remote status, and published salary/equity ranges from AI &amp; SaaS companies via JSON API.</p>
             </div>
-            <a class="bot-link" href="https://apify.com/abhinav1/ashbyhq-jobs-extractor" target="_blank" rel="noopener noreferrer">Inspect Actor &rarr;</a>
+            <a href="https://apify.com/abhinav1/ashbyhq-jobs-extractor" target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex items-center gap-1.5 text-xs font-medium text-white hover:underline">
+              <span>Inspect Actor</span><i data-lucide="arrow-right" class="h-3.5 w-3.5"></i>
+            </a>
           </article>
 
-          <article class="spotlight-card bot-card reveal delay-2">
+          <!-- Card 3 -->
+          <article class="bento-card spotlight-card flex flex-col justify-between rounded-2xl p-6 md:col-span-2">
             <div>
-              <div class="bot-index">
-                <span>03 / CREATOR &amp; MEDIA</span>
-                <span class="bot-badge">LIVE</span>
+              <div class="mb-5 flex items-center justify-between">
+                <div class="grid h-10 w-10 place-items-center rounded-xl border border-white/10 bg-white/[0.04]">
+                  <i data-lucide="newspaper" class="h-5 w-5 text-white"></i>
+                </div>
+                <span class="rounded-full border border-white/10 bg-black px-2.5 py-1 font-mono text-[10px] text-zinc-400">ACTOR 03</span>
               </div>
-              <h3>Substack Creators &amp; Newsletters Extractor</h3>
-              <p>Pure HTTP/JSON extractor for Substack newsletters, creators, subscriber tiers, contact emails, and publication posts.</p>
+              <h3 class="text-base font-semibold tracking-tight text-white">Substack Creators, Newsletters &amp; Posts Extractor</h3>
+              <p class="mt-2 text-sm text-zinc-400">Pure HTTP/JSON extractor for Substack newsletters, creators, subscriber tiers, contact emails, and publication posts.</p>
             </div>
-            <a class="bot-link" href="https://apify.com/abhinav1/substack-leads-extractor" target="_blank" rel="noopener noreferrer">Inspect Actor &rarr;</a>
+            <a href="https://apify.com/abhinav1/substack-leads-extractor" target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex items-center gap-1.5 text-xs font-medium text-white hover:underline">
+              <span>Inspect Actor</span><i data-lucide="arrow-right" class="h-3.5 w-3.5"></i>
+            </a>
           </article>
 
-          <article class="spotlight-card bot-card reveal">
+          <!-- Card 4 -->
+          <article class="bento-card spotlight-card flex flex-col justify-between rounded-2xl p-6 md:col-span-2">
             <div>
-              <div class="bot-index">
-                <span>04 / CONTACT ENRICHMENT</span>
-                <span class="bot-badge">LIVE</span>
+              <div class="mb-5 flex items-center justify-between">
+                <div class="grid h-10 w-10 place-items-center rounded-xl border border-white/10 bg-white/[0.04]">
+                  <i data-lucide="mail-check" class="h-5 w-5 text-white"></i>
+                </div>
+                <span class="rounded-full border border-white/10 bg-black px-2.5 py-1 font-mono text-[10px] text-zinc-400">ACTOR 04</span>
               </div>
-              <h3>Business Website Contact &amp; Social Extractor</h3>
-              <p>Extracts public business emails, phone numbers, metadata, and social profiles from company websites with automatic contact/about discovery.</p>
+              <h3 class="text-base font-semibold tracking-tight text-white">Business Website Contact, Email &amp; Social Extractor</h3>
+              <p class="mt-2 text-sm text-zinc-400">Extracts verified public business emails, phone numbers, metadata, and social profiles with automatic contact/about discovery.</p>
             </div>
-            <a class="bot-link" href="https://apify.com/abhinav1/business-website-lead-extractor" target="_blank" rel="noopener noreferrer">Inspect Actor &rarr;</a>
+            <a href="https://apify.com/abhinav1/business-website-lead-extractor" target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex items-center gap-1.5 text-xs font-medium text-white hover:underline">
+              <span>Inspect Actor</span><i data-lucide="arrow-right" class="h-3.5 w-3.5"></i>
+            </a>
           </article>
 
-          <article class="spotlight-card bot-card reveal delay-1">
+          <!-- Card 5 -->
+          <article class="bento-card spotlight-card flex flex-col justify-between rounded-2xl p-6 md:col-span-2">
             <div>
-              <div class="bot-index">
-                <span>05 / LOCAL B2B</span>
-                <span class="bot-badge">LIVE</span>
+              <div class="mb-5 flex items-center justify-between">
+                <div class="grid h-10 w-10 place-items-center rounded-xl border border-white/10 bg-white/[0.04]">
+                  <i data-lucide="map-pin" class="h-5 w-5 text-white"></i>
+                </div>
+                <span class="rounded-full border border-white/10 bg-black px-2.5 py-1 font-mono text-[10px] text-zinc-400">ACTOR 05</span>
               </div>
-              <h3>Local Business Directory &amp; OSM Lead Finder</h3>
-              <p>Finds local B2B business leads by category and city using OpenStreetMap (Nominatim + Overpass), with lightweight email and social enrichment.</p>
+              <h3 class="text-base font-semibold tracking-tight text-white">Local Business Directory &amp; OpenStreetMap Lead Finder</h3>
+              <p class="mt-2 text-sm text-zinc-400">Finds local B2B leads by category and US city using OpenStreetMap (Nominatim + Overpass), with website email enrichment.</p>
             </div>
-            <a class="bot-link" href="https://apify.com/abhinav1/local-business-osm-lead-finder" target="_blank" rel="noopener noreferrer">Inspect Actor &rarr;</a>
+            <a href="https://apify.com/abhinav1/local-business-osm-lead-finder" target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex items-center gap-1.5 text-xs font-medium text-white hover:underline">
+              <span>Inspect Actor</span><i data-lucide="arrow-right" class="h-3.5 w-3.5"></i>
+            </a>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="pricing">
-      <div class="container">
-        <div class="section-head reveal">
-          <div>
-            <span class="section-kicker">Transparent Pricing</span>
-            <h2>Built for lean outbound pipelines</h2>
-            <p class="section-sub">Settled securely via Wise Business link. Export billing classified under India RBI Purpose Code <code>P0802</code>.</p>
-          </div>
-        </div>
-
-        <div class="grid-pricing">
-          <div class="spotlight-card price-card featured reveal">
-            <div>
-              <div class="tier-name">Starter Instant Pack</div>
-              <div class="price">$49 <span>one-time</span></div>
-              <div class="tier-desc">1,050 verified public US B2B leads (includes 50 bonus rows).</div>
-              <ul class="tier-list">
-                <li>UTF-8 BOM CSV for Excel &amp; Sheets</li>
-                <li>1-click web table delivery view</li>
-                <li>Paid commercial invoice (P0802)</li>
-                <li>2x bounce-replacement guarantee</li>
-              </ul>
-            </div>
-            <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">Unlock via Wise &mdash; $49</a>
-          </div>
-
-          <div class="spotlight-card price-card reveal delay-1">
-            <div>
-              <div class="tier-name">Growth Weekly Autopilot</div>
-              <div class="price">$199<span>/mo</span></div>
-              <div class="tier-desc">1,000 fresh non-duplicate leads delivered every Monday.</div>
-              <ul class="tier-list">
-                <li>Zero overlap across weekly drops</li>
-                <li>Hash-rotated fresh partitions</li>
-                <li>Public US corporate MX verified</li>
-                <li>2x bounce-replacement guarantee</li>
-              </ul>
-            </div>
-            <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width:100%;">Start Growth &mdash; $199/mo</a>
-          </div>
-
-          <div class="spotlight-card price-card reveal delay-2">
-            <div>
-              <div class="tier-name">VIP Agency Sync</div>
-              <div class="price">$499<span>/mo</span></div>
-              <div class="tier-desc">Daily automated pipeline feeds tailored to your agency niches.</div>
-              <ul class="tier-list">
-                <li>Daily hiring &amp; e-commerce signals</li>
-                <li>Custom niche &amp; geography feeds</li>
-                <li>Priority 2x replacement queue</li>
-                <li>Dedicated async email desk</li>
-              </ul>
-            </div>
-            <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width:100%;">Start VIP &mdash; $499/mo</a>
-          </div>
         </div>
       </div>
     </section>
 
-    <section id="compliance">
-      <div class="container">
-        <div class="compliance-grid">
-          <div class="spotlight-card compliance-item reveal">
-            <h3>Public B2B Sources Only</h3>
-            <p>Collected strictly from publicly accessible corporate websites, job boards, and open directories. Zero leaked, breached, or private consumer data.</p>
+    <!-- RESEND-STYLE INFRASTRUCTURE PILLARS -->
+    <section id="architecture" class="border-t border-white/10 py-20">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="max-w-2xl">
+          <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-zinc-500">Deliverability Shield</span>
+          <h2 class="mt-2 text-3xl font-semibold tracking-[-0.03em] sm:text-5xl text-white">
+            Reach humans, <span class="text-zinc-500">not dead inboxes</span>
+          </h2>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">
+          <div class="space-y-3">
+            <i data-lucide="shield" class="h-5 w-5 text-white"></i>
+            <h3 class="text-base font-semibold text-white">Strict USA-Only B2B Gate</h3>
+            <p class="text-sm leading-relaxed text-zinc-400">Hard-blocks non-US TLDs, 50+ legal/abuse/system role prefixes, and private consumer records. Only public business listings pass.</p>
           </div>
-          <div class="spotlight-card compliance-item reveal delay-1">
-            <h3>2x Bounce-Replacement</h3>
-            <p>Every verified hard bounce reported from a delivered batch is replaced with two fresh, MX-verified public B2B records at zero additional cost.</p>
+          <div class="space-y-3">
+            <i data-lucide="repeat" class="h-5 w-5 text-white"></i>
+            <h3 class="text-base font-semibold text-white">2x Bounce-Replacement Guarantee</h3>
+            <p class="text-sm leading-relaxed text-zinc-400">Send us any verified hard bounce from a delivered dataset and receive two fresh MX-verified public B2B replacements free.</p>
           </div>
-          <div class="spotlight-card compliance-item reveal delay-2">
-            <h3>Export Compliance (P0802)</h3>
-            <p>Operated by Mukesh Kumar Sharma (Abhinav Data Systems, India). Every order includes a commercial receipt under RBI Purpose Code <code>P0802</code>.</p>
+          <div class="space-y-3">
+            <i data-lucide="file-check-2" class="h-5 w-5 text-white"></i>
+            <h3 class="text-base font-semibold text-white">Hash-Rotated &amp; P0802 Invoiced</h3>
+            <p class="text-sm leading-relaxed text-zinc-400">Zero overlap across industry buyers and weekly retainers, exported in UTF-8 BOM CSV with commercial invoices under RBI Code <code class="text-zinc-300">P0802</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-TIER PRICING -->
+    <section id="pricing" class="border-t border-white/10 py-20">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="mb-12">
+          <span class="font-mono text-[11px] uppercase tracking-[0.14em] text-zinc-500">Transparent Checkout</span>
+          <h2 class="mt-2 text-3xl font-semibold tracking-[-0.03em] sm:text-5xl bg-gradient-to-b from-white to-zinc-400 bg-clip-text text-transparent">
+            Predictable pricing, instant delivery
+          </h2>
+          <p class="mt-3 max-w-xl text-sm text-zinc-400 sm:text-base">
+            Direct Wise Business checkout. Automated delivery includes UTF-8 BOM CSV, 1-click Google Sheets web view, and Paid P0802 Invoice.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4 lg:grid-cols-3">
+          <!-- $49 Featured -->
+          <div class="spotlight-card flex flex-col justify-between rounded-2xl border-white/25 bg-gradient-to-b from-white/[0.06] to-[#09090b] p-7">
+            <div>
+              <div class="flex items-center justify-between font-mono text-xs text-zinc-300">
+                <span>STARTER INSTANT PACK</span>
+                <span class="rounded-full bg-white/10 px-2.5 py-0.5 text-[10px] text-white">POPULAR</span>
+              </div>
+              <div class="mt-4 flex items-baseline gap-1.5">
+                <span class="text-4xl font-semibold tracking-[-0.04em] text-white">$49</span>
+                <span class="text-sm text-zinc-400">one-time</span>
+              </div>
+              <p class="mt-2 text-sm text-zinc-400">1,050 verified public US B2B leads (includes 50 bonus rows).</p>
+              <ul class="mt-6 space-y-3 border-t border-white/10 pt-5 text-sm text-zinc-300">
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="h-4 w-4 text-white"></i><span>UTF-8 BOM CSV (Excel &amp; Sheets)</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="h-4 w-4 text-white"></i><span>1-Click Google Sheets Web View</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="h-4 w-4 text-white"></i><span>Paid Tax Invoice (Purpose Code P0802)</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="h-4 w-4 text-white"></i><span>2x Bounce-Replacement Guarantee</span></li>
+              </ul>
+            </div>
+            <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="btn-shimmer mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full bg-white py-3 text-sm font-semibold text-black transition hover:bg-zinc-200">
+              <span>Unlock via Wise &mdash; $49</span>
+              <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+            </a>
+          </div>
+
+          <!-- $199/mo -->
+          <div class="spotlight-card flex flex-col justify-between rounded-2xl p-7">
+            <div>
+              <div class="font-mono text-xs text-zinc-400">GROWTH WEEKLY AUTOPILOT</div>
+              <div class="mt-4 flex items-baseline gap-1">
+                <span class="text-4xl font-semibold tracking-[-0.04em] text-white">$199</span>
+                <span class="text-sm text-zinc-400">/mo</span>
+              </div>
+              <p class="mt-2 text-sm text-zinc-400">1,000 fresh non-duplicate leads delivered every Monday.</p>
+              <ul class="mt-6 space-y-3 border-t border-white/10 pt-5 text-sm text-zinc-300">
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="h-4 w-4 text-zinc-400"></i><span>Zero overlap with prior deliveries</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="h-4 w-4 text-zinc-400"></i><span>Hash-rotated fresh industry partitions</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="h-4 w-4 text-zinc-400"></i><span>Live DNS MX verified corporate emails</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="h-4 w-4 text-zinc-400"></i><span>2x Bounce-Replacement Guarantee</span></li>
+              </ul>
+            </div>
+            <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.03] py-3 text-sm font-medium text-white transition hover:border-white/30 hover:bg-white/[0.08]">
+              <span>Start Growth &mdash; $199/mo</span>
+              <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+            </a>
+          </div>
+
+          <!-- $499/mo -->
+          <div class="spotlight-card flex flex-col justify-between rounded-2xl p-7">
+            <div>
+              <div class="font-mono text-xs text-zinc-400">VIP AGENCY SYNC</div>
+              <div class="mt-4 flex items-baseline gap-1">
+                <span class="text-4xl font-semibold tracking-[-0.04em] text-white">$499</span>
+                <span class="text-sm text-zinc-400">/mo</span>
+              </div>
+              <p class="mt-2 text-sm text-zinc-400">Daily automated pipeline feeds built for high-volume agencies.</p>
+              <ul class="mt-6 space-y-3 border-t border-white/10 pt-5 text-sm text-zinc-300">
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="h-4 w-4 text-zinc-400"></i><span>Daily hiring &amp; storefront signals</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="h-4 w-4 text-zinc-400"></i><span>Custom niche &amp; US state targeting</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="h-4 w-4 text-zinc-400"></i><span>Priority 2x replacement queue</span></li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="h-4 w-4 text-zinc-400"></i><span>Dedicated async email desk</span></li>
+              </ul>
+            </div>
+            <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.03] py-3 text-sm font-medium text-white transition hover:border-white/30 hover:bg-white/[0.08]">
+              <span>Start VIP &mdash; $499/mo</span>
+              <i data-lucide="arrow-up-right" class="h-4 w-4"></i>
+            </a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="container footer-inner">
+  <footer class="relative z-10 border-t border-white/10 py-10 text-xs text-zinc-500">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6">
       <div>
-        <strong style="color:#fff;">Abhinav Data Systems</strong> &middot; Mukesh Kumar Sharma, India &middot; Purpose Code <code>P0802</code>
+        <strong class="text-white">Abhinav Data Systems</strong> &middot; Proprietor: Mukesh Kumar Sharma, India &middot; Export Code <code>P0802</code>
       </div>
-      <div class="footer-links">
-        <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer">Apify Store</a>
-        <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer">Wise Checkout</a>
+      <div class="flex items-center gap-6">
+        <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="transition hover:text-white">Apify Store</a>
+        <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="transition hover:text-white">Wise Payment</a>
       </div>
     </div>
   </footer>
 
+  <!-- Production Animation & Icon CDNs -->
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script>
     (function () {
-      // Smooth Scroll-Triggered Reveals
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('in-view');
-            io.unobserve(entry.target);
-          }
+      if (window.lucide) window.lucide.createIcons();
+
+      // Interactive Terminal Tabs
+      var payloads = {
+        ashby: '<span class="text-zinc-500">1</span>  {\n<span class="text-zinc-500">2</span>    <span class="text-zinc-400">"actor"</span>: <span class="text-white">"abhinav1/ashbyhq-jobs-extractor"</span>,\n<span class="text-zinc-500">3</span>    <span class="text-zinc-400">"signal"</span>: <span class="text-white">"Actively hiring US SDR / Sales"</span>,\n<span class="text-zinc-500">4</span>    <span class="text-zinc-400">"compliance"</span>: <span class="text-white">"US-ONLY | Public Corporate"</span>,\n<span class="text-zinc-500">5</span>    <span class="text-zinc-400">"mx_status"</span>: <span class="text-white">"VERIFIED (250 OK)"</span>,\n<span class="text-zinc-500">6</span>    <span class="text-zinc-400">"export_format"</span>: <span class="text-white">"UTF-8 BOM CSV + Sheets"</span>\n<span class="text-zinc-500">7</span>  }',
+        shopify: '<span class="text-zinc-500">1</span>  {\n<span class="text-zinc-500">2</span>    <span class="text-zinc-400">"actor"</span>: <span class="text-white">"abhinav1/shopify-store-product-price-extractor"</span>,\n<span class="text-zinc-500">3</span>    <span class="text-zinc-400">"endpoint"</span>: <span class="text-white">"/products.json?limit=250"</span>,\n<span class="text-zinc-500">4</span>    <span class="text-zinc-400">"hook"</span>: <span class="text-white">"Broken Lead Rescue | Storefront Active"</span>,\n<span class="text-zinc-500">5</span>    <span class="text-zinc-400">"mx_status"</span>: <span class="text-white">"VERIFIED (250 OK)"</span>,\n<span class="text-zinc-500">6</span>    <span class="text-zinc-400">"guarantee"</span>: <span class="text-white">"2x Free Bounce-Replacement"</span>\n<span class="text-zinc-500">7</span>  }',
+        osm: '<span class="text-zinc-500">1</span>  {\n<span class="text-zinc-500">2</span>    <span class="text-zinc-400">"actor"</span>: <span class="text-white">"abhinav1/local-business-osm-lead-finder"</span>,\n<span class="text-zinc-500">3</span>    <span class="text-zinc-400">"query"</span>: <span class="text-white">"Dentists in Austin, Texas"</span>,\n<span class="text-zinc-500">4</span>    <span class="text-zinc-400">"source"</span>: <span class="text-white">"OpenStreetMap + Public Site Contact"</span>,\n<span class="text-zinc-500">5</span>    <span class="text-zinc-400">"mx_status"</span>: <span class="text-white">"VERIFIED (250 OK)"</span>,\n<span class="text-zinc-500">6</span>    <span class="text-zinc-400">"dedupe"</span>: <span class="text-white">"SHA-256 Anti-Clash Vault"</span>\n<span class="text-zinc-500">7</span>  }'
+      };
+      document.querySelectorAll('.term-tab').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.term-tab').forEach(function (b) {
+            b.className = 'term-tab rounded-md border border-transparent px-2.5 py-1 text-zinc-400 transition hover:text-white';
+          });
+          btn.className = 'term-tab rounded-md border border-white/25 bg-white/10 px-2.5 py-1 text-white transition';
+          var pre = document.getElementById('terminal-code');
+          if (pre) pre.innerHTML = '<code>' + (payloads[btn.getAttribute('data-tab')] || payloads.ashby) + '</code>';
         });
-      }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+      });
 
-      document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+      // Cursor Spotlight Glow
+      if (window.matchMedia('(pointer: fine)').matches) {
+        document.querySelectorAll('.spotlight-card').forEach(function (card) {
+          card.addEventListener('pointermove', function (e) {
+            var r = card.getBoundingClientRect();
+            card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+            card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+          }, { passive: true });
+        });
+      }
 
-      // Live Count-Up Metrics on scroll
+      // Interactive HTML5 Canvas Starfield & Perspective Horizon Grid
+      var canvas = document.getElementById('bg-canvas');
+      if (canvas && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        var ctx = canvas.getContext('2d');
+        var w = 0, h = 0, stars = [];
+        function resize() {
+          w = canvas.width = window.innerWidth;
+          h = canvas.height = window.innerHeight;
+          stars = Array.from({ length: w < 640 ? 45 : 95 }, function () {
+            return { x: Math.random() * w, y: Math.random() * h, r: Math.random() * 1.2 + 0.3, v: Math.random() * 0.16 + 0.04, a: Math.random() * 0.48 + 0.15 };
+          });
+        }
+        resize();
+        window.addEventListener('resize', resize, { passive: true });
+
+        function drawBg() {
+          ctx.clearRect(0, 0, w, h);
+          ctx.strokeStyle = 'rgba(255,255,255,0.032)';
+          ctx.lineWidth = 1;
+          var cx = w * 0.5;
+          for (var i = -6; i <= 6; i++) {
+            ctx.beginPath();
+            ctx.moveTo(cx + i * 70, 0);
+            ctx.lineTo(cx + i * 260, h * 0.72);
+            ctx.stroke();
+          }
+          for (var j = 0; j < stars.length; j++) {
+            var s = stars[j];
+            s.y -= s.v;
+            if (s.y < -2) { s.y = h + 2; s.x = Math.random() * w; }
+            ctx.fillStyle = 'rgba(255,255,255,' + s.a + ')';
+            ctx.beginPath();
+            ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          requestAnimationFrame(drawBg);
+        }
+        requestAnimationFrame(drawBg);
+      }
+
+      // Lenis Inertia Smooth Scroll + GSAP ScrollTrigger (zero opacity-0 traps!)
+      if (window.gsap && window.ScrollTrigger) {
+        gsap.registerPlugin(ScrollTrigger);
+
+        if (window.Lenis && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          var lenis = new Lenis({ duration: 1.15, smoothWheel: true, wheelMultiplier: 0.95 });
+          lenis.on('scroll', ScrollTrigger.update);
+          gsap.ticker.add(function (time) { lenis.raf(time * 1000); });
+          gsap.ticker.lagSmoothing(0);
+        }
+
+        // Scroll Progress Beam
+        gsap.to('#scroll-progress', {
+          scaleX: 1,
+          ease: 'none',
+          scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: true }
+        });
+
+        // Word-by-word masked hero reveal (each word carries its own metallic gradient)
+        var title = document.getElementById('hero-title');
+        if (title) {
+          var words = title.textContent.trim().split(/\s+/);
+          title.innerHTML = words.map(function (wd) {
+            return '<span class="word-mask"><span class="word-inner">' + wd + '</span></span>';
+          }).join(' ');
+          gsap.fromTo('#hero-title .word-inner',
+            { y: 14 },
+            {
+              y: 0,
+              duration: 0.45,
+              stagger: 0.03,
+              ease: 'power3.out'
+            }
+          );
+        }
+
+        gsap.fromTo('.hero-fade',
+          { y: 14 },
+          { y: 0, duration: 0.65, stagger: 0.08, ease: 'power3.out' }
+        );
+
+        // Scrub-linked 3D perspective card tilt flattening smoothly on scroll
+        gsap.fromTo('#hero-3d-mockup',
+          { rotateX: 12, scale: 0.96 },
+          {
+            rotateX: 0,
+            scale: 1,
+            ease: 'none',
+            scrollTrigger: {
+              trigger: '#hero-3d-mockup',
+              start: 'top 92%',
+              end: 'top 25%',
+              scrub: 0.8
+            }
+          }
+        );
+
+        // Smooth lift on Bento Cards (always visible, never trapped invisible)
+        gsap.fromTo('.bento-card',
+          { y: 20 },
+          {
+            y: 0,
+            duration: 0.6,
+            stagger: 0.06,
+            ease: 'power3.out',
+            scrollTrigger: { trigger: '.bento-grid', start: 'top 90%', once: true }
+          }
+        );
+      }
+
+      // Live Count-Up Metrics (animate cleanly from 60% -> 100% over 700ms so always readable)
       var countIo = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
           if (!entry.isIntersecting) return;
           var el = entry.target;
           countIo.unobserve(el);
-          var target = parseFloat(el.getAttribute('data-target') || '0');
+          var target = parseFloat(el.getAttribute('data-count') || '0');
           var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
           var prefix = el.getAttribute('data-prefix') || '';
           var suffix = el.getAttribute('data-suffix') || '';
           var useComma = el.getAttribute('data-comma') === 'true';
           var start = performance.now();
-          var duration = 1200;
-
-          function frame(now) {
-            var p = Math.min(1, (now - start) / duration);
-            var eased = 1 - Math.pow(1 - p, 4);
-            var val = target * eased;
-            var formatted = decimals > 0 ? val.toFixed(decimals) : Math.round(val).toString();
-            if (useComma) formatted = Number(formatted).toLocaleString('en-US');
-            el.textContent = prefix + formatted + suffix;
-            if (p < 1) requestAnimationFrame(frame);
+          function step(now) {
+            var p = Math.min(1, (now - start) / 420);
+            var eased = 1 - Math.pow(1 - p, 3);
+            var val = target * (0.75 + 0.25 * eased);
+            var str = decimals > 0 ? val.toFixed(decimals) : Math.round(val).toString();
+            if (useComma) str = Number(str).toLocaleString('en-US');
+            el.textContent = prefix + str + suffix;
+            if (p < 1) requestAnimationFrame(step);
           }
-          requestAnimationFrame(frame);
+          requestAnimationFrame(step);
         });
-      }, { threshold: 0.4 });
-
-      document.querySelectorAll('[data-target]').forEach(function (el) { countIo.observe(el); });
-
-      // Cursor-Tracking Spotlight Glow (desktop pointers)
-      if (window.matchMedia('(pointer: fine)').matches) {
-        document.querySelectorAll('.spotlight-card').forEach(function (card) {
-          card.addEventListener('pointermove', function (e) {
-            var rect = card.getBoundingClientRect();
-            card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
-            card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
-          }, { passive: true });
-        });
-      }
+      }, { threshold: 0.25 });
+      document.querySelectorAll('[data-count]').forEach(function (el) { countIo.observe(el); });
     })();
   </script>
 </body>
