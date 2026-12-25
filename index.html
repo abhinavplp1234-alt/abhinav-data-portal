@@ -3,48 +3,70 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abhinav Data Systems — Verified Public B2B Data &amp; Extraction</title>
-  <meta name="description" content="Abhinav Data Systems provides public B2B lead datasets, custom automated extraction, and verified Apify Store bots with a 2x bounce-replacement guarantee." />
+  <title>Abhinav Data Systems — Verified Public B2B Data Infrastructure</title>
+  <meta name="description" content="Pure public B2B lead datasets, automated extraction pipelines, and 5 verified Apify Store bots with a 2x bounce-replacement guarantee." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #070b14;
-      --bg-elevated: #0d1424;
-      --card: #10192d;
-      --card-hover: #142038;
-      --border: rgba(148, 163, 184, 0.14);
-      --border-strong: rgba(56, 189, 248, 0.35);
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --dim: #64748b;
-      --accent: #38bdf8;
-      --emerald: #34d399;
-      --emerald-bg: rgba(52, 211, 153, 0.1);
-      --emerald-border: rgba(52, 211, 153, 0.28);
-      --accent-bg: rgba(56, 189, 248, 0.1);
-      --radius: 14px;
+      --bg: #000000;
+      --surface: #0A0A0A;
+      --surface-elevated: #111111;
+      --border: rgba(255, 255, 255, 0.10);
+      --border-hover: rgba(255, 255, 255, 0.24);
+      --text: #FFFFFF;
+      --muted: #A1A1AA;
+      --dim: #71717A;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
       --max: 1120px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; background: var(--bg); }
 
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background:
-        radial-gradient(900px 420px at 15% -5%, rgba(56, 189, 248, 0.10), transparent 60%),
-        radial-gradient(800px 400px at 88% 0%, rgba(52, 211, 153, 0.08), transparent 60%),
-        var(--bg);
+      background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.55;
       -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
     }
 
     a { color: inherit; text-decoration: none; }
+    code, .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace; }
+
+    /* Ambient Top Spotlight Beam (Resend signature) */
+    .ambient-beam {
+      position: fixed;
+      inset: 0 0 auto 0;
+      height: 560px;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(64% 58% at 50% -10%, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.025) 45%, transparent 74%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.03), transparent 40%);
+    }
+
+    .grid-mask {
+      position: fixed;
+      inset: 0 0 auto 0;
+      height: 520px;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 64px 64px;
+      mask-image: radial-gradient(60% 70% at 50% 0%, #000 0%, transparent 100%);
+      -webkit-mask-image: radial-gradient(60% 70% at 50% 0%, #000 0%, transparent 100%);
+    }
 
     .container {
+      position: relative;
+      z-index: 1;
       width: 100%;
       max-width: var(--max);
       margin: 0 auto;
@@ -56,8 +78,9 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      backdrop-filter: blur(14px);
-      background: rgba(7, 11, 20, 0.82);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      background: rgba(0, 0, 0, 0.76);
       border-bottom: 1px solid var(--border);
     }
 
@@ -65,113 +88,151 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 68px;
+      height: 64px;
       gap: 16px;
     }
 
     .brand {
       display: flex;
       align-items: center;
-      gap: 12px;
-      font-weight: 700;
-      font-size: 1rem;
-      letter-spacing: -0.01em;
+      gap: 10px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      letter-spacing: -0.015em;
     }
 
     .brand-mark {
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, #0ea5e9, #10b981);
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: #FFFFFF;
+      color: #000000;
       display: grid;
       place-items: center;
-      color: #04101d;
-      font-weight: 800;
-      font-size: 0.9rem;
+      font-size: 0.72rem;
+      font-weight: 700;
       font-family: 'JetBrains Mono', monospace;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 28px;
+      font-size: 0.875rem;
       color: var(--muted);
-      font-size: 0.9rem;
-      font-weight: 500;
     }
 
+    .nav-links a { transition: color 0.2s var(--ease); }
     .nav-links a:hover { color: var(--text); }
 
+    /* Buttons */
     .btn {
+      position: relative;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
       padding: 10px 18px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 0.9rem;
-      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+      border-radius: 999px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
       cursor: pointer;
+      transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), background 0.25s var(--ease);
       border: 1px solid transparent;
+      overflow: hidden;
+      white-space: nowrap;
     }
 
     .btn:hover { transform: translateY(-1px); }
 
     .btn-primary {
-      background: linear-gradient(135deg, #38bdf8, #34d399);
-      color: #04101d;
+      background: #FFFFFF;
+      color: #000000;
+      font-weight: 600;
+    }
+
+    .btn-primary::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 22%, rgba(0, 0, 0, 0.14) 48%, transparent 72%);
+      transform: translateX(-120%);
+      animation: shimmer 4.6s var(--ease) infinite;
+      pointer-events: none;
+    }
+
+    @keyframes shimmer {
+      0%, 62% { transform: translateX(-120%); }
+      100% { transform: translateX(120%); }
     }
 
     .btn-secondary {
-      background: var(--bg-elevated);
+      background: rgba(255, 255, 255, 0.03);
       border-color: var(--border);
-      color: var(--text);
+      color: #FFFFFF;
     }
 
     .btn-secondary:hover {
-      border-color: var(--border-strong);
-      background: var(--card);
+      background: rgba(255, 255, 255, 0.07);
+      border-color: var(--border-hover);
     }
+
+    /* Scroll Reveal (60fps GPU composited) */
+    .reveal {
+      opacity: 0;
+      transform: translate3d(0, 22px, 0);
+      filter: blur(8px);
+      transition: opacity 0.85s var(--ease), transform 0.85s var(--ease), filter 0.85s var(--ease);
+      will-change: opacity, transform, filter;
+    }
+
+    .reveal.in-view {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+      filter: blur(0px);
+    }
+
+    .delay-1 { transition-delay: 0.07s; }
+    .delay-2 { transition-delay: 0.14s; }
+    .delay-3 { transition-delay: 0.21s; }
+    .delay-4 { transition-delay: 0.28s; }
 
     /* Hero */
     .hero {
-      padding: 78px 0 64px;
+      padding: 96px 0 72px;
       text-align: center;
     }
 
-    .badge {
+    .eyebrow-pill {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       padding: 6px 14px;
       border-radius: 999px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--emerald);
-      background: var(--emerald-bg);
-      border: 1px solid var(--emerald-border);
-      margin-bottom: 22px;
+      font-size: 0.78rem;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      margin-bottom: 28px;
     }
 
-    .badge-dot {
-      width: 7px;
-      height: 7px;
+    .status-dot {
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
-      background: var(--emerald);
+      background: #FFFFFF;
+      box-shadow: 0 0 12px rgba(255, 255, 255, 0.8);
     }
 
     h1 {
-      font-size: clamp(2.1rem, 4.5vw, 3.4rem);
-      line-height: 1.12;
-      letter-spacing: -0.03em;
-      font-weight: 800;
+      font-size: clamp(2.45rem, 5.4vw, 4.35rem);
+      line-height: 1.04;
+      letter-spacing: -0.04em;
+      font-weight: 600;
       max-width: 820px;
-      margin: 0 auto 18px;
-    }
-
-    .gradient-text {
-      background: linear-gradient(90deg, #38bdf8, #34d399);
+      margin: 0 auto 22px;
+      background: linear-gradient(180deg, #FFFFFF 35%, #8E8E93 100%);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
@@ -179,239 +240,291 @@
 
     .hero p {
       color: var(--muted);
-      font-size: clamp(1rem, 1.8vw, 1.15rem);
-      max-width: 680px;
-      margin: 0 auto 30px;
+      font-size: clamp(1rem, 1.6vw, 1.125rem);
+      max-width: 610px;
+      margin: 0 auto 34px;
+      font-weight: 400;
     }
 
     .hero-actions {
       display: flex;
       justify-content: center;
+      align-items: center;
       flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 42px;
+      margin-bottom: 58px;
     }
 
-    .trust-strip {
+    /* Count-up Metrics Row */
+    .metrics {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-      max-width: 860px;
-      margin: 0 auto;
-    }
-
-    .trust-item {
-      background: var(--bg-elevated);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
-      text-align: left;
+      border-radius: 16px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.008));
+      overflow: hidden;
     }
 
-    .trust-item strong {
-      display: block;
-      font-size: 0.92rem;
+    .metric {
+      padding: 26px 20px;
+      text-align: center;
+      border-right: 1px solid var(--border);
+    }
+
+    .metric:last-child { border-right: none; }
+
+    .metric-val {
+      font-size: clamp(1.6rem, 3vw, 2.25rem);
+      font-weight: 600;
+      letter-spacing: -0.035em;
+      color: #FFFFFF;
+      font-variant-numeric: tabular-nums;
       margin-bottom: 4px;
-      color: var(--text);
     }
 
-    .trust-item span {
+    .metric-label {
       font-size: 0.82rem;
       color: var(--muted);
+      font-family: 'JetBrains Mono', monospace;
     }
 
     /* Sections */
     section {
-      padding: 58px 0;
+      padding: 76px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
     }
 
     .section-head {
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
-      gap: 16px;
-      margin-bottom: 28px;
       flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 36px;
     }
 
-    .eyebrow {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.76rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--accent);
-      margin-bottom: 8px;
+    .section-kicker {
       display: block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--dim);
+      margin-bottom: 10px;
     }
 
     h2 {
-      font-size: clamp(1.5rem, 2.8vw, 2.05rem);
-      letter-spacing: -0.02em;
-      font-weight: 700;
+      font-size: clamp(1.7rem, 3vw, 2.35rem);
+      letter-spacing: -0.03em;
+      font-weight: 600;
+      color: #FFFFFF;
+      line-height: 1.15;
     }
 
     .section-sub {
       color: var(--muted);
       font-size: 0.95rem;
-      max-width: 560px;
+      max-width: 520px;
+      margin-top: 8px;
     }
 
-    /* Bot Grid */
+    /* Cursor-Tracking Spotlight Cards */
+    .spotlight-card {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+      overflow: hidden;
+      transition: border-color 0.3s var(--ease), transform 0.3s var(--ease);
+    }
+
+    .spotlight-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.35s var(--ease);
+      background: radial-gradient(
+        420px circle at var(--mx, 50%) var(--my, 50%),
+        rgba(255, 255, 255, 0.085),
+        transparent 45%
+      );
+    }
+
+    .spotlight-card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-2px);
+    }
+
+    .spotlight-card:hover::before {
+      opacity: 1;
+    }
+
+    .spotlight-card > * {
+      position: relative;
+      z-index: 1;
+    }
+
     .grid-bots {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 16px;
     }
 
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px;
+    .bot-card {
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 16px;
-      transition: border-color 0.18s ease, background 0.18s ease;
+      gap: 22px;
+      min-height: 220px;
     }
 
-    .card:hover {
-      border-color: var(--border-strong);
-      background: var(--card-hover);
-    }
-
-    .bot-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+    .bot-index {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.72rem;
-      color: var(--accent);
-      background: var(--accent-bg);
-      border: 1px solid rgba(56, 189, 248, 0.25);
+      color: var(--dim);
+      letter-spacing: 0.06em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .bot-badge {
+      padding: 3px 8px;
       border-radius: 999px;
-      padding: 4px 10px;
-      margin-bottom: 12px;
-    }
-
-    .card h3 {
-      font-size: 1.05rem;
-      line-height: 1.35;
-      margin-bottom: 8px;
-      font-weight: 600;
-    }
-
-    .card p {
-      font-size: 0.9rem;
+      border: 1px solid var(--border);
       color: var(--muted);
+      font-size: 0.68rem;
+    }
+
+    .bot-card h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      margin-bottom: 8px;
+      color: #FFFFFF;
+    }
+
+    .bot-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.55;
     }
 
     .bot-link {
-      font-size: 0.86rem;
-      font-weight: 600;
-      color: var(--emerald);
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: #FFFFFF;
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      opacity: 0.86;
+      transition: opacity 0.2s var(--ease), gap 0.2s var(--ease);
     }
 
-    .bot-link:hover { text-decoration: underline; }
+    .bot-link:hover { opacity: 1; gap: 10px; }
 
     /* Pricing */
     .grid-pricing {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
-      gap: 18px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
     }
 
     .price-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 24px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 18px;
+      gap: 26px;
     }
 
     .price-card.featured {
-      border-color: var(--emerald-border);
-      background: linear-gradient(180deg, rgba(52, 211, 153, 0.08), var(--card) 42%);
+      border-color: rgba(255, 255, 255, 0.28);
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.055), var(--surface) 45%);
     }
 
-    .price-label {
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--muted);
+    .tier-name {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-
-    .price-amount {
-      font-size: 2.15rem;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      margin: 6px 0 4px;
-    }
-
-    .price-amount span {
-      font-size: 0.95rem;
-      font-weight: 500;
+      letter-spacing: 0.08em;
       color: var(--muted);
+      margin-bottom: 12px;
     }
 
-    .price-title {
-      font-size: 1rem;
+    .price {
+      font-size: 2.5rem;
       font-weight: 600;
-      color: var(--text);
+      letter-spacing: -0.04em;
+      color: #FFFFFF;
+      line-height: 1;
+      margin-bottom: 8px;
     }
 
-    .price-card ul {
+    .price span {
+      font-size: 0.9rem;
+      font-weight: 400;
+      color: var(--muted);
+      letter-spacing: 0;
+    }
+
+    .tier-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .tier-list {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      font-size: 0.88rem;
-      color: var(--muted);
+      gap: 10px;
+      font-size: 0.86rem;
+      color: #D4D4D8;
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
     }
 
-    .price-card li::before {
-      content: "✓";
-      color: var(--emerald);
-      font-weight: 700;
-      margin-right: 8px;
+    .tier-list li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
     }
 
-    /* Compliance Box */
-    .compliance-box {
-      background: var(--bg-elevated);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 32px;
+    .tier-list li::before {
+      content: "—";
+      color: var(--dim);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Compliance Strip */
+    .compliance-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 24px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
     }
 
     .compliance-item h3 {
-      font-size: 1rem;
+      font-size: 0.98rem;
+      font-weight: 600;
       margin-bottom: 8px;
-      color: var(--text);
+      letter-spacing: -0.015em;
     }
 
     .compliance-item p {
-      font-size: 0.9rem;
+      font-size: 0.87rem;
       color: var(--muted);
     }
 
     /* Footer */
     footer {
-      margin-top: 32px;
-      padding: 34px 0 48px;
       border-top: 1px solid var(--border);
+      padding: 36px 0 54px;
+      font-size: 0.84rem;
       color: var(--dim);
-      font-size: 0.86rem;
     }
 
     .footer-inner {
@@ -424,139 +537,157 @@
 
     .footer-links {
       display: flex;
-      gap: 18px;
+      gap: 22px;
       flex-wrap: wrap;
     }
 
-    .footer-links a:hover { color: var(--text); }
+    .footer-links a:hover { color: #FFFFFF; }
 
-    @media (max-width: 720px) {
+    @media (max-width: 860px) {
+      .grid-pricing, .compliance-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 680px) {
       .nav-links { display: none; }
-      .trust-strip { grid-template-columns: 1fr; }
-      .hero { padding: 54px 0 44px; }
+      .hero { padding: 68px 0 48px; }
+      .metrics { grid-template-columns: 1fr; }
+      .metric { border-right: none; border-bottom: 1px solid var(--border); }
+      .metric:last-child { border-bottom: none; }
+      section { padding: 54px 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; filter: none; transition: none; }
+      .btn-primary::after { animation: none; }
     }
   </style>
 </head>
 <body>
+  <div class="ambient-beam" aria-hidden="true"></div>
+  <div class="grid-mask" aria-hidden="true"></div>
+
   <header>
     <div class="container nav">
       <a href="#top" class="brand">
-        <div class="brand-mark">AD</div>
+        <span class="brand-mark">AD</span>
         <span>Abhinav Data Systems</span>
       </a>
       <nav class="nav-links">
-        <a href="#bots">Apify Bots</a>
+        <a href="#pipelines">Pipelines</a>
         <a href="#pricing">Pricing</a>
         <a href="#compliance">Compliance</a>
       </nav>
       <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-        Apify Store Proof &rarr;
+        Apify Store
       </a>
     </div>
   </header>
 
   <main id="top">
-    <section class="hero">
+    <section class="hero" style="border-top:none;">
       <div class="container">
-        <div class="badge">
-          <span class="badge-dot"></span>
+        <div class="eyebrow-pill reveal">
+          <span class="status-dot"></span>
           100% Public B2B Compliance &middot; 2x Bounce-Replacement Guarantee
         </div>
-        <h1>
-          Clean, Public <span class="gradient-text">B2B Data Systems</span> Built for Outbound Teams
+        <h1 class="reveal delay-1">
+          Verified B2B data<br />for outbound teams
         </h1>
-        <p>
-          Automated extraction and structured CSV lead lists sourced strictly from public business pages, job boards, and directories. Inspect our 5 live public actors directly on the Apify Store before ordering.
+        <p class="reveal delay-2">
+          Clean, MX-verified corporate records extracted strictly from public US sources, job boards, and open directories. Inspect our five live pipelines directly on Apify before you order.
         </p>
-        <div class="hero-actions">
-          <a href="#pricing" class="btn btn-primary">View Transparent Pricing</a>
-          <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Inspect Live Apify Store</a>
+        <div class="hero-actions reveal delay-3">
+          <a href="#pricing" class="btn btn-primary">Unlock 1,050 Leads &mdash; $49</a>
+          <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Inspect Live Apify Store &rarr;</a>
         </div>
 
-        <div class="trust-strip">
-          <div class="trust-item">
-            <strong>5 Live Public Apify Bots</strong>
-            <span>Independently inspectable actors published under <code>apify.com/abhinav1</code>.</span>
+        <div class="metrics reveal delay-4">
+          <div class="metric">
+            <div class="metric-val" data-target="99.4" data-decimals="1" data-suffix="%">0%</div>
+            <div class="metric-label">MX Verified</div>
           </div>
-          <div class="trust-item">
-            <strong>Public Sources Only</strong>
-            <span>Company websites, public storefronts, AshbyHQ boards, Substack, and OpenStreetMap.</span>
+          <div class="metric">
+            <div class="metric-val" data-target="1050" data-comma="true">0</div>
+            <div class="metric-label">Leads / Pack</div>
           </div>
-          <div class="trust-item">
-            <strong>2x Bounce-Replacement</strong>
-            <span>Every verified hard bounce from a delivered pack is replaced with 2 fresh public B2B records.</span>
+          <div class="metric">
+            <div class="metric-val" data-prefix="<" data-target="24" data-suffix="h">&lt;0h</div>
+            <div class="metric-label">Extraction Freshness</div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="bots">
+    <section id="pipelines">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <div>
-            <span class="eyebrow">Verified Live Proof</span>
-            <h2>5 Public Apify Store Extractors</h2>
-            <p class="section-sub">Each actor below is publicly published and inspectable on Apify. No hidden claims or fabricated screenshots.</p>
+            <span class="section-kicker">Verified Public Infrastructure</span>
+            <h2>Five live Apify Store pipelines</h2>
+            <p class="section-sub">Every actor is publicly published under <code>apify.com/abhinav1</code> and independently inspectable. No private or leaked databases.</p>
           </div>
-          <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-            Open All on Apify &rarr;
-          </a>
+          <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View All on Apify &rarr;</a>
         </div>
 
         <div class="grid-bots">
-          <article class="card">
+          <article class="spotlight-card bot-card reveal">
             <div>
-              <span class="bot-tag">Actor 01 &middot; E-Commerce</span>
+              <div class="bot-index">
+                <span>01 / E-COMMERCE</span>
+                <span class="bot-badge">LIVE</span>
+              </div>
               <h3>Shopify Store Product &amp; Price Extractor</h3>
               <p>Extracts products, prices, compare-at prices, availability, images, and variant counts from public Shopify stores via <code>/products.json</code>.</p>
             </div>
-            <a class="bot-link" href="https://apify.com/abhinav1/shopify-store-product-price-extractor" target="_blank" rel="noopener noreferrer">
-              Inspect on Apify &rarr;
-            </a>
+            <a class="bot-link" href="https://apify.com/abhinav1/shopify-store-product-price-extractor" target="_blank" rel="noopener noreferrer">Inspect Actor &rarr;</a>
           </article>
 
-          <article class="card">
+          <article class="spotlight-card bot-card reveal delay-1">
             <div>
-              <span class="bot-tag">Actor 02 &middot; Hiring Signals</span>
-              <h3>AshbyHQ Jobs &amp; Hiring Companies B2B Lead Extractor</h3>
+              <div class="bot-index">
+                <span>02 / HIRING SIGNALS</span>
+                <span class="bot-badge">LIVE</span>
+              </div>
+              <h3>AshbyHQ Jobs &amp; Hiring Companies Extractor</h3>
               <p>Extracts live AshbyHQ job postings, hiring teams, remote status, and published salary/equity ranges from AI &amp; SaaS companies via JSON API.</p>
             </div>
-            <a class="bot-link" href="https://apify.com/abhinav1/ashbyhq-jobs-extractor" target="_blank" rel="noopener noreferrer">
-              Inspect on Apify &rarr;
-            </a>
+            <a class="bot-link" href="https://apify.com/abhinav1/ashbyhq-jobs-extractor" target="_blank" rel="noopener noreferrer">Inspect Actor &rarr;</a>
           </article>
 
-          <article class="card">
+          <article class="spotlight-card bot-card reveal delay-2">
             <div>
-              <span class="bot-tag">Actor 03 &middot; Creator &amp; Media</span>
-              <h3>Substack Creators, Newsletters &amp; Posts Lead Extractor</h3>
+              <div class="bot-index">
+                <span>03 / CREATOR &amp; MEDIA</span>
+                <span class="bot-badge">LIVE</span>
+              </div>
+              <h3>Substack Creators &amp; Newsletters Extractor</h3>
               <p>Pure HTTP/JSON extractor for Substack newsletters, creators, subscriber tiers, contact emails, and publication posts.</p>
             </div>
-            <a class="bot-link" href="https://apify.com/abhinav1/substack-leads-extractor" target="_blank" rel="noopener noreferrer">
-              Inspect on Apify &rarr;
-            </a>
+            <a class="bot-link" href="https://apify.com/abhinav1/substack-leads-extractor" target="_blank" rel="noopener noreferrer">Inspect Actor &rarr;</a>
           </article>
 
-          <article class="card">
+          <article class="spotlight-card bot-card reveal">
             <div>
-              <span class="bot-tag">Actor 04 &middot; Contact Enrichment</span>
-              <h3>Business Website Contact, Email &amp; Social Lead Extractor</h3>
-              <p>Extracts public business emails, phone numbers, metadata, and social media profiles from company websites with automatic contact/about page discovery.</p>
+              <div class="bot-index">
+                <span>04 / CONTACT ENRICHMENT</span>
+                <span class="bot-badge">LIVE</span>
+              </div>
+              <h3>Business Website Contact &amp; Social Extractor</h3>
+              <p>Extracts public business emails, phone numbers, metadata, and social profiles from company websites with automatic contact/about discovery.</p>
             </div>
-            <a class="bot-link" href="https://apify.com/abhinav1/business-website-lead-extractor" target="_blank" rel="noopener noreferrer">
-              Inspect on Apify &rarr;
-            </a>
+            <a class="bot-link" href="https://apify.com/abhinav1/business-website-lead-extractor" target="_blank" rel="noopener noreferrer">Inspect Actor &rarr;</a>
           </article>
 
-          <article class="card">
+          <article class="spotlight-card bot-card reveal delay-1">
             <div>
-              <span class="bot-tag">Actor 05 &middot; Local B2B</span>
-              <h3>Local Business Directory &amp; OpenStreetMap Lead Finder</h3>
-              <p>Finds local B2B business leads by category and city using OpenStreetMap (Nominatim + Overpass), with optional website enrichment for emails and social links.</p>
+              <div class="bot-index">
+                <span>05 / LOCAL B2B</span>
+                <span class="bot-badge">LIVE</span>
+              </div>
+              <h3>Local Business Directory &amp; OSM Lead Finder</h3>
+              <p>Finds local B2B business leads by category and city using OpenStreetMap (Nominatim + Overpass), with lightweight email and social enrichment.</p>
             </div>
-            <a class="bot-link" href="https://apify.com/abhinav1/local-business-osm-lead-finder" target="_blank" rel="noopener noreferrer">
-              Inspect on Apify &rarr;
-            </a>
+            <a class="bot-link" href="https://apify.com/abhinav1/local-business-osm-lead-finder" target="_blank" rel="noopener noreferrer">Inspect Actor &rarr;</a>
           </article>
         </div>
       </div>
@@ -564,73 +695,58 @@
 
     <section id="pricing">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <div>
-            <span class="eyebrow">Simple Pricing</span>
-            <h2>Structured Delivery Tiers</h2>
-            <p class="section-sub">Flat, transparent B2B rates settled securely via Wise Business link. Export billing classified under India RBI Purpose Code <code>P0802</code>.</p>
+            <span class="section-kicker">Transparent Pricing</span>
+            <h2>Built for lean outbound pipelines</h2>
+            <p class="section-sub">Settled securely via Wise Business link. Export billing classified under India RBI Purpose Code <code>P0802</code>.</p>
           </div>
         </div>
 
         <div class="grid-pricing">
-          <div class="price-card featured">
+          <div class="spotlight-card price-card featured reveal">
             <div>
-              <div class="price-label">Standard Pack</div>
-              <div class="price-amount">$49 <span>one-time</span></div>
-              <div class="price-title">1,050 Verified Leads</div>
-              <br />
-              <ul>
-                <li>Clean CSV formatted for outreach</li>
-                <li>Public B2B sources only</li>
+              <div class="tier-name">Starter Instant Pack</div>
+              <div class="price">$49 <span>one-time</span></div>
+              <div class="tier-desc">1,050 verified public US B2B leads (includes 50 bonus rows).</div>
+              <ul class="tier-list">
+                <li>UTF-8 BOM CSV for Excel &amp; Sheets</li>
+                <li>1-click web table delivery view</li>
+                <li>Paid commercial invoice (P0802)</li>
                 <li>2x bounce-replacement guarantee</li>
               </ul>
             </div>
-            <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Pay via Wise</a>
+            <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">Unlock via Wise &mdash; $49</a>
           </div>
 
-          <div class="price-card">
+          <div class="spotlight-card price-card reveal delay-1">
             <div>
-              <div class="price-label">Growth Retainer</div>
-              <div class="price-amount">$199<span>/mo</span></div>
-              <div class="price-title">Weekly 1,000 Leads</div>
-              <br />
-              <ul>
-                <li>Fresh weekly B2B dataset drops</li>
-                <li>Deduplicated against prior deliveries</li>
+              <div class="tier-name">Growth Weekly Autopilot</div>
+              <div class="price">$199<span>/mo</span></div>
+              <div class="tier-desc">1,000 fresh non-duplicate leads delivered every Monday.</div>
+              <ul class="tier-list">
+                <li>Zero overlap across weekly drops</li>
+                <li>Hash-rotated fresh partitions</li>
+                <li>Public US corporate MX verified</li>
                 <li>2x bounce-replacement guarantee</li>
               </ul>
             </div>
-            <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Start on Wise</a>
+            <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width:100%;">Start Growth &mdash; $199/mo</a>
           </div>
 
-          <div class="price-card">
+          <div class="spotlight-card price-card reveal delay-2">
             <div>
-              <div class="price-label">VIP Automation</div>
-              <div class="price-amount">$499<span>/mo</span></div>
-              <div class="price-title">VIP Daily CRM Sync</div>
-              <br />
-              <ul>
-                <li>Daily automated pipeline refreshes</li>
-                <li>Custom niche &amp; source targeting</li>
-                <li>Priority 2x bounce replacement</li>
+              <div class="tier-name">VIP Agency Sync</div>
+              <div class="price">$499<span>/mo</span></div>
+              <div class="tier-desc">Daily automated pipeline feeds tailored to your agency niches.</div>
+              <ul class="tier-list">
+                <li>Daily hiring &amp; e-commerce signals</li>
+                <li>Custom niche &amp; geography feeds</li>
+                <li>Priority 2x replacement queue</li>
+                <li>Dedicated async email desk</li>
               </ul>
             </div>
-            <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Start on Wise</a>
-          </div>
-
-          <div class="price-card">
-            <div>
-              <div class="price-label">Budget Coupon</div>
-              <div class="price-amount">$35 <span>one-time</span></div>
-              <div class="price-title">750-Lead Budget Coupon</div>
-              <br />
-              <ul>
-                <li>Ideal for initial campaign testing</li>
-                <li>Same public verification standards</li>
-                <li>2x bounce-replacement guarantee</li>
-              </ul>
-            </div>
-            <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Pay via Wise</a>
+            <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="width:100%;">Start VIP &mdash; $499/mo</a>
           </div>
         </div>
       </div>
@@ -638,18 +754,18 @@
 
     <section id="compliance">
       <div class="container">
-        <div class="compliance-box">
-          <div class="compliance-item">
-            <h3>100% Public B2B Compliance</h3>
-            <p>We strictly collect publicly accessible business contact details, company websites, hiring boards, and open directories. We do not sell leaked, breached, or private consumer data.</p>
+        <div class="compliance-grid">
+          <div class="spotlight-card compliance-item reveal">
+            <h3>Public B2B Sources Only</h3>
+            <p>Collected strictly from publicly accessible corporate websites, job boards, and open directories. Zero leaked, breached, or private consumer data.</p>
           </div>
-          <div class="compliance-item">
-            <h3>2x Bounce-Replacement Guarantee</h3>
-            <p>If any delivered business email records a hard bounce during initial outreach, send us the bounced list and we replace each verified bounce with 2 fresh public B2B leads at no extra cost.</p>
+          <div class="spotlight-card compliance-item reveal delay-1">
+            <h3>2x Bounce-Replacement</h3>
+            <p>Every verified hard bounce reported from a delivered batch is replaced with two fresh, MX-verified public B2B records at zero additional cost.</p>
           </div>
-          <div class="compliance-item">
-            <h3>Transparent Ownership &amp; Billing</h3>
-            <p>Operated by Mukesh Kumar Sharma (Abhinav Data Systems, India). International IT/data service invoices are billed under RBI Purpose Code <code>P0802</code> via Wise.</p>
+          <div class="spotlight-card compliance-item reveal delay-2">
+            <h3>Export Compliance (P0802)</h3>
+            <p>Operated by Mukesh Kumar Sharma (Abhinav Data Systems, India). Every order includes a commercial receipt under RBI Purpose Code <code>P0802</code>.</p>
           </div>
         </div>
       </div>
@@ -659,13 +775,69 @@
   <footer>
     <div class="container footer-inner">
       <div>
-        <strong>Abhinav Data Systems</strong> &middot; Proprietor: Mukesh Kumar Sharma, India (Purpose Code <code>P0802</code>)
+        <strong style="color:#fff;">Abhinav Data Systems</strong> &middot; Mukesh Kumar Sharma, India &middot; Purpose Code <code>P0802</code>
       </div>
       <div class="footer-links">
         <a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer">Apify Store</a>
-        <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer">Wise Payment</a>
+        <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer">Wise Checkout</a>
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      // Smooth Scroll-Triggered Reveals
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+      document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+
+      // Live Count-Up Metrics on scroll
+      var countIo = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          var el = entry.target;
+          countIo.unobserve(el);
+          var target = parseFloat(el.getAttribute('data-target') || '0');
+          var decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+          var prefix = el.getAttribute('data-prefix') || '';
+          var suffix = el.getAttribute('data-suffix') || '';
+          var useComma = el.getAttribute('data-comma') === 'true';
+          var start = performance.now();
+          var duration = 1200;
+
+          function frame(now) {
+            var p = Math.min(1, (now - start) / duration);
+            var eased = 1 - Math.pow(1 - p, 4);
+            var val = target * eased;
+            var formatted = decimals > 0 ? val.toFixed(decimals) : Math.round(val).toString();
+            if (useComma) formatted = Number(formatted).toLocaleString('en-US');
+            el.textContent = prefix + formatted + suffix;
+            if (p < 1) requestAnimationFrame(frame);
+          }
+          requestAnimationFrame(frame);
+        });
+      }, { threshold: 0.4 });
+
+      document.querySelectorAll('[data-target]').forEach(function (el) { countIo.observe(el); });
+
+      // Cursor-Tracking Spotlight Glow (desktop pointers)
+      if (window.matchMedia('(pointer: fine)').matches) {
+        document.querySelectorAll('.spotlight-card').forEach(function (card) {
+          card.addEventListener('pointermove', function (e) {
+            var rect = card.getBoundingClientRect();
+            card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+            card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+          }, { passive: true });
+        });
+      }
+    })();
+  </script>
 </body>
 </html>

@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Preview #AD-0689 — US B2B Agencies &amp; High-Intent Hiring Companies | Abhinav Data Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0A0A0A;
+      --border: rgba(255, 255, 255, 0.10);
+      --border-hover: rgba(255, 255, 255, 0.24);
+      --text: #FFFFFF;
+      --muted: #A1A1AA;
+      --dim: #71717A;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { background: var(--bg); }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 92px;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    code, .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+
+    .ambient-beam {
+      position: fixed; inset: 0 0 auto 0; height: 480px; pointer-events: none; z-index: 0;
+      background: radial-gradient(65% 58% at 50% -10%, rgba(255,255,255,0.10), transparent 72%);
+    }
+
+    .container { position: relative; z-index: 1; max-width: 1120px; margin: 0 auto; padding: 20px 18px 48px; }
+
+    .topbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; padding: 12px 18px; border: 1px solid var(--border);
+      background: rgba(10, 10, 10, 0.85); backdrop-filter: blur(14px);
+      border-radius: 14px; margin-bottom: 28px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 0.92rem; letter-spacing: -0.015em; }
+    .brand-mark {
+      width: 26px; height: 26px; border-radius: 6px; background: #FFFFFF; color: #000000;
+      display: grid; place-items: center; font-size: 0.7rem; font-weight: 700; font-family: 'JetBrains Mono', monospace;
+    }
+    .order-pill {
+      display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
+      border: 1px solid var(--border); background: rgba(255,255,255,0.03);
+      padding: 5px 6px 5px 12px; border-radius: 999px; font-size: 0.8rem; color: var(--muted);
+    }
+    .order-pill strong { color: #FFFFFF; font-family: 'JetBrains Mono', monospace; }
+    .copy-btn {
+      background: #FFFFFF; color: #000000; border: none; border-radius: 999px;
+      padding: 5px 12px; font-size: 0.74rem; font-weight: 600; cursor: pointer;
+      transition: transform 0.2s var(--ease);
+    }
+    .copy-btn:hover { transform: translateY(-1px); }
+
+    .reveal {
+      opacity: 0; transform: translate3d(0, 18px, 0); filter: blur(6px);
+      transition: opacity 0.8s var(--ease), transform 0.8s var(--ease), filter 0.8s var(--ease);
+    }
+    .reveal.in-view { opacity: 1; transform: translate3d(0, 0, 0); filter: blur(0px); }
+    .delay-1 { transition-delay: 0.08s; }
+    .delay-2 { transition-delay: 0.16s; }
+
+    .hero { margin-bottom: 24px; }
+    .eyebrow {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.72rem; color: var(--dim);
+      text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 10px;
+    }
+    h1 {
+      font-size: clamp(1.6rem, 3.6vw, 2.55rem); letter-spacing: -0.035em; font-weight: 600;
+      margin-bottom: 10px; line-height: 1.1;
+      background: linear-gradient(180deg, #FFFFFF 40%, #8E8E93 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .meta-row {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
+      color: var(--muted); font-size: 0.88rem;
+    }
+    .timer-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      border: 1px solid rgba(255,255,255,0.22); background: rgba(255,255,255,0.04);
+      padding: 4px 12px; border-radius: 999px; font-size: 0.78rem; color: #FFFFFF;
+      font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums;
+    }
+
+    .table-wrap {
+      position: relative; border: 1px solid var(--border); border-radius: 16px;
+      overflow: hidden; background: var(--surface); margin-bottom: 24px;
+    }
+    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    table { width: 100%; border-collapse: collapse; min-width: 720px; font-size: 0.84rem; }
+    th, td { padding: 12px 14px; border-bottom: 1px solid rgba(255,255,255,0.06); text-align: left; }
+    th {
+      background: #050505; color: var(--dim); font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 500;
+    }
+    td.num { color: var(--dim); font-family: 'JetBrains Mono', monospace; width: 46px; font-size: 0.76rem; }
+    td.company { color: #FFFFFF; font-weight: 500; }
+    td.email { color: #FFFFFF; font-family: 'JetBrains Mono', monospace; font-size: 0.79rem; }
+    td.muted { color: var(--muted); }
+    .link { color: #D4D4D8; border-bottom: 1px solid rgba(255,255,255,0.25); }
+    .link:hover { color: #FFFFFF; border-color: #FFFFFF; }
+
+    .masked-row td { color: rgba(255,255,255,0.3); user-select: none; }
+    .blur-cell { filter: blur(4.5px); font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; }
+
+    .vault-overlay {
+      padding: 26px 20px; text-align: center;
+      border-top: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(0,0,0,0.65), rgba(0,0,0,0.96));
+      backdrop-filter: blur(8px);
+    }
+    .vault-overlay strong { display: block; font-size: 0.98rem; font-weight: 600; margin-bottom: 6px; color: #FFFFFF; }
+    .vault-overlay p { font-size: 0.84rem; color: var(--muted); max-width: 620px; margin: 0 auto 16px; }
+
+    .note-box {
+      border: 1px solid var(--border); background: var(--surface); border-radius: 14px;
+      padding: 16px 18px; font-size: 0.86rem; color: var(--muted); margin-bottom: 24px;
+    }
+    .note-box strong { color: #FFFFFF; }
+
+    .spotlight-card {
+      position: relative; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 24px; overflow: hidden;
+      transition: border-color 0.3s var(--ease), transform 0.3s var(--ease);
+    }
+    .spotlight-card::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0;
+      transition: opacity 0.35s var(--ease);
+      background: radial-gradient(400px circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,0.085), transparent 45%);
+    }
+    .spotlight-card:hover { border-color: var(--border-hover); transform: translateY(-2px); }
+    .spotlight-card:hover::before { opacity: 1; }
+    .spotlight-card > * { position: relative; z-index: 1; }
+
+    .pricing-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 28px;
+    }
+    .tier { display: flex; flex-direction: column; justify-content: space-between; gap: 22px; }
+    .tier.featured {
+      border-color: rgba(255,255,255,0.28);
+      background: linear-gradient(180deg, rgba(255,255,255,0.05), var(--surface) 45%);
+    }
+    .tier-label {
+      font-family: 'JetBrains Mono', monospace; font-size: 0.72rem;
+      text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 10px;
+    }
+    .price { font-size: 2.2rem; font-weight: 600; letter-spacing: -0.04em; color: #FFFFFF; margin-bottom: 14px; }
+    .price span { font-size: 0.86rem; color: var(--muted); font-weight: 400; }
+    .tier ul { list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.84rem; color: #D4D4D8; }
+    .tier li { display: flex; gap: 8px; }
+    .tier li::before { content: "—"; color: var(--dim); font-family: 'JetBrains Mono', monospace; }
+
+    .cta {
+      position: relative; display: inline-flex; align-items: center; justify-content: center;
+      padding: 11px 18px; border-radius: 999px; font-size: 0.86rem; font-weight: 600;
+      border: 1px solid var(--border); background: rgba(255,255,255,0.03); color: #FFFFFF;
+      overflow: hidden; transition: transform 0.2s var(--ease), border-color 0.2s var(--ease);
+    }
+    .cta:hover { transform: translateY(-1px); border-color: var(--border-hover); }
+    .cta.primary { background: #FFFFFF; color: #000000; border-color: #FFFFFF; }
+    .cta.primary::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(110deg, transparent 22%, rgba(0,0,0,0.14) 48%, transparent 72%);
+      transform: translateX(-120%); animation: shimmer 4.6s var(--ease) infinite;
+    }
+    @keyframes shimmer {
+      0%, 62% { transform: translateX(-120%); }
+      100% { transform: translateX(120%); }
+    }
+
+    .footer-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+      border-top: 1px solid var(--border); padding-top: 24px; font-size: 0.83rem; color: var(--muted);
+    }
+    .footer-grid h4 { color: #FFFFFF; font-size: 0.9rem; font-weight: 600; margin-bottom: 8px; }
+    .footer-grid ul { list-style: none; display: flex; flex-direction: column; gap: 5px; }
+    .footer-grid a { color: #D4D4D8; border-bottom: 1px solid rgba(255,255,255,0.2); }
+
+    .sticky-mobile-bar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 99;
+      background: rgba(0,0,0,0.92); backdrop-filter: blur(14px);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .sticky-info { font-size: 0.78rem; color: var(--muted); }
+    .sticky-info strong { display: block; color: #FFFFFF; font-size: 0.86rem; font-family: 'JetBrains Mono', monospace; }
+
+    @media (max-width: 860px) {
+      .pricing-grid, .footer-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; filter: none; transition: none; }
+      .cta.primary::after { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-beam" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <span class="brand-mark">AD</span>
+        <span>Abhinav Data Systems</span>
+      </div>
+      <div class="order-pill">
+        <span><strong>Order #<span id="orderIdText">AD-0689</span></strong></span>
+        <button class="copy-btn" type="button" onclick="copyOrderId()">Copy Order ID for Payment Note</button>
+      </div>
+    </div>
+
+    <div class="hero reveal">
+      <div class="eyebrow">Private Client Preview &middot; Public B2B Compliance</div>
+      <h1>US B2B Agencies &amp; High-Intent Hiring Companies for Live Preview Demo</h1>
+      <div class="meta-row">
+        <span>Showing <strong>6 live verified rows</strong> &middot; 985 remaining locked in private vault</span>
+        <span class="timer-pill">EXPIRES IN <span id="countdown">24:00:00</span></span>
+      </div>
+    </div>
+
+    <div class="table-wrap reveal delay-1">
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Company Name</th>
+              <th>Website</th>
+              <th>Verified Email</th>
+              <th>Category / Role</th>
+              <th>US Location / Source</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+    <tr class="data-row">
+      <td class="num">01</td>
+      <td class="company">Foundation Inc</td>
+      <td><a href="https://foundationinc.co" target="_blank" rel="noopener noreferrer" class="link">foundationinc.co</a></td>
+      <td class="email">team@foundationinc.co</td>
+      <td class="muted">B2B Content Agency</td>
+      <td class="muted">New York</td>
+    </tr>
+  
+
+    <tr class="data-row">
+      <td class="num">02</td>
+      <td class="company">KlientBoost</td>
+      <td><a href="https://www.klientboost.com" target="_blank" rel="noopener noreferrer" class="link">klientboost.com</a></td>
+      <td class="email">friends@klientboost.com</td>
+      <td class="muted">B2B Performance Agency</td>
+      <td class="muted">Costa Mesa</td>
+    </tr>
+  
+
+    <tr class="data-row">
+      <td class="num">03</td>
+      <td class="company">PostHog</td>
+      <td><a href="https://posthog.com" target="_blank" rel="noopener noreferrer" class="link">posthog.com</a></td>
+      <td class="email">sales@posthog.com</td>
+      <td class="muted">Talent Partner</td>
+      <td class="muted">Remote | AshbyHQ</td>
+    </tr>
+  
+
+    <tr class="data-row">
+      <td class="num">04</td>
+      <td class="company">SimpleTiger</td>
+      <td><a href="https://www.simpletiger.com" target="_blank" rel="noopener noreferrer" class="link">simpletiger.com</a></td>
+      <td class="email">sales@simpletiger.com</td>
+      <td class="muted">SaaS SEO Agency</td>
+      <td class="muted">Sarasota</td>
+    </tr>
+  
+
+    <tr class="data-row">
+      <td class="num">05</td>
+      <td class="company">Walker Sands</td>
+      <td><a href="https://www.walkersands.com" target="_blank" rel="noopener noreferrer" class="link">walkersands.com</a></td>
+      <td class="email">hello@walkersands.com</td>
+      <td class="muted">B2B Marketing Agency</td>
+      <td class="muted">Chicago</td>
+    </tr>
+  
+
+    <tr class="data-row">
+      <td class="num">06</td>
+      <td class="company">Linear</td>
+      <td><a href="https://linear.app" target="_blank" rel="noopener noreferrer" class="link">linear.app</a></td>
+      <td class="email">hello@linear.app</td>
+      <td class="muted">Account Executive</td>
+      <td class="muted">Growth</td>
+    </tr>
+  
+            
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">07</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">08</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">09</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">10</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">11</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">12</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">13</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">14</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">15</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">16</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">17</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">18</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">19</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">20</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">21</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">22</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">23</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+
+    <tr class="masked-row" aria-hidden="true">
+      <td class="num">24</td>
+      <td class="blur-cell">████████ Inc.</td>
+      <td class="blur-cell">██████████.com</td>
+      <td class="blur-cell">████@██████.com</td>
+      <td class="blur-cell">██████████</td>
+      <td class="blur-cell">████, ██ | Public</td>
+    </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="vault-overlay">
+        <strong>Rows 7–1,050 are masked &amp; stored offline in our private vault</strong>
+        <p>Unpurchased rows are never included in this page's HTML source. Complete Wise checkout with Order #AD-0689 to receive the clean UTF-8 BOM CSV, 1-click Google Sheets view, and Paid P0802 Invoice.</p>
+        <a class="cta primary" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer">Unlock All 1,050 Leads &mdash; $49</a>
+      </div>
+    </div>
+
+    <div class="note-box reveal delay-2">
+      <strong>Instant automated delivery:</strong> Click any Wise checkout button, enter the tier amount, and paste <strong>Order #AD-0689</strong> in the Wise payment note (or simply reply to our email after paying).
+    </div>
+
+    <div class="pricing-grid">
+      <div class="spotlight-card tier featured reveal">
+        <div>
+          <div class="tier-label">Starter Instant Pack</div>
+          <div class="price">$49 <span>one-time</span></div>
+          <ul>
+            <li>Unlock all 1,050 verified leads</li>
+            <li>UTF-8 BOM CSV + Google Sheets view</li>
+            <li>Paid Invoice Receipt (Purpose Code P0802)</li>
+          </ul>
+        </div>
+        <a class="cta primary" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" style="width:100%;">Unlock via Wise &mdash; $49</a>
+      </div>
+
+      <div class="spotlight-card tier reveal delay-1">
+        <div>
+          <div class="tier-label">Growth Weekly Autopilot</div>
+          <div class="price">$199<span>/mo</span></div>
+          <ul>
+            <li>1,000 fresh non-duplicate leads every Monday</li>
+            <li>Zero overlap with prior deliveries</li>
+            <li>2x bounce-replacement guarantee</li>
+          </ul>
+        </div>
+        <a class="cta" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" style="width:100%;">Start Growth &mdash; $199/mo</a>
+      </div>
+
+      <div class="spotlight-card tier reveal delay-2">
+        <div>
+          <div class="tier-label">VIP Agency Sync</div>
+          <div class="price">$499<span>/mo</span></div>
+          <ul>
+            <li>Daily automated pipeline refreshes</li>
+            <li>Custom niche &amp; hiring-signal feeds</li>
+            <li>Priority 2x replacements</li>
+          </ul>
+        </div>
+        <a class="cta" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" style="width:100%;">Start VIP &mdash; $499/mo</a>
+      </div>
+    </div>
+
+    <div class="footer-grid reveal">
+      <div>
+        <h4>5 Verified Public Apify Store APIs</h4>
+        <ul>
+          <li><a href="https://apify.com/abhinav1/shopify-store-product-price-extractor" target="_blank" rel="noopener noreferrer">Shopify Store Product &amp; Price Extractor</a></li>
+<li><a href="https://apify.com/abhinav1/ashbyhq-jobs-extractor" target="_blank" rel="noopener noreferrer">AshbyHQ Jobs &amp; Hiring Companies B2B Lead Extractor</a></li>
+<li><a href="https://apify.com/abhinav1/substack-leads-extractor" target="_blank" rel="noopener noreferrer">Substack Creators, Newsletters &amp; Posts Lead Extractor</a></li>
+<li><a href="https://apify.com/abhinav1/business-website-lead-extractor" target="_blank" rel="noopener noreferrer">Business Website Contact, Email &amp; Social Lead Extractor</a></li>
+<li><a href="https://apify.com/abhinav1/local-business-osm-lead-finder" target="_blank" rel="noopener noreferrer">Local Business Directory &amp; OpenStreetMap Lead Finder</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>2x Free Bounce-Replacement Guarantee</h4>
+        <p>Every verified hard bounce from a delivered pack is replaced with 2 fresh public B2B records at zero extra cost.</p>
+      </div>
+      <div>
+        <h4>100% Public B2B Compliance</h4>
+        <p>Public business sources only. Operated by Mukesh Kumar Sharma, India (RBI Purpose Code <code>P0802</code>).</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sticky-mobile-bar">
+    <div class="sticky-info">
+      <strong>$49 &middot; Order #AD-0689</strong>
+      <span>Expires in <span id="countdownMobile">24:00:00</span></span>
+    </div>
+    <a class="cta primary" style="padding:9px 16px; white-space:nowrap;" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer">Unlock via Wise</a>
+  </div>
+
+  <script>
+    (function () {
+      var orderId = "AD-0689";
+      var storageKey = 'ad_preview_start_' + orderId;
+      var durationMs = 24 * 60 * 60 * 1000;
+      var startMs = Number(localStorage.getItem(storageKey));
+      if (!startMs || isNaN(startMs)) {
+        startMs = Date.now();
+        try { localStorage.setItem(storageKey, String(startMs)); } catch (e) {}
+      }
+
+      function fmt(ms) {
+        var s = Math.max(0, Math.floor(ms / 1000));
+        var h = String(Math.floor(s / 3600)).padStart(2, '0');
+        var m = String(Math.floor((s % 3600) / 60)).padStart(2, '0');
+        var sec = String(s % 60).padStart(2, '0');
+        return h + ':' + m + ':' + sec;
+      }
+
+      function tick() {
+        var txt = fmt(durationMs - (Date.now() - startMs));
+        var el = document.getElementById('countdown');
+        var elm = document.getElementById('countdownMobile');
+        if (el) el.textContent = txt;
+        if (elm) elm.textContent = txt;
+      }
+      tick();
+      setInterval(tick, 1000);
+
+      window.copyOrderId = function () {
+        var text = 'Order #' + orderId;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).catch(function () {});
+        }
+        var btn = document.querySelector('.copy-btn');
+        if (btn) {
+          var prev = btn.textContent;
+          btn.textContent = 'Copied ' + text;
+          setTimeout(function () { btn.textContent = prev; }, 2200);
+        }
+      };
+
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+
+      if (window.matchMedia('(pointer: fine)').matches) {
+        document.querySelectorAll('.spotlight-card').forEach(function (card) {
+          card.addEventListener('pointermove', function (e) {
+            var rect = card.getBoundingClientRect();
+            card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+            card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+          }, { passive: true });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
