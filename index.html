@@ -29,15 +29,34 @@
     background:#000; color:#fff;
     overflow-x:hidden; letter-spacing:-0.01em;
   }
+  @property --angle{ syntax:'<angle>'; initial-value:0deg; inherits:false; }
+  @keyframes spin-beam{ to{ transform: rotate(360deg); } }
+  @keyframes pulse-dot{ 0%,100%{ opacity:1; transform:scale(1);} 50%{ opacity:.55; transform:scale(.82);} }
+  @keyframes marquee{ to{ transform: translateX(-50%);} }
+  @keyframes chipFloat{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-9px);} }
+  ::selection{ background:#fff; color:#000; }
+  @layer components {
   .mono{ font-family:'JetBrains Mono', monospace; }
   .display-tight{ letter-spacing:-0.045em; }
   .metallic{
     background: linear-gradient(180deg, #FFFFFF 0%, #E4E4E7 38%, #71717A 100%);
-    -webkit-background-clip:text; background-clip:text; color:transparent;
+    -webkit-background-clip:text; background-clip:text;
+    -webkit-text-fill-color:transparent; color:transparent;
+  }
+  .metallic:has(.word-inner){
+    background: none;
+    -webkit-background-clip: border-box; background-clip: border-box;
+    -webkit-text-fill-color: initial; color:#fff;
+  }
+  .metallic .word-inner{
+    background: linear-gradient(180deg, #FFFFFF 0%, #E4E4E7 38%, #8A8A94 100%);
+    -webkit-background-clip:text; background-clip:text;
+    -webkit-text-fill-color:transparent; color:transparent;
   }
   .metallic-soft{
     background: linear-gradient(180deg, #FFFFFF 0%, #A1A1AA 100%);
-    -webkit-background-clip:text; background-clip:text; color:transparent;
+    -webkit-background-clip:text; background-clip:text;
+    -webkit-text-fill-color:transparent; color:transparent;
   }
   .hairline{ border:1px solid var(--hairline); }
   .glass{
@@ -107,7 +126,6 @@
   .spot-card:hover::before, .spot-card:hover::after{ opacity:1; }
   .spot-card.is-active{ border-color: rgba(255,255,255,0.28); }
   .spot-card.is-active::before{ opacity:1; }
-  @property --angle{ syntax:'<angle>'; initial-value:0deg; inherits:false; }
   .beam-wrap{ position:relative; border-radius:20px; padding:1.5px; overflow:hidden; background:#0a0a0b; }
   .beam-wrap::before{
     content:""; position:absolute; inset:-60%;
@@ -115,7 +133,6 @@
     animation: spin-beam 3.2s linear infinite;
     will-change: transform;
   }
-  @keyframes spin-beam{ to{ transform: rotate(360deg); } }
   .beam-inner{ position:relative; border-radius:19px; background:#070708; }
   .vault-blur{ filter: blur(9px) saturate(0.6) brightness(0.72); transform: scale(1.015); user-select:none; pointer-events:none; }
   .frost{ background: linear-gradient(180deg, rgba(7,7,8,0.52), rgba(7,7,8,0.88)); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
@@ -133,13 +150,10 @@
     -webkit-mask-composite: xor; mask-composite: exclude; padding:1px;
   }
   .live-dot{ width:7px; height:7px; border-radius:999px; background:#22C55E; box-shadow:0 0 10px rgba(34,197,94,0.9); animation:pulse-dot 2s ease-in-out infinite; flex-shrink:0; }
-  @keyframes pulse-dot{ 0%,100%{ opacity:1; transform:scale(1);} 50%{ opacity:.55; transform:scale(.82);} }
   .word-mask{ display:inline-block; overflow:hidden; vertical-align:bottom; padding-bottom:0.08em; margin-bottom:-0.08em; }
   .word-inner{ display:inline-block; will-change:transform; }
   .marquee-track{ display:flex; width:max-content; animation: marquee 28s linear infinite; }
-  @keyframes marquee{ to{ transform: translateX(-50%);} }
   .pricing-pop{ box-shadow: 0 0 0 1px rgba(255,255,255,0.22), 0 24px 80px rgba(255,255,255,0.07), 0 30px 90px rgba(0,0,0,0.8); }
-  ::selection{ background:#fff; color:#000; }
   .scrollbar-none::-webkit-scrollbar{ display:none; }
   .scrollbar-none{ scrollbar-width:none; }
 
@@ -209,9 +223,6 @@
     background:linear-gradient(90deg, transparent, rgba(255,255,255,0.9) 50%, transparent);
     box-shadow:0 0 16px rgba(255,255,255,0.5); transform-origin:center;
   }
-  @media (prefers-reduced-motion: reduce){
-    .marquee-track, .beam-wrap::before{ animation:none !important; }
-  }
   /* ── Interactive additions ── */
   .filter-tab{
     font-family:'JetBrains Mono', monospace; font-size:11px; letter-spacing:0.12em; text-transform:uppercase;
@@ -230,9 +241,8 @@
   #globe-canvas{ display:block; width:100%; height:100%; touch-action:none; cursor:grab; }
   #vault-scanner{ will-change:transform; }
   #hero-globe-canvas{ display:block; width:100%; height:100%; touch-action:none; cursor:grab; }
-  .float-chip{ will-change:transform; animation: chipFloat 7s ease-in-out infinite; }
+  .float-chip{ position:absolute; will-change:transform; animation: chipFloat 7s ease-in-out infinite; }
   .float-chip-b{ animation-duration:8.5s; animation-delay:1.2s; }
-  @keyframes chipFloat{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-9px);} }
 
   /* ── Wise Tooltip ── */
   .wise-tip-wrap{ position:relative; }
@@ -247,6 +257,10 @@
   }
   .wise-tip-wrap:hover .wise-tip, .wise-tip-wrap:focus-within .wise-tip{
     opacity:1; transform:translateX(-50%) translateY(0);
+  }
+  }
+  @media (prefers-reduced-motion: reduce){
+    .marquee-track, .beam-wrap::before{ animation:none !important; }
   }
 </style>
 </head>
@@ -894,7 +908,7 @@
 <div class="laser-divider" aria-hidden="true"><div class="beam"></div></div>
 
 <!-- ══════════ 3 · 3D STICKY CARD-STACKING DECK ══════════ -->
-<section id="architecture" class="relative bg-black overflow-hidden">
+<section id="architecture" class="relative bg-black overflow-x-clip">
   <div class="absolute inset-0 grid-bg opacity-40 pointer-events-none" aria-hidden="true"></div>
   <div class="relative max-w-[1200px] mx-auto px-5 md:px-8 pt-24 md:pt-32 pb-6">
     <div class="text-center max-w-[680px] mx-auto">
