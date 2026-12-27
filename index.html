@@ -1344,7 +1344,7 @@
 
 <!-- ══════════ 2-COLUMN PURE-BLACK CHECKOUT MODAL (CARD / WISE) ══════════ -->
 <div id="checkout-modal" class="fixed inset-0 z-[120] hidden items-center justify-center bg-black/85 backdrop-blur-md p-4" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
-  <div class="beam-wrap w-full max-w-[740px] shadow-[0_36px_120px_rgba(0,0,0,0.96)]">
+  <div class="beam-wrap w-full max-w-[780px] shadow-[0_36px_120px_rgba(0,0,0,0.96)]">
     <div class="beam-inner max-h-[92vh] overflow-y-auto p-6 md:p-8 text-left">
       <div class="flex items-start justify-between gap-4 pb-5 border-b border-white/[0.08]">
         <div>
@@ -1359,7 +1359,37 @@
         </button>
       </div>
 
-      <div class="mt-6 grid grid-cols-1 md:grid-cols-[0.95fr_1.05fr] gap-5 items-stretch">
+      <div id="checkout-plan-switcher" class="mt-5" role="radiogroup" aria-label="Select Lead Delivery Plan">
+        <div class="flex items-center justify-between gap-2 mb-2.5">
+          <span class="mono text-[10px] tracking-[0.16em] uppercase text-zinc-500">Select Plan Tier</span>
+          <span class="mono text-[10px] text-zinc-400">Switch anytime before checkout</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+          <button id="tier-pill-starter" type="button" role="radio" aria-checked="true" data-plan-key="starter" class="group relative text-left rounded-xl border border-white/50 bg-white/[0.1] px-3.5 py-3 transition-all cursor-pointer">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[13px] font-semibold text-white">Starter Batch &mdash; $49</span>
+            </div>
+            <p class="text-[11px] text-zinc-300 mt-1 leading-snug">1,050 Verified Leads &bull; One-time</p>
+          </button>
+
+          <button id="tier-pill-growth" type="button" role="radio" aria-checked="false" data-plan-key="growth" class="group relative text-left rounded-xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.05] px-3.5 py-3 transition-all cursor-pointer">
+            <span class="absolute -top-2.5 right-3 mono text-[9px] tracking-[0.12em] uppercase px-2 py-0.5 rounded-full bg-white text-black font-semibold">Most Popular</span>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[13px] font-semibold text-zinc-200">Weekly Autopilot &mdash; $199/mo</span>
+            </div>
+            <p class="text-[11px] text-zinc-400 mt-1 leading-snug">1,000 Fresh Leads Every Monday</p>
+          </button>
+
+          <button id="tier-pill-vip" type="button" role="radio" aria-checked="false" data-plan-key="vip" class="group relative text-left rounded-xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.05] px-3.5 py-3 transition-all cursor-pointer">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[13px] font-semibold text-zinc-200">VIP Agency Sync &mdash; $499/mo</span>
+            </div>
+            <p class="text-[11px] text-zinc-400 mt-1 leading-snug">Daily Automated CRM Pipeline</p>
+          </button>
+        </div>
+      </div>
+
+      <div class="mt-5 grid grid-cols-1 md:grid-cols-[0.95fr_1.05fr] gap-5 items-stretch">
         <!-- LEFT COLUMN: Payment Method Selector -->
         <div class="flex flex-col gap-3" role="tablist" aria-label="Payment Method Selector">
           <span class="mono text-[10px] tracking-[0.16em] uppercase text-zinc-500">01 &middot; Payment Method</span>
@@ -1446,7 +1476,7 @@
               <span class="shimmer"></span>
               <span class="relative z-[2]">Continue to Wise &rarr;</span>
             </button>
-            <p class="mono text-[10.5px] text-zinc-500 text-center">Opens wise.com/pay/me/mukeshkumars150 &bull; Zero card fee</p>
+            <p id="wise-action-note" class="mono text-[10.5px] text-zinc-500 text-center">Opens wise.com/pay/me/mukeshkumars150 &bull; Zero card fee</p>
           </form>
         </div>
       </div>
@@ -2044,6 +2074,57 @@
     "Growth Weekly Autopilot": "https://buy.polar.sh/polar_cl_gGZ271SYonFjoNPJgG8Un9tRXTH8K6e40esIq3ae9iQ?reference_id=PORTAL-GROWTH&custom_field_data.target_niche_order_id=Growth+Weekly+Autopilot&theme=dark",
     "VIP Daily Agency Sync": "https://buy.polar.sh/polar_cl_bjKdbGIb1i6c4yecxrSz0XiNoombdUNxqoumY3GFDyC?reference_id=PORTAL-VIP&custom_field_data.target_niche_order_id=VIP+Daily+Agency+Sync&theme=dark"
   };
+  var PLAN_CATALOG = {
+    starter: {
+      tier: "Starter 1,050 Verified Leads",
+      price: "$49",
+      summary: "1,050 MX-verified public US B2B leads · UTF-8 BOM CSV + Google Sheets + Personalized_Icebreaker + P0802 Invoice",
+      polarUrl: DEFAULT_POLAR_URL
+    },
+    growth: {
+      tier: "Growth Weekly Autopilot",
+      price: "$199/mo",
+      summary: "1,000 fresh non-duplicate US B2B leads delivered every Monday · All 5 Apify pipelines · SHA-256 zero overlap + P0802 Invoice",
+      polarUrl: TIER_POLAR_MAP["Growth Weekly Autopilot"]
+    },
+    vip: {
+      tier: "VIP Daily Agency Sync",
+      price: "$499/mo",
+      summary: "Daily automated CRM pipeline refreshes · Custom US niche & hiring-signal feeds · Priority 2x guarantee + P0802 Invoice",
+      polarUrl: TIER_POLAR_MAP["VIP Daily Agency Sync"]
+    }
+  };
+
+      var PLAN_PILL_ACTIVE_CLS = 'group relative text-left rounded-xl border border-white/50 bg-white/[0.1] px-3.5 py-3 transition-all cursor-pointer shadow-[0_0_24px_rgba(255,255,255,0.08)]';
+      var PLAN_PILL_IDLE_CLS = 'group relative text-left rounded-xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.05] px-3.5 py-3 transition-all cursor-pointer';
+      function resolvePlanKeyFromTier(tierName, priceText) {
+        var txt = (String(tierName || '') + ' ' + String(priceText || '')).toLowerCase();
+        if (txt.indexOf('499') !== -1 || txt.indexOf('vip') !== -1 || txt.indexOf('daily agency') !== -1) return 'vip';
+        if (txt.indexOf('199') !== -1 || txt.indexOf('autopilot') !== -1 || txt.indexOf('growth') !== -1 || txt.indexOf('weekly') !== -1) return 'growth';
+        return 'starter';
+      }
+      function applyCheckoutPlanSelection(planKey, planCatalog, overrides) {
+        var spec = planCatalog[planKey] || planCatalog.starter;
+        var title = (overrides && overrides.tier) || spec.tier;
+        var price = (overrides && overrides.price) || spec.price;
+        var summary = (overrides && overrides.summary) || spec.summary;
+        var polarUrl = (overrides && overrides.polarUrl) || spec.polarUrl;
+        var wiseNoteEl = document.getElementById('wise-action-note');
+
+        document.querySelectorAll('[data-plan-key]').forEach(function (btn) {
+          var isSelected = btn.getAttribute('data-plan-key') === planKey;
+          btn.setAttribute('aria-checked', isSelected ? 'true' : 'false');
+          btn.className = isSelected ? PLAN_PILL_ACTIVE_CLS : PLAN_PILL_IDLE_CLS;
+        });
+
+        if (planTitleEl) planTitleEl.textContent = title;
+        if (planPriceEl) planPriceEl.textContent = price;
+        if (planSummaryEl) planSummaryEl.textContent = summary;
+        if (cardProceedBtn && polarUrl) cardProceedBtn.setAttribute('href', polarUrl);
+        if (wiseNoteEl) wiseNoteEl.textContent = 'Send ' + price + ' via wise.com/pay/me/mukeshkumars150 \u2022 Zero card fee';
+        if (window.__updateCheckoutCountryHint) window.__updateCheckoutCountryHint();
+      }
+
 
 
       function filterComboList(options, rawQuery) {
@@ -2409,12 +2490,19 @@
     var tierSummary = (opts && opts.summary) || "1,050 MX-verified public US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice";
     var polarUrl = (opts && opts.polarUrl) || TIER_POLAR_MAP[tierName] || DEFAULT_POLAR_URL;
     var initialMethod = (opts && opts.method) || "card";
+    var planKey = (opts && opts.planKey) || resolvePlanKeyFromTier(tierName, tierPrice);
 
-    if(planTitleEl) planTitleEl.textContent = tierName;
-    if(planPriceEl) planPriceEl.textContent = tierPrice;
-    if(planSummaryEl) planSummaryEl.textContent = tierSummary;
-    if(cardProceedBtn) cardProceedBtn.setAttribute("href", polarUrl);
-    if(window.__updateCheckoutCountryHint) window.__updateCheckoutCountryHint();
+    if(planKey === "starter" && polarUrl){
+      PLAN_CATALOG.starter.polarUrl = polarUrl;
+      if(opts && opts.tier) PLAN_CATALOG.starter.tier = tierName;
+      if(opts && opts.summary) PLAN_CATALOG.starter.summary = tierSummary;
+    }
+    applyCheckoutPlanSelection(planKey, PLAN_CATALOG, {
+      tier: tierName,
+      price: tierPrice,
+      summary: tierSummary,
+      polarUrl: polarUrl
+    });
     try {
       var saved = localStorage.getItem("ad_delivery_email");
       if(saved && wiseEmailInput && !wiseEmailInput.value) wiseEmailInput.value = saved;
@@ -2426,6 +2514,12 @@
       checkoutModal.classList.add("flex");
     }
   }
+  document.querySelectorAll("[data-plan-key]").forEach(function(pillBtn){
+    pillBtn.addEventListener("click", function(){
+      var key = pillBtn.getAttribute("data-plan-key") || "starter";
+      applyCheckoutPlanSelection(key, PLAN_CATALOG);
+    });
+  });
   function closeCheckoutModal(){
     if(checkoutModal){
       checkoutModal.classList.add("hidden");
