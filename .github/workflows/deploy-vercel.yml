@@ -28,7 +28,7 @@ jobs:
           VERCEL_PROJECT_ID: prj_Lm6oXWAD62hb33U96dsJmcSdJi5F
         run: |
           if [ -z "$VERCEL_TOKEN" ]; then
-            echo "VERCEL_TOKEN secret not set yet; skipping cloud Vercel deploy (GitHub Pages + local Vercel deploy remain active)."
+            echo "VERCEL_TOKEN secret not set yet; skipping cloud Vercel deploy (local Vercel CLI deploy fallback)."
             exit 0
           fi
           npx --yes vercel@69.10.0 deploy --prod --yes --token="$VERCEL_TOKEN"
