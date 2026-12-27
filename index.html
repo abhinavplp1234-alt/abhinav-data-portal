@@ -247,20 +247,8 @@
   .float-chip{ position:absolute; will-change:transform; animation: chipFloat 7s ease-in-out infinite; }
   .float-chip-b{ animation-duration:8.5s; animation-delay:1.2s; }
 
-  /* ── Wise Tooltip ── */
-  .wise-tip-wrap{ position:relative; }
-  .wise-tip{
-    position:absolute; left:50%; bottom:calc(100% + 10px); transform:translateX(-50%) translateY(4px);
-    opacity:0; pointer-events:none; white-space:nowrap; z-index:40;
-    padding:6px 10px; border-radius:999px; border:1px solid rgba(255,255,255,0.18);
-    background:rgba(7,7,8,0.95); backdrop-filter:blur(12px);
-    font-family:'JetBrains Mono', monospace; font-size:10px; letter-spacing:0.08em; text-transform:uppercase; color:#E4E4E7;
-    transition: opacity .22s ease, transform .22s ease;
-    box-shadow:0 12px 32px rgba(0,0,0,0.8);
-  }
-  .wise-tip-wrap:hover .wise-tip, .wise-tip-wrap:focus-within .wise-tip{
-    opacity:1; transform:translateX(-50%) translateY(0);
-  }
+  /* ── Modal Transitions ── */
+  .modal-backdrop{ transition: opacity .22s ease; }
   }
   @media (prefers-reduced-motion: reduce){
     .marquee-track, .beam-wrap::before{ animation:none !important; }
@@ -303,7 +291,7 @@
         <a id="nav-docs" href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 mono text-[11px] tracking-[0.1em] uppercase text-zinc-400 hover:text-white transition-colors px-3 py-2">
           <i data-lucide="boxes" class="w-3.5 h-3.5"></i> Apify Store
         </a>
-        <a id="nav-cta" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" data-wise-checkout="Starter Instant Pack" data-wise-amount="$49" data-wise-desc="1,050 Verified Public US B2B Leads (one-time)" class="btn-white magnetic inline-flex items-center gap-2 px-5 py-2.5 text-[13px] font-semibold tracking-tight" title="Include your Order / Company name in the Wise payment note">
+        <a id="nav-cta" href="https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit?reference_id=PORTAL-NAV&custom_field_data.target_niche_order_id=Starter+1%2C050+Verified+Leads&theme=dark" target="_blank" rel="noopener noreferrer" class="btn-white magnetic inline-flex items-center gap-2 px-5 py-2.5 text-[13px] font-semibold tracking-tight">
           <span class="shimmer"></span>
           <span class="relative z-[2]">Unlock $49</span>
           <i data-lucide="arrow-up-right" class="w-4 h-4 relative z-[2]"></i>
@@ -339,18 +327,22 @@
         </p>
 
         <div class="hero-fade flex flex-col sm:flex-row items-stretch sm:items-center gap-3 mt-8">
-          <div class="wise-tip-wrap">
-            <span class="wise-tip">Include Order / Company name in Wise note</span>
-            <a id="cta-hero-primary" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" data-wise-checkout="Starter Instant Pack" data-wise-amount="$49" data-wise-desc="1,050 Verified Leads / Batch + Google Sheets + P0802 Invoice" class="btn-white magnetic w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-[15px] font-semibold tracking-tight">
-              <span class="shimmer"></span>
-              <span class="relative z-[2]">Unlock 1,050 Leads — $49</span>
-              <i data-lucide="arrow-up-right" class="w-4 h-4 relative z-[2]"></i>
-            </a>
-          </div>
-          <a id="cta-hero-secondary" href="#vault" data-action="view-live-sample" class="btn-ghost magnetic w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 text-[15px] font-medium tracking-tight">
+          <a id="cta-hero-primary" href="https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit?reference_id=PORTAL-HERO&custom_field_data.target_niche_order_id=Starter+1%2C050+Verified+Leads&theme=dark" target="_blank" rel="noopener noreferrer" class="btn-white magnetic w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[14px] font-semibold tracking-tight">
+            <span class="shimmer"></span>
+            <i data-lucide="credit-card" class="w-4 h-4 relative z-[2]"></i>
+            <span class="relative z-[2]">Pay via Credit Card / Apple Pay — Instant</span>
+            <span class="relative z-[2] mono text-[11px] px-2 py-0.5 rounded-full bg-black/10 text-black font-semibold">$49</span>
+          </a>
+          <a id="cta-hero-secondary" href="#vault" data-action="view-live-sample" class="btn-ghost magnetic w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[14px] font-medium tracking-tight">
             <i data-lucide="play" class="w-4 h-4"></i>
             View Live Sample
           </a>
+        </div>
+        <div class="hero-fade mt-3.5">
+          <button type="button" data-wise-transfer="Starter 1,050 Verified Leads" data-wise-amount="$49" data-wise-desc="1,050 Verified Public US B2B Leads — Zero Card Fee via Wise" class="inline-flex items-center gap-1.5 mono text-[11px] text-zinc-400 hover:text-white underline decoration-white/25 underline-offset-4 transition-colors cursor-pointer">
+            <i data-lucide="landmark" class="w-3.5 h-3.5"></i>
+            <span>Pay via Wise Transfer — Zero Card Fee ($49)</span>
+          </button>
         </div>
 
         <div class="hero-fade skew-target grid grid-cols-3 max-w-[480px] mt-10 border-t border-white/[0.08] pt-6">
@@ -879,14 +871,18 @@
             <div class="beam-inner p-6 md:p-7 text-center">
               <span class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-white text-black"><i data-lucide="lock-keyhole" class="w-5 h-5"></i></span>
               <h3 class="display-tight text-[22px] font-semibold mt-4">Rows 16–1,050 are masked offline</h3>
-              <p class="text-[13px] leading-relaxed text-[#A1A1AA] mt-2">Full export delivers all 1,050 MX-verified public US B2B leads in UTF-8 BOM CSV + Google Sheets + Paid P0802 Invoice. Include your Order or Company name in the Wise note.</p>
-              <div class="wise-tip-wrap mt-5">
-                <span class="wise-tip">Include Order / Company name in Wise note</span>
-                <a id="unlock-btn" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" data-wise-checkout="Starter Instant Pack" data-wise-amount="$49" data-wise-desc="Unlock all 1,050 verified US B2B leads (UTF-8 BOM CSV + Google Sheets)" class="btn-white magnetic w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 text-[14px] font-semibold tracking-tight">
+              <p class="text-[13px] leading-relaxed text-[#A1A1AA] mt-2">Full export delivers all 1,050 MX-verified public US B2B leads in UTF-8 BOM CSV + Google Sheets + Paid P0802 Invoice. Instant automated delivery.</p>
+              <div class="mt-5 flex flex-col gap-2.5">
+                <a id="unlock-btn" href="https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit?reference_id=PORTAL-VAULT&custom_field_data.target_niche_order_id=Starter+1%2C050+Verified+Leads&theme=dark" target="_blank" rel="noopener noreferrer" class="btn-white magnetic w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 text-[13.5px] font-semibold tracking-tight">
                   <span class="shimmer"></span>
-                  <i data-lucide="unlock" class="w-4 h-4 relative z-[2]"></i>
-                  <span class="relative z-[2]">Unlock 1,050 Leads via Wise — $49</span>
+                  <i data-lucide="credit-card" class="w-4 h-4 relative z-[2]"></i>
+                  <span class="relative z-[2]">Pay via Credit Card / Apple Pay — Instant</span>
+                  <span class="relative z-[2] mono text-[11px] px-2 py-0.5 rounded-full bg-black/10 text-black font-semibold">$49</span>
                 </a>
+                <button type="button" data-wise-transfer="Starter 1,050 Verified Leads" data-wise-amount="$49" data-wise-desc="Unlock all 1,050 verified US B2B leads — Zero Card Fee via Wise" class="btn-ghost magnetic w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 text-[12.5px] font-medium tracking-tight cursor-pointer">
+                  <i data-lucide="landmark" class="w-3.5 h-3.5"></i>
+                  <span>Pay via Wise Transfer — Zero Card Fee ($49)</span>
+                </button>
               </div>
               <div class="flex flex-wrap items-center justify-center gap-4 mt-4 mono text-[10px] tracking-[0.1em] uppercase text-zinc-500">
                 <span class="inline-flex items-center gap-1"><i data-lucide="shield-check" class="w-3 h-3"></i> Live DNS MX</span>
@@ -1027,20 +1023,23 @@
               <span class="w-11 h-11 rounded-xl bg-white text-black flex items-center justify-center"><i data-lucide="rocket" class="w-5 h-5"></i></span>
               <span class="mono text-[10px] tracking-[0.16em] uppercase text-zinc-500 border border-white/10 rounded-full px-3 py-1.5">Stage 04 · Deliver</span>
             </div>
-            <h3 class="display-tight text-[26px] md:text-[32px] font-semibold mt-6 leading-[1.05]">Automated Wise fulfillment</h3>
-            <p class="text-[14px] leading-relaxed text-[#A1A1AA] mt-3">After Wise payment verification, our fulfillment engine delivers UTF-8 BOM CSV, a 1-click Google Sheets web view, and a Paid Commercial Invoice (RBI Purpose Code P0802).</p>
+            <h3 class="display-tight text-[26px] md:text-[32px] font-semibold mt-6 leading-[1.05]">Instant Card &amp; Wise fulfillment</h3>
+            <p class="text-[14px] leading-relaxed text-[#A1A1AA] mt-3">After 1-click Card / Apple Pay (Polar) or Wise payment verification, our fulfillment engine delivers UTF-8 BOM CSV, a 1-click Google Sheets web view, and a Paid Commercial Invoice (RBI Purpose Code P0802).</p>
             <ul class="mt-6 space-y-2.5 text-[13px] text-zinc-300">
               <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>UTF-8 BOM CSV (Excel &amp; Google Sheets clean)</li>
               <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>1-Click Google Sheets import/view + Order ID proof</li>
               <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>Paid Commercial Invoice under RBI Export Code P0802</li>
             </ul>
-            <div class="wise-tip-wrap mt-7 inline-block">
-              <span class="wise-tip">Include Order / Company name in Wise note</span>
-              <a id="stack-cta" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" data-wise-checkout="Starter Instant Pack" data-wise-amount="$49" data-wise-desc="1,050 Verified Leads / Batch + P0802 Invoice" class="btn-white magnetic inline-flex items-center gap-2 px-6 py-3 text-[14px] font-semibold tracking-tight">
+            <div class="mt-7 flex flex-wrap items-center gap-3">
+              <a id="stack-cta" href="https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit?reference_id=PORTAL-STACK&custom_field_data.target_niche_order_id=Starter+1%2C050+Verified+Leads&theme=dark" target="_blank" rel="noopener noreferrer" class="btn-white magnetic inline-flex items-center gap-2 px-5 py-3 text-[13px] font-semibold tracking-tight">
                 <span class="shimmer"></span>
-                <span class="relative z-[2]">Unlock Batch via Wise — $49</span>
-                <i data-lucide="arrow-up-right" class="w-4 h-4 relative z-[2]"></i>
+                <i data-lucide="credit-card" class="w-4 h-4 relative z-[2]"></i>
+                <span class="relative z-[2]">Pay via Credit Card / Apple Pay — Instant</span>
+                <span class="relative z-[2] mono text-[11px] px-2 py-0.5 rounded-full bg-black/10 text-black font-semibold">$49</span>
               </a>
+              <button type="button" data-wise-transfer="Starter 1,050 Verified Leads" data-wise-amount="$49" data-wise-desc="1,050 Verified Leads / Batch + P0802 Invoice" class="btn-ghost magnetic inline-flex items-center gap-2 px-4 py-3 text-[12px] font-medium cursor-pointer">
+                <span>Pay via Wise Transfer — Zero Card Fee</span>
+              </button>
             </div>
           </div>
           <div class="rounded-2xl border border-white/[0.07] bg-black/60 p-5 mono text-[11px] leading-[2.1]">
@@ -1048,7 +1047,7 @@
             <div class="flex items-center justify-between"><span class="text-zinc-400">verified_1050.csv</span><span class="inline-flex items-center gap-1.5 text-zinc-300"><span class="live-dot"></span>UTF-8 BOM</span></div>
             <div class="flex items-center justify-between"><span class="text-zinc-400">google_sheets_view</span><span class="inline-flex items-center gap-1.5 text-zinc-300"><span class="live-dot"></span>ready</span></div>
             <div class="flex items-center justify-between"><span class="text-zinc-400">paid_invoice_P0802.html</span><span class="text-zinc-300">archived</span></div>
-            <div class="flex items-center justify-between"><span class="text-zinc-400">wise_payment_verify</span><span class="text-zinc-300">automated</span></div>
+            <div class="flex items-center justify-between"><span class="text-zinc-400">polar_&_wise_verify</span><span class="text-zinc-300">automated</span></div>
             <div class="mt-4 pt-4 border-t border-white/[0.07] flex items-center justify-between"><span class="text-zinc-600 uppercase tracking-[0.12em] text-[10px]">Turnaround</span><span class="text-white font-semibold">&lt;24h delivery</span></div>
           </div>
         </div>
@@ -1092,12 +1091,12 @@
     <div class="text-center max-w-[660px] mx-auto">
       <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/10 bg-white/[0.04]">
         <span class="live-dot"></span>
-        <span class="badge-mono text-zinc-300">Direct Wise Checkout</span>
+        <span class="badge-mono text-zinc-300">1-Click Card, Apple Pay &amp; Zero-Fee Wise</span>
       </div>
       <h2 id="pricing-headline" class="display-tight metallic font-bold leading-[1.02] mt-5 text-[36px] md:text-[56px]">
         Simple pricing. Verified output.
       </h2>
-      <p class="text-[15px] leading-relaxed text-[#A1A1AA] mt-4">Checkout directly via Wise (<span class="mono text-zinc-300">wise.com/pay/me/mukeshkumars150</span>). Include your <strong class="text-white">Order / Company name</strong> in the Wise payment note for automated delivery.</p>
+      <p class="text-[15px] leading-relaxed text-[#A1A1AA] mt-4">Unlock in 1 click via Credit Card or Apple Pay (Polar.sh Checkout) — or choose Wise Transfer with zero card fees.</p>
     </div>
 
     <div class="grid md:grid-cols-3 gap-4 mt-12 items-stretch">
@@ -1107,7 +1106,7 @@
           <span class="w-10 h-10 rounded-xl bg-white/[0.06] border border-white/10 flex items-center justify-center"><i data-lucide="zap" class="w-4 h-4 text-white"></i></span>
           <span class="mono text-[10px] tracking-[0.14em] uppercase text-zinc-500">One-time</span>
         </div>
-        <h3 class="display-tight text-[20px] font-semibold mt-5">Starter Instant Pack</h3>
+        <h3 class="display-tight text-[20px] font-semibold mt-5">Starter 1,050 Verified Leads</h3>
         <p class="text-[13px] text-[#A1A1AA] mt-1.5 leading-relaxed">1,050 verified public US B2B leads (1,000 + 50 bonus rows).</p>
         <div class="mt-6 flex items-end gap-1.5">
           <span class="display-tight text-[44px] font-bold leading-none metallic-soft">$49</span>
@@ -1119,12 +1118,15 @@
           <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>UTF-8 BOM CSV + Google Sheets + P0802 Invoice</li>
           <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>2x Free Bounce-Replacement Guarantee</li>
         </ul>
-        <div class="wise-tip-wrap mt-7">
-          <span class="wise-tip">Include Order / Company name in Wise note</span>
-          <a id="plan-instant" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" data-wise-checkout="Starter Instant Pack" data-wise-amount="$49" data-wise-desc="1,050 Verified Public US B2B Leads (One-Time)" class="btn-ghost magnetic w-full inline-flex items-center justify-center gap-2 px-5 py-3 text-[14px] font-medium">
-            <span>Unlock 1,050 Leads — $49</span>
-            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        <div class="mt-7 flex flex-col gap-2">
+          <a id="plan-instant" href="https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit?reference_id=PORTAL-STARTER&custom_field_data.target_niche_order_id=Starter+1%2C050+Verified+Leads&theme=dark" target="_blank" rel="noopener noreferrer" class="btn-white magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-3 text-[13px] font-semibold">
+            <span class="shimmer"></span>
+            <i data-lucide="credit-card" class="w-4 h-4 relative z-[2]"></i>
+            <span class="relative z-[2]">Pay via Credit Card / Apple Pay — Instant</span>
           </a>
+          <button type="button" data-wise-transfer="Starter 1,050 Verified Leads" data-wise-amount="$49" data-wise-desc="1,050 Verified Public US B2B Leads (One-Time)" class="btn-ghost magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 text-[12px] font-medium cursor-pointer">
+            <span>Pay via Wise Transfer — Zero Card Fee</span>
+          </button>
         </div>
       </article>
 
@@ -1148,13 +1150,15 @@
           <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>Live DNS MX Verification (&lt;24h fresh)</li>
           <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>2x Free Bounce-Replacement Guarantee</li>
         </ul>
-        <div class="wise-tip-wrap mt-7">
-          <span class="wise-tip">Include Order / Company name in Wise note</span>
-          <a id="plan-autopilot" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" data-wise-checkout="Growth Weekly Autopilot" data-wise-amount="$199/mo" data-wise-desc="Weekly 1,000 Fresh Non-Duplicate US B2B Leads" class="btn-white magnetic w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 text-[14px] font-semibold tracking-tight">
+        <div class="mt-7 flex flex-col gap-2">
+          <a id="plan-autopilot" href="https://buy.polar.sh/polar_cl_gGZ271SYonFjoNPJgG8Un9tRXTH8K6e40esIq3ae9iQ?reference_id=PORTAL-GROWTH&custom_field_data.target_niche_order_id=Growth+Weekly+Autopilot&theme=dark" target="_blank" rel="noopener noreferrer" class="btn-white magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-3.5 text-[13px] font-semibold tracking-tight">
             <span class="shimmer"></span>
-            <span class="relative z-[2]">Start Weekly 1,000 Leads — $199/mo</span>
-            <i data-lucide="arrow-up-right" class="w-4 h-4 relative z-[2]"></i>
+            <i data-lucide="credit-card" class="w-4 h-4 relative z-[2]"></i>
+            <span class="relative z-[2]">Pay via Credit Card / Apple Pay — Instant</span>
           </a>
+          <button type="button" data-wise-transfer="Growth Weekly Autopilot" data-wise-amount="$199/mo" data-wise-desc="Weekly 1,000 Fresh Non-Duplicate US B2B Leads" class="btn-ghost magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 text-[12px] font-medium cursor-pointer">
+            <span>Pay via Wise Transfer — Zero Card Fee</span>
+          </button>
         </div>
       </article>
 
@@ -1164,7 +1168,7 @@
           <span class="w-10 h-10 rounded-xl bg-white/[0.06] border border-white/10 flex items-center justify-center"><i data-lucide="layers" class="w-4 h-4 text-white"></i></span>
           <span class="mono text-[10px] tracking-[0.14em] uppercase text-zinc-500">VIP Daily</span>
         </div>
-        <h3 class="display-tight text-[20px] font-semibold mt-5">VIP Daily Sync</h3>
+        <h3 class="display-tight text-[20px] font-semibold mt-5">VIP Daily Agency Sync</h3>
         <p class="text-[13px] text-[#A1A1AA] mt-1.5 leading-relaxed">Daily automated pipeline refreshes for high-volume outbound teams.</p>
         <div class="mt-6 flex items-end gap-1.5">
           <span class="display-tight text-[44px] font-bold leading-none metallic-soft">$499</span>
@@ -1177,12 +1181,15 @@
           <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>Paid P0802 Commercial Invoices</li>
           <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>100% async email desk (24h response)</li>
         </ul>
-        <div class="wise-tip-wrap mt-7">
-          <span class="wise-tip">Include Order / Company name in Wise note</span>
-          <a id="plan-vip" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" data-wise-checkout="VIP Daily Sync" data-wise-amount="$499/mo" data-wise-desc="Daily Automated Pipeline Refreshes & Custom Niche Feeds" class="btn-ghost magnetic w-full inline-flex items-center justify-center gap-2 px-5 py-3 text-[14px] font-medium">
-            <span>Start VIP Daily Sync — $499/mo</span>
-            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        <div class="mt-7 flex flex-col gap-2">
+          <a id="plan-vip" href="https://buy.polar.sh/polar_cl_bjKdbGIb1i6c4yecxrSz0XiNoombdUNxqoumY3GFDyC?reference_id=PORTAL-VIP&custom_field_data.target_niche_order_id=VIP+Daily+Agency+Sync&theme=dark" target="_blank" rel="noopener noreferrer" class="btn-white magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-3 text-[13px] font-semibold">
+            <span class="shimmer"></span>
+            <i data-lucide="credit-card" class="w-4 h-4 relative z-[2]"></i>
+            <span class="relative z-[2]">Pay via Credit Card / Apple Pay — Instant</span>
           </a>
+          <button type="button" data-wise-transfer="VIP Daily Agency Sync" data-wise-amount="$499/mo" data-wise-desc="Daily Automated Pipeline Refreshes & Custom Niche Feeds" class="btn-ghost magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 text-[12px] font-medium cursor-pointer">
+            <span>Pay via Wise Transfer — Zero Card Fee</span>
+          </button>
         </div>
       </article>
     </div>
@@ -1197,7 +1204,7 @@
   <div class="relative max-w-[1200px] mx-auto px-5 md:px-8 py-24 md:py-32 text-center">
     <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/10 bg-white/[0.04]">
       <span class="live-dot"></span>
-      <span class="badge-mono text-zinc-300">Automated Wise Fulfillment</span>
+      <span class="badge-mono text-zinc-300">Instant Card &amp; Wise Fulfillment</span>
     </div>
     <h2 id="cta-headline" class="display-tight metallic font-bold leading-[1.0] mt-6 text-[40px] md:text-[68px] max-w-[760px] mx-auto">
       Your next 1,050 verified leads are one batch away.
@@ -1206,16 +1213,19 @@
       Inspect our 5 live bots on Apify Store, review the 15-row live sample above, and unlock a fresh MX-verified US B2B pack with a 2x Free Bounce-Replacement Guarantee.
     </p>
     <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mt-9">
-      <div class="wise-tip-wrap w-full sm:w-auto">
-        <span class="wise-tip">Include Order / Company name in Wise note</span>
-        <a id="cta-final-primary" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" data-wise-checkout="Starter Instant Pack" data-wise-amount="$49" data-wise-desc="1,050 Verified Leads / Batch + Google Sheets + P0802 Invoice" class="btn-white magnetic w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 text-[15px] font-semibold tracking-tight">
-          <span class="shimmer"></span>
-          <span class="relative z-[2]">Unlock 1,050 Leads — $49</span>
-          <i data-lucide="arrow-up-right" class="w-4 h-4 relative z-[2]"></i>
-        </a>
-      </div>
-      <a id="cta-final-secondary" href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="btn-ghost magnetic w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 text-[15px] font-medium tracking-tight">
-        <i data-lucide="boxes" class="w-4 h-4"></i> Inspect 5 Bots on Apify
+      <a id="cta-final-primary" href="https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit?reference_id=PORTAL-FINAL&custom_field_data.target_niche_order_id=Starter+1%2C050+Verified+Leads&theme=dark" target="_blank" rel="noopener noreferrer" class="btn-white magnetic w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 text-[14px] font-semibold tracking-tight">
+        <span class="shimmer"></span>
+        <i data-lucide="credit-card" class="w-4 h-4 relative z-[2]"></i>
+        <span class="relative z-[2]">Pay via Credit Card / Apple Pay — Instant</span>
+        <span class="relative z-[2] mono text-[11px] px-2 py-0.5 rounded-full bg-black/10 text-black font-semibold">$49</span>
+      </a>
+      <button type="button" data-wise-transfer="Starter 1,050 Verified Leads" data-wise-amount="$49" data-wise-desc="1,050 Verified Leads / Batch + Google Sheets + P0802 Invoice" class="btn-ghost magnetic w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 text-[14px] font-medium tracking-tight cursor-pointer">
+        <i data-lucide="landmark" class="w-4 h-4"></i> Pay via Wise Transfer — Zero Card Fee
+      </button>
+    </div>
+    <div class="mt-4">
+      <a id="cta-final-secondary" href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 mono text-[11px] text-zinc-400 hover:text-white underline decoration-white/20 underline-offset-4 transition-colors">
+        <i data-lucide="boxes" class="w-3.5 h-3.5"></i> Inspect 5 Bots on Apify Store
       </a>
     </div>
   </div>
@@ -1249,7 +1259,8 @@
         <div class="mono text-[10px] tracking-[0.16em] uppercase text-zinc-500 mb-4">Verification &amp; Pay</div>
         <ul class="space-y-2.5 text-[13px] text-zinc-400">
           <li><a href="https://apify.com/abhinav1" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Apify Store (abhinav1)</a></li>
-          <li><a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Wise Checkout</a></li>
+          <li><a href="https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit?reference_id=PORTAL-FOOTER&theme=dark" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">1-Click Card / Apple Pay (Polar)</a></li>
+          <li><button type="button" data-wise-transfer="Starter 1,050 Verified Leads" data-wise-amount="$49" data-wise-desc="Zero Card Fee Wise Transfer" class="hover:text-white transition-colors cursor-pointer text-left">Wise Transfer (Zero Card Fee)</button></li>
           <li><a href="mailto:abhinav.b2bdata@gmail.com" class="hover:text-white transition-colors">abhinav.b2bdata@gmail.com</a></li>
         </ul>
       </div>
@@ -1258,52 +1269,81 @@
         <ul class="space-y-2.5 text-[13px] text-zinc-400">
           <li><a href="#architecture" class="hover:text-white transition-colors">US-Only Public B2B Policy</a></li>
           <li><a href="#architecture" class="hover:text-white transition-colors">2x Bounce Guarantee</a></li>
+          <li><button id="footer-terms-btn" type="button" data-open-terms="true" class="text-zinc-300 hover:text-white underline decoration-white/25 underline-offset-4 transition-colors cursor-pointer text-left">Terms &amp; Refund Policy</button></li>
           <li><span class="text-zinc-500">RBI Export Code P0802</span></li>
         </ul>
       </div>
     </div>
     <div class="mt-12 pt-6 border-t border-white/[0.07] flex flex-col lg:flex-row items-start lg:items-center justify-between gap-3">
       <span class="mono text-[11px] text-zinc-500 leading-relaxed">Abhinav Data Systems | Proprietor: Mukesh Kumar Sharma | India | Public US B2B Data Infrastructure (Export Service Code P0802) | Contact: <a href="mailto:abhinav.b2bdata@gmail.com" class="text-zinc-300 hover:text-white underline decoration-white/20 underline-offset-4">abhinav.b2bdata@gmail.com</a></span>
-      <span class="mono text-[11px] text-zinc-500 shrink-0">100% Public US B2B Data &bull; CAN-SPAM Compliant</span>
+      <span class="mono text-[11px] text-zinc-500 shrink-0"><button type="button" data-open-terms="true" class="text-zinc-300 hover:text-white underline decoration-white/25 underline-offset-4 cursor-pointer">Terms &amp; Refund Policy</button> &middot; 100% Public US B2B Data &bull; CAN-SPAM Compliant</span>
     </div>
   </div>
 </footer>
 
-<!-- ══════════ WISE CHECKOUT INSTRUCTION MODAL ══════════ -->
+<!-- ══════════ WISE TRANSFER MODAL (1-FIELD DELIVERY EMAIL) ══════════ -->
 <div id="wise-modal" class="fixed inset-0 z-[120] hidden items-center justify-center bg-black/80 backdrop-blur-md p-4" role="dialog" aria-modal="true" aria-labelledby="wise-modal-title">
-  <div class="beam-wrap w-full max-w-[490px] shadow-[0_32px_100px_rgba(0,0,0,0.95)]">
+  <div class="beam-wrap w-full max-w-[460px] shadow-[0_32px_100px_rgba(0,0,0,0.95)]">
     <div class="beam-inner p-6 md:p-7 text-left">
       <div class="flex items-start justify-between gap-4">
         <div>
-          <span class="mono text-[10px] tracking-[0.16em] uppercase text-zinc-400">Wise Automated Checkout</span>
-          <h3 id="wise-modal-title" class="display-tight text-[24px] font-semibold text-white mt-1">Starter Instant Pack — $49</h3>
-          <p id="wise-modal-desc" class="text-[13px] text-zinc-400 mt-1">1,050 Verified Public US B2B Leads (UTF-8 BOM CSV + Google Sheets + P0802 Invoice)</p>
+          <span class="mono text-[10px] tracking-[0.16em] uppercase text-zinc-400">Wise Transfer — Zero Card Fee</span>
+          <h3 id="wise-modal-title" class="display-tight text-[22px] font-semibold text-white mt-1">Starter 1,050 Verified Leads — $49</h3>
+          <p id="wise-modal-desc" class="text-[13px] text-zinc-400 mt-1">Enter your delivery email and continue directly to Wise.</p>
         </div>
-        <button id="wise-modal-close" type="button" class="rounded-full border border-white/15 bg-white/[0.04] p-2 text-zinc-400 hover:text-white transition-colors" aria-label="Close modal">
+        <button id="wise-modal-close" type="button" class="rounded-full border border-white/15 bg-white/[0.04] p-2 text-zinc-400 hover:text-white transition-colors cursor-pointer" aria-label="Close modal">
           <i data-lucide="x" class="w-4 h-4"></i>
         </button>
       </div>
 
-      <div class="mt-5 rounded-xl border border-white/10 bg-black/70 p-4">
-        <label for="wise-company-input" class="block mono text-[10px] tracking-[0.14em] uppercase text-zinc-400 mb-2">Step 1 · Include your Order / Company name in Wise note</label>
-        <input id="wise-company-input" type="text" placeholder="Enter your Company Name or Order # (e.g. Acme Growth)" class="w-full rounded-lg border border-white/15 bg-white/[0.04] px-3 py-2 text-[13px] text-white placeholder-zinc-600 focus:outline-none focus:border-white/40" />
-        <div class="mt-3 flex items-center justify-between gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2">
-          <code id="wise-note-preview" class="mono text-[11px] text-zinc-200 truncate">Starter Instant Pack ($49) — Your Company</code>
-          <button id="wise-copy-note" type="button" class="shrink-0 rounded-full bg-white px-3 py-1 mono text-[10px] font-semibold text-black hover:bg-zinc-200 transition-colors cursor-pointer">Copy Note</button>
+      <form id="wise-email-form" class="mt-5" novalidate>
+        <div class="rounded-xl border border-white/10 bg-black/70 p-4">
+          <label for="wise-email-input" class="block mono text-[10px] tracking-[0.14em] uppercase text-zinc-400 mb-2">Your Delivery Email</label>
+          <input id="wise-email-input" type="email" required autocomplete="email" placeholder="you@company.com" class="w-full rounded-lg border border-white/15 bg-white/[0.04] px-3.5 py-2.5 text-[13.5px] text-white placeholder-zinc-600 focus:outline-none focus:border-white/45" />
+          <p id="wise-email-error" class="hidden mt-2 mono text-[11px] text-zinc-300">Please enter a valid delivery email address.</p>
         </div>
+
+        <div class="mt-5 flex flex-col sm:flex-row gap-2.5">
+          <button id="wise-proceed-btn" type="submit" class="btn-white flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 text-[14px] font-semibold cursor-pointer">
+            <span class="shimmer"></span>
+            <span class="relative z-[2]">Continue to Wise Transfer</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 relative z-[2]"></i>
+          </button>
+          <button id="wise-modal-cancel" type="button" class="btn-ghost px-5 py-3 text-[13px] font-medium cursor-pointer">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ TERMS & REFUND POLICY MODAL ══════════ -->
+<div id="terms-modal" class="fixed inset-0 z-[125] hidden items-center justify-center bg-black/80 backdrop-blur-md p-4" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title">
+  <div class="beam-wrap w-full max-w-[520px] shadow-[0_32px_100px_rgba(0,0,0,0.95)]">
+    <div class="beam-inner p-6 md:p-7 text-left">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span class="mono text-[10px] tracking-[0.16em] uppercase text-zinc-400">Abhinav Data Systems &middot; Legal Policy</span>
+          <h3 id="terms-modal-title" class="display-tight text-[24px] font-semibold text-white mt-1">Terms &amp; Refund Policy</h3>
+        </div>
+        <button id="terms-modal-close" type="button" class="rounded-full border border-white/15 bg-white/[0.04] p-2 text-zinc-400 hover:text-white transition-colors cursor-pointer" aria-label="Close modal">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
       </div>
 
-      <p class="mt-4 text-[12px] leading-relaxed text-zinc-400">
-        Paste that note inside your Wise transfer (<span class="mono text-zinc-300">wise.com/pay/me/mukeshkumars150</span>) or email <a href="mailto:abhinav.b2bdata@gmail.com" class="text-white underline">abhinav.b2bdata@gmail.com</a> after paying.
-      </p>
+      <div class="mt-5 space-y-3.5 text-[13px] leading-relaxed text-zinc-300">
+        <div class="rounded-xl border border-white/15 bg-white/[0.04] p-4">
+          <p class="font-semibold text-white">Instant Digital Dataset: All sales final once unlocked, backed by our 2x Free Bounce-Replacement Guarantee</p>
+        </div>
+        <p class="text-zinc-400"><strong class="text-zinc-200">1. Final Sale Upon Digital Unlock:</strong> Because verified B2B datasets (UTF-8 BOM CSV &amp; Google Sheets view) are delivered electronically and immediately usable once unlocked, all completed purchases are final.</p>
+        <p class="text-zinc-400"><strong class="text-zinc-200">2. 2x Free Bounce-Replacement Guarantee:</strong> Every delivered contact is DNS MX-verified prior to export. Reply to <a href="mailto:abhinav.b2bdata@gmail.com" class="text-white underline">abhinav.b2bdata@gmail.com</a> with any verified hard bounces from a delivered pack and receive 2 fresh replacement records per bounce at zero extra cost.</p>
+        <p class="text-zinc-400"><strong class="text-zinc-200">3. Public US B2B Compliance:</strong> All records are strictly public US business contacts (no EU/GDPR or consumer personal data) exported under India RBI Purpose Code <code class="text-zinc-200">P0802</code>.</p>
+      </div>
 
-      <div class="mt-6 flex flex-col sm:flex-row gap-2.5">
-        <a id="wise-proceed-link" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="btn-white flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 text-[14px] font-semibold">
+      <div class="mt-6 flex justify-end">
+        <button id="terms-modal-ok" type="button" class="btn-white px-6 py-2.5 text-[13px] font-semibold cursor-pointer">
           <span class="shimmer"></span>
-          <span class="relative z-[2]">Proceed to Wise Checkout</span>
-          <i data-lucide="arrow-up-right" class="w-4 h-4 relative z-[2]"></i>
-        </a>
-        <button id="wise-modal-cancel" type="button" class="btn-ghost px-5 py-3 text-[13px] font-medium cursor-pointer">Cancel</button>
+          <span class="relative z-[2]">Close</span>
+        </button>
       </div>
     </div>
   </div>
@@ -1772,32 +1812,35 @@
     lastY = y;
   });
 
-  /* ── Wise Checkout Modal + Note Builder ── */
+  /* ── Wise Transfer (1-Field Delivery Email) & Terms Modals ── */
+  var WISE_URL = "https://wise.com/pay/me/mukeshkumars150";
   var wiseModal = document.getElementById("wise-modal");
   var wiseTitle = document.getElementById("wise-modal-title");
   var wiseDesc = document.getElementById("wise-modal-desc");
-  var wiseCompanyInput = document.getElementById("wise-company-input");
-  var wiseNotePreview = document.getElementById("wise-note-preview");
-  var wiseCopyNote = document.getElementById("wise-copy-note");
+  var wiseEmailForm = document.getElementById("wise-email-form");
+  var wiseEmailInput = document.getElementById("wise-email-input");
+  var wiseEmailError = document.getElementById("wise-email-error");
   var wiseClose = document.getElementById("wise-modal-close");
   var wiseCancel = document.getElementById("wise-modal-cancel");
-  var currentTierName = "Starter Instant Pack";
-  var currentTierAmt = "$49";
 
-  function updateWiseNotePreview(){
-    var company = (wiseCompanyInput && wiseCompanyInput.value.trim()) ? wiseCompanyInput.value.trim() : "Your Company";
-    if(wiseNotePreview) wiseNotePreview.textContent = currentTierName + " (" + currentTierAmt + ") — " + company;
-  }
+  var termsModal = document.getElementById("terms-modal");
+  var termsClose = document.getElementById("terms-modal-close");
+  var termsOk = document.getElementById("terms-modal-ok");
+
   function openWiseModal(tier, amt, desc){
-    currentTierName = tier || "Starter Instant Pack";
-    currentTierAmt = amt || "$49";
-    if(wiseTitle) wiseTitle.textContent = currentTierName + " — " + currentTierAmt;
-    if(wiseDesc) wiseDesc.textContent = desc || "Automated CSV + Google Sheets + Paid P0802 Invoice delivery";
-    updateWiseNotePreview();
+    var tierName = tier || "Starter 1,050 Verified Leads";
+    var tierAmt = amt || "$49";
+    if(wiseTitle) wiseTitle.textContent = tierName + " — " + tierAmt;
+    if(wiseDesc) wiseDesc.textContent = desc || "Enter your delivery email and continue directly to Wise.";
+    if(wiseEmailError) wiseEmailError.classList.add("hidden");
+    try {
+      var saved = localStorage.getItem("ad_delivery_email");
+      if(saved && wiseEmailInput && !wiseEmailInput.value) wiseEmailInput.value = saved;
+    } catch(err){}
     if(wiseModal){
       wiseModal.classList.remove("hidden");
       wiseModal.classList.add("flex");
-      if(wiseCompanyInput) setTimeout(function(){ wiseCompanyInput.focus(); }, 60);
+      if(wiseEmailInput) setTimeout(function(){ wiseEmailInput.focus(); }, 60);
     }
   }
   function closeWiseModal(){
@@ -1806,35 +1849,64 @@
       wiseModal.classList.remove("flex");
     }
   }
-  document.querySelectorAll("[data-wise-checkout]").forEach(function(el){
+  function openTermsModal(){
+    if(termsModal){
+      termsModal.classList.remove("hidden");
+      termsModal.classList.add("flex");
+    }
+  }
+  function closeTermsModal(){
+    if(termsModal){
+      termsModal.classList.add("hidden");
+      termsModal.classList.remove("flex");
+    }
+  }
+
+  document.querySelectorAll("[data-wise-transfer]").forEach(function(el){
     el.addEventListener("click", function(e){
-      if(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
       openWiseModal(
-        el.getAttribute("data-wise-checkout"),
+        el.getAttribute("data-wise-transfer"),
         el.getAttribute("data-wise-amount"),
         el.getAttribute("data-wise-desc")
       );
     });
   });
-  if(wiseCompanyInput) wiseCompanyInput.addEventListener("input", updateWiseNotePreview);
+  if(wiseEmailForm){
+    wiseEmailForm.addEventListener("submit", function(e){
+      e.preventDefault();
+      var email = wiseEmailInput ? wiseEmailInput.value.trim() : "";
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){
+        if(wiseEmailError) wiseEmailError.classList.remove("hidden");
+        if(wiseEmailInput) wiseEmailInput.focus();
+        return;
+      }
+      if(wiseEmailError) wiseEmailError.classList.add("hidden");
+      try { localStorage.setItem("ad_delivery_email", email); } catch(err){}
+      closeWiseModal();
+      window.open(WISE_URL, "_blank", "noopener,noreferrer");
+    });
+  }
   if(wiseClose) wiseClose.addEventListener("click", closeWiseModal);
   if(wiseCancel) wiseCancel.addEventListener("click", closeWiseModal);
   if(wiseModal){
     wiseModal.addEventListener("click", function(e){ if(e.target === wiseModal) closeWiseModal(); });
   }
-  window.addEventListener("keydown", function(e){ if(e.key === "Escape") closeWiseModal(); });
-  if(wiseCopyNote){
-    wiseCopyNote.addEventListener("click", function(){
-      var txt = wiseNotePreview ? wiseNotePreview.textContent : "";
-      if(navigator.clipboard && navigator.clipboard.writeText){
-        navigator.clipboard.writeText(txt).catch(function(){});
-      }
-      var old = wiseCopyNote.textContent;
-      wiseCopyNote.textContent = "Copied!";
-      setTimeout(function(){ wiseCopyNote.textContent = old; }, 1800);
+
+  document.querySelectorAll("[data-open-terms]").forEach(function(el){
+    el.addEventListener("click", function(e){
+      e.preventDefault();
+      openTermsModal();
     });
+  });
+  if(termsClose) termsClose.addEventListener("click", closeTermsModal);
+  if(termsOk) termsOk.addEventListener("click", closeTermsModal);
+  if(termsModal){
+    termsModal.addEventListener("click", function(e){ if(e.target === termsModal) closeTermsModal(); });
   }
+  window.addEventListener("keydown", function(e){
+    if(e.key === "Escape"){ closeWiseModal(); closeTermsModal(); }
+  });
 
   window.addEventListener("load", function(){
     layoutLaser();
