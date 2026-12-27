@@ -31,6 +31,23 @@
     .btn-ghost:hover { border-color:rgba(255,255,255,0.38); background:rgba(255,255,255,0.08); }
     .live-dot { width:7px; height:7px; border-radius:999px; background:#22C55E; box-shadow:0 0 10px rgba(34,197,94,0.9); display:inline-block; }
     .grid-bg { background-image: linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px); background-size:72px 72px; mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, black 30%, transparent 80%); }
+
+    .ads-combo-menu::-webkit-scrollbar{ width:6px; }
+    .ads-combo-menu::-webkit-scrollbar-track{ background:#09090b; border-radius:999px; }
+    .ads-combo-menu::-webkit-scrollbar-thumb{ background:rgba(255,255,255,0.18); border-radius:999px; }
+    .ads-combo-menu::-webkit-scrollbar-thumb:hover{ background:rgba(255,255,255,0.34); }
+    .ads-combo-opt{
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+      width:100%; text-align:left; padding:8px 10px; border-radius:8px;
+      font-size:12.5px; line-height:1.25; color:#d4d4d8; cursor:pointer;
+      transition:background-color .12s ease, color .12s ease;
+    }
+    .ads-combo-opt:hover, .ads-combo-opt[data-active="true"]{
+      background:rgba(255,255,255,0.11); color:#ffffff;
+    }
+    .ads-combo-opt[aria-selected="true"] .ads-combo-check{ opacity:1; }
+    .ads-combo-check{ opacity:0; color:#ffffff; flex-shrink:0; }
+
   </style>
 </head>
 <body class="bg-black text-white antialiased min-h-screen">
@@ -314,8 +331,23 @@
         <div class="rounded-xl border border-white/10 bg-black/75 p-5 flex flex-col justify-between gap-4">
           <div>
             <div class="mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">02 &middot; Order Summary</div>
-            <div class="mt-2 flex items-baseline justify-between"><span class="text-base font-semibold text-white">1,050 Verified WA Leads</span><span class="text-xl font-bold text-white">$49</span></div>
+            <div class="mt-2 flex items-baseline justify-between"><span class="text-base font-semibold text-white">1,050 Verified WA Leads</span><span id="checkout-plan-price" class="text-xl font-bold text-white">$49</span></div>
             <p class="text-xs text-zinc-400 mt-1.5">UTF-8 BOM CSV + Personalized_Icebreaker + P0802 Invoice + 2x Bounce Guarantee</p>
+          </div>
+          <div class="pt-3 border-t border-white/[0.08]">
+            <label for="checkout-country-input" class="block mono text-[10px] tracking-[0.14em] uppercase text-zinc-400 mb-1.5">Billing Country / Region (Type to search)</label>
+            <div id="checkout-country-combobox" class="ads-combo relative">
+              <input id="checkout-country-select" type="hidden" value="US" />
+              <div data-combo-trigger="true" class="relative flex items-center rounded-lg border border-white/15 bg-white/[0.04] px-3 py-2 focus-within:border-white/50 transition-colors">
+                <i data-lucide="globe" class="w-3.5 h-3.5 text-zinc-400 mr-2 shrink-0"></i>
+                <input id="checkout-country-input" type="text" role="combobox" aria-label="Billing Country or Region" aria-expanded="false" aria-autocomplete="list" aria-controls="checkout-country-listbox" autocomplete="off" spellcheck="false" value="United States (America)" placeholder="Type country (e.g. India, USA, UK)..." class="w-full bg-transparent text-[13px] text-white placeholder-zinc-500 focus:outline-none pr-6" />
+                <button id="checkout-country-toggle" type="button" tabindex="-1" aria-label="Toggle billing country list" class="absolute right-1.5 text-zinc-400 hover:text-white p-1 cursor-pointer">
+                  <i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
+              <div id="checkout-country-listbox" role="listbox" aria-label="Billing Country Options" class="ads-combo-menu hidden fixed z-[210] overflow-y-auto rounded-xl border border-white/15 bg-[#09090b]/98 backdrop-blur-2xl p-1 shadow-[0_24px_64px_rgba(0,0,0,0.96)]"></div>
+            </div>
+            <p id="checkout-country-hint" class="mono text-[10px] text-zinc-500 mt-1.5">US Cards, Apple Pay, Google Pay &amp; USD ACH/Wise supported</p>
           </div>
           <div id="panel-card" class="space-y-2.5 pt-3 border-t border-white/[0.08]">
             <a href="https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit?reference_id=DIR-WA-B2BMAR&amp;custom_field_data.target_niche_order_id=Washington+B2B+Marketing+Agencies&amp;theme=dark" target="_blank" rel="noopener noreferrer" class="btn-white w-full inline-flex items-center justify-center gap-2 py-3 text-xs font-semibold">Continue to Secure Card Checkout &rarr;</a>
@@ -351,7 +383,343 @@
       var cm = document.getElementById('checkout-modal'), tm = document.getElementById('terms-modal');
       var tc = document.getElementById('tab-card'), tw = document.getElementById('tab-wise');
       var pc = document.getElementById('panel-card'), pw = document.getElementById('panel-wise');
+      var planPriceEl = document.getElementById('checkout-plan-price');
       var inp = document.getElementById('wise-email-input'), err = document.getElementById('wise-email-error');
+
+      function filterComboList(options, rawQuery) {
+        var q = String(rawQuery || '').trim().toLowerCase();
+        if (!q) return options.slice();
+        var scored = [];
+        for (var i = 0; i < options.length; i++) {
+          var item = options[i];
+          var label = String(item.label || '').toLowerCase();
+          var value = String(item.value || '').toLowerCase();
+          var code = String(item.code || '').toLowerCase();
+          var aliasStr = String(item.aliases || '').toLowerCase();
+          var aliasTokens = aliasStr ? aliasStr.split(/[\s,]+/).filter(Boolean) : [];
+          var labelWords = label.split(/[\s,()\/\-]+/).filter(Boolean);
+          var prio = Number(item.priority || 0);
+          var score = 0;
+          if (value === q || code === q || label === q || aliasTokens.indexOf(q) !== -1) {
+            score = 100 + prio;
+          } else if (label.indexOf(q) === 0) {
+            score = 92 + prio;
+          } else {
+            var aliasHit = false;
+            for (var a = 0; a < aliasTokens.length; a++) {
+              if (aliasTokens[a].indexOf(q) === 0) { aliasHit = true; break; }
+            }
+            if (aliasHit) {
+              score = 86 + prio;
+            } else {
+              var wordHit = false;
+              for (var w = 0; w < labelWords.length; w++) {
+                if (labelWords[w].indexOf(q) === 0) { wordHit = true; break; }
+              }
+              if (wordHit) score = 78 + prio;
+              else if (q.length >= 2 && (label.indexOf(q) !== -1 || aliasStr.indexOf(q) !== -1 || value.indexOf(q) !== -1)) {
+                score = 40 + prio;
+              }
+            }
+          }
+          if (score > 0) scored.push({ item: item, score: score, idx: i });
+        }
+        scored.sort(function (a, b) { return (b.score - a.score) || (a.idx - b.idx); });
+        return scored.map(function (s) { return s.item; });
+      }
+
+      window.__initAdsCombobox = function (cfg) {
+        var wrap = document.getElementById(cfg.wrapId);
+        var inputEl = document.getElementById(cfg.inputId);
+        var hiddenEl = cfg.hiddenId ? document.getElementById(cfg.hiddenId) : null;
+        var menuEl = document.getElementById(cfg.listboxId);
+        var toggleEl = cfg.toggleId ? document.getElementById(cfg.toggleId) : null;
+        if (!wrap || !inputEl || !menuEl) return null;
+
+        var options = cfg.options || [];
+        var allowFreeText = Boolean(cfg.allowFreeText);
+        var useFixedPortal = Boolean(cfg.fixedPortal);
+        var emptyMessage = cfg.emptyMessage || 'No matching options found';
+        var selectedItem = options.find(function (o) {
+          return String(o.value) === String(hiddenEl ? hiddenEl.value : (cfg.initialValue || ''));
+        }) || (allowFreeText ? { value: inputEl.value || '', label: inputEl.value || '' } : options[0]);
+
+        if (!allowFreeText && selectedItem) {
+          if (hiddenEl) hiddenEl.value = selectedItem.value;
+          inputEl.value = selectedItem.label;
+        }
+
+        var isOpen = false;
+        var activeIdx = 0;
+        var currentFiltered = options.slice();
+
+        function escHtml(s) {
+          return String(s).replace(/[&<>"']/g, function (c) {
+            return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+          });
+        }
+
+        function positionMenu() {
+          if (!useFixedPortal || !isOpen) return;
+          var trigger = wrap.querySelector('[data-combo-trigger]') || wrap;
+          var rect = trigger.getBoundingClientRect();
+          var spaceBelow = window.innerHeight - rect.bottom;
+          var openUp = spaceBelow < 185 && rect.top > 195;
+          var maxH = Math.min(210, Math.max(120, openUp ? rect.top - 16 : spaceBelow - 16));
+          menuEl.style.position = 'fixed';
+          menuEl.style.left = Math.round(rect.left) + 'px';
+          menuEl.style.width = Math.round(rect.width) + 'px';
+          menuEl.style.maxHeight = Math.round(maxH) + 'px';
+          if (openUp) {
+            menuEl.style.top = 'auto';
+            menuEl.style.bottom = Math.round(window.innerHeight - rect.top + 6) + 'px';
+          } else {
+            menuEl.style.bottom = 'auto';
+            menuEl.style.top = Math.round(rect.bottom + 6) + 'px';
+          }
+        }
+
+        function renderMenu(queryText, preserveActiveIdx) {
+          currentFiltered = filterComboList(options, queryText);
+          if (!currentFiltered.length) {
+            activeIdx = -1;
+            menuEl.innerHTML = '<div class="px-3 py-2.5 mono text-[11px] text-zinc-500">' + escHtml(emptyMessage) + '</div>';
+            return;
+          }
+          if (activeIdx < 0 || activeIdx >= currentFiltered.length) {
+            activeIdx = 0;
+          }
+          if (!preserveActiveIdx && !queryText && selectedItem) {
+            var curIdx = currentFiltered.findIndex(function (o) { return o.value === selectedItem.value; });
+            if (curIdx >= 0) activeIdx = curIdx;
+          }
+
+          var curVal = hiddenEl ? hiddenEl.value : (selectedItem ? selectedItem.value : '');
+          menuEl.innerHTML = currentFiltered.map(function (item, idx) {
+            var isSelected = String(item.value) === String(curVal);
+            var isActive = idx === activeIdx;
+            var optId = cfg.listboxId + '-opt-' + idx;
+            var badge = item.code ? '<span class="mono text-[10px] px-1.5 py-0.5 rounded border border-white/15 bg-white/[0.04] text-zinc-400 shrink-0">' + escHtml(item.code) + '</span>' : '';
+            return '<button id="' + optId + '" type="button" role="option" data-opt-idx="' + idx + '" aria-selected="' + (isSelected ? 'true' : 'false') + '" data-active="' + (isActive ? 'true' : 'false') + '" class="ads-combo-opt">' +
+              '<span class="flex items-center gap-2 min-w-0"><span class="truncate">' + escHtml(item.label) + '</span>' + badge + '</span>' +
+              '<span class="ads-combo-check mono text-[11px]">&#10003;</span>' +
+            '</button>';
+          }).join('');
+
+          if (activeIdx >= 0) {
+            inputEl.setAttribute('aria-activedescendant', cfg.listboxId + '-opt-' + activeIdx);
+            var activeEl = menuEl.querySelector('[data-opt-idx="' + activeIdx + '"]');
+            if (activeEl && activeEl.scrollIntoView) {
+              try { activeEl.scrollIntoView({ block: 'nearest' }); } catch (err) {}
+            }
+          } else {
+            inputEl.removeAttribute('aria-activedescendant');
+          }
+        }
+
+        function openMenu(showAll) {
+          isOpen = true;
+          menuEl.classList.remove('hidden');
+          inputEl.setAttribute('aria-expanded', 'true');
+          activeIdx = 0;
+          renderMenu(showAll ? '' : inputEl.value, false);
+          positionMenu();
+        }
+
+        function closeMenu(restoreLabel) {
+          isOpen = false;
+          menuEl.classList.add('hidden');
+          inputEl.setAttribute('aria-expanded', 'false');
+          inputEl.removeAttribute('aria-activedescendant');
+          if (restoreLabel && !allowFreeText && selectedItem) {
+            inputEl.value = selectedItem.label;
+          }
+        }
+
+        function commitSelection(item, emitChange) {
+          if (!item) return;
+          selectedItem = item;
+          if (hiddenEl) hiddenEl.value = item.value;
+          inputEl.value = item.label;
+          closeMenu(false);
+          if (typeof cfg.onSelect === 'function') cfg.onSelect(item);
+          if (emitChange && hiddenEl) {
+            try { hiddenEl.dispatchEvent(new Event('change', { bubbles: true })); } catch (err) {}
+          }
+        }
+
+        var selectOnMouseUp = false;
+        inputEl.addEventListener('focus', function () {
+          selectOnMouseUp = true;
+          try { inputEl.select(); } catch (err) {}
+          openMenu(true);
+        });
+
+        inputEl.addEventListener('mouseup', function (e) {
+          if (selectOnMouseUp) {
+            selectOnMouseUp = false;
+            e.preventDefault();
+            try { inputEl.select(); } catch (err) {}
+          }
+        });
+
+        inputEl.addEventListener('click', function () {
+          if (!isOpen) {
+            try { inputEl.select(); } catch (err) {}
+            openMenu(true);
+          }
+        });
+
+        inputEl.addEventListener('input', function () {
+          activeIdx = 0;
+          if (!isOpen) {
+            isOpen = true;
+            menuEl.classList.remove('hidden');
+            inputEl.setAttribute('aria-expanded', 'true');
+          }
+          renderMenu(inputEl.value, true);
+          positionMenu();
+        });
+
+        inputEl.addEventListener('keydown', function (e) {
+          var effectiveQuery = (selectedItem && inputEl.value === selectedItem.label) ? '' : inputEl.value;
+          if (e.key === 'ArrowDown') {
+            e.preventDefault();
+            if (!isOpen) { openMenu(true); return; }
+            if (!currentFiltered.length) return;
+            activeIdx = (activeIdx + 1) % currentFiltered.length;
+            renderMenu(effectiveQuery, true);
+            return;
+          }
+          if (e.key === 'ArrowUp') {
+            e.preventDefault();
+            if (!isOpen) { openMenu(true); return; }
+            if (!currentFiltered.length) return;
+            activeIdx = (activeIdx - 1 + currentFiltered.length) % currentFiltered.length;
+            renderMenu(effectiveQuery, true);
+            return;
+          }
+          if (e.key === 'Enter') {
+            if (isOpen && currentFiltered.length > 0) {
+              e.preventDefault();
+              var pick = currentFiltered[activeIdx >= 0 ? activeIdx : 0];
+              commitSelection(pick, true);
+              return;
+            }
+          }
+          if (e.key === 'Escape') {
+            if (isOpen) {
+              e.preventDefault();
+              closeMenu(true);
+            }
+          }
+          if (e.key === 'Tab') {
+            if (isOpen) closeMenu(true);
+          }
+        });
+
+        menuEl.addEventListener('mousedown', function (e) {
+          var btn = e.target.closest ? e.target.closest('[data-opt-idx]') : null;
+          if (!btn) return;
+          e.preventDefault();
+          var idx = Number(btn.getAttribute('data-opt-idx'));
+          if (currentFiltered[idx]) commitSelection(currentFiltered[idx], true);
+        });
+
+        menuEl.addEventListener('mousemove', function (e) {
+          var btn = e.target.closest ? e.target.closest('[data-opt-idx]') : null;
+          if (!btn) return;
+          var idx = Number(btn.getAttribute('data-opt-idx'));
+          if (idx !== activeIdx && !isNaN(idx)) {
+            activeIdx = idx;
+            menuEl.querySelectorAll('[data-opt-idx]').forEach(function (el) {
+              el.setAttribute('data-active', Number(el.getAttribute('data-opt-idx')) === activeIdx ? 'true' : 'false');
+            });
+          }
+        });
+
+        if (toggleEl) {
+          toggleEl.addEventListener('mousedown', function (e) {
+            e.preventDefault();
+            if (isOpen) {
+              closeMenu(true);
+            } else {
+              inputEl.focus();
+              openMenu(true);
+            }
+          });
+        }
+
+        document.addEventListener('mousedown', function (e) {
+          if (isOpen && !wrap.contains(e.target) && !menuEl.contains(e.target)) {
+            closeMenu(true);
+          }
+        });
+
+        if (useFixedPortal) {
+          window.addEventListener('resize', function () { if (isOpen) positionMenu(); });
+          window.addEventListener('scroll', function (e) {
+            if (isOpen && e.target !== menuEl && !menuEl.contains(e.target)) positionMenu();
+          }, true);
+        }
+
+        return {
+          setValue: function (val, emitChange) {
+            var found = options.find(function (o) { return String(o.value) === String(val); });
+            if (found) commitSelection(found, emitChange);
+            else if (allowFreeText) {
+              if (hiddenEl) hiddenEl.value = val || '';
+              inputEl.value = val || '';
+            }
+          },
+          getValue: function () { return hiddenEl ? hiddenEl.value : inputEl.value; },
+          getSelectedItem: function () { return selectedItem; }
+        };
+      };
+
+
+      var CHECKOUT_COUNTRIES = [{"value":"US","code":"US","label":"United States (America)","aliases":"america usa us united states of america north america u.s.a u.s","priority":10,"hint":"US Cards, Apple Pay, Google Pay & USD ACH/Wise supported"},{"value":"IN","code":"IN","label":"India","aliases":"in bharat ind inr india jaipur mumbai delhi bengaluru bangalore","priority":10,"hint":"India Intl Cards supported • Wise INR / USD (Zero Card Fee)"},{"value":"GB","code":"GB","label":"United Kingdom (UK)","aliases":"uk gb great britain britain england scotland wales gbp london","priority":9,"hint":"UK Cards, Apple Pay & GBP Faster Payments via Wise supported"},{"value":"CA","code":"CA","label":"Canada","aliases":"ca cad canada toronto vancouver montreal","priority":9,"hint":"Canada Cards, Apple Pay & CAD/USD Wise transfer supported"},{"value":"AU","code":"AU","label":"Australia","aliases":"au aud australia sydney melbourne","priority":9,"hint":"Australia Cards, Apple Pay & AUD/USD PayID/Wise supported"},{"value":"DE","code":"DE","label":"Germany","aliases":"de deutschland germany eur berlin munich eu europe","priority":8,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"SG","code":"SG","label":"Singapore","aliases":"sg sgd singapore apac","priority":8,"hint":"Singapore Cards, Apple Pay & SGD/USD FAST via Wise supported"},{"value":"AE","code":"UAE","label":"United Arab Emirates (UAE)","aliases":"ae uae arab emirates dubai abu dhabi middle east","priority":8,"hint":"UAE Cards, Apple Pay & AED/USD Wise transfer supported"},{"value":"FR","code":"FR","label":"France","aliases":"fr france paris eur eu europe","priority":7,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"NL","code":"NL","label":"Netherlands","aliases":"nl netherlands holland amsterdam eur eu europe","priority":7,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"IE","code":"IE","label":"Ireland","aliases":"ie ireland dublin eur eu europe","priority":7,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"CH","code":"CH","label":"Switzerland","aliases":"ch switzerland schweiz zurich geneva chf","priority":7,"hint":"Swiss Cards, Apple Pay & CHF/EUR Wise supported"},{"value":"ES","code":"ES","label":"Spain","aliases":"es spain espana madrid barcelona eur eu","priority":6,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"IT","code":"IT","label":"Italy","aliases":"it italy italia milan rome eur eu","priority":6,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"SE","code":"SE","label":"Sweden","aliases":"se sweden stockholm sek nordic eu","priority":6,"hint":"EU Cards, Apple Pay & SEK/EUR Wise supported"},{"value":"NO","code":"NO","label":"Norway","aliases":"no norway oslo nok nordic","priority":6,"hint":"Nordic Cards, Apple Pay & NOK/USD Wise supported"},{"value":"DK","code":"DK","label":"Denmark","aliases":"dk denmark copenhagen dkk nordic eu","priority":6,"hint":"EU Cards, Apple Pay & DKK/EUR Wise supported"},{"value":"FI","code":"FI","label":"Finland","aliases":"fi finland helsinki eur nordic eu","priority":5,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"BE","code":"BE","label":"Belgium","aliases":"be belgium brussels eur eu","priority":5,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"AT","code":"AT","label":"Austria","aliases":"at austria osterreich vienna eur eu","priority":5,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"PT","code":"PT","label":"Portugal","aliases":"pt portugal lisbon eur eu","priority":5,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"PL","code":"PL","label":"Poland","aliases":"pl poland warsaw pln eur eu","priority":5,"hint":"EU Cards, Apple Pay & PLN/EUR Wise supported"},{"value":"IL","code":"IL","label":"Israel","aliases":"il israel tel aviv ils","priority":6,"hint":"Intl Cards, Apple Pay & Wise USD transfer supported"},{"value":"NZ","code":"NZ","label":"New Zealand","aliases":"nz new zealand auckland nzd","priority":6,"hint":"NZ Cards, Apple Pay & NZD/USD Wise supported"},{"value":"JP","code":"JP","label":"Japan","aliases":"jp japan tokyo jpy apac","priority":6,"hint":"Japan Cards, Apple Pay & JPY/USD Wise supported"},{"value":"KR","code":"KR","label":"South Korea","aliases":"kr south korea seoul krw apac","priority":5,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"HK","code":"HK","label":"Hong Kong","aliases":"hk hong kong hkd apac","priority":5,"hint":"Intl Cards & HKD/USD Wise supported"},{"value":"TW","code":"TW","label":"Taiwan","aliases":"tw taiwan taipei twd apac","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"MY","code":"MY","label":"Malaysia","aliases":"my malaysia kuala lumpur myr apac","priority":5,"hint":"Intl Cards & MYR/USD Wise supported"},{"value":"ID","code":"ID","label":"Indonesia","aliases":"id indonesia jakarta idr apac","priority":5,"hint":"Intl Cards & IDR/USD Wise supported"},{"value":"PH","code":"PH","label":"Philippines","aliases":"ph philippines manila php apac","priority":5,"hint":"Intl Cards & PHP/USD Wise supported"},{"value":"TH","code":"TH","label":"Thailand","aliases":"th thailand bangkok thb apac","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"VN","code":"VN","label":"Vietnam","aliases":"vn vietnam hanoi ho chi minh vnd apac","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"BR","code":"BR","label":"Brazil","aliases":"br brazil brasil sao paulo brl latam","priority":5,"hint":"Intl Cards & BRL/USD Wise transfer supported"},{"value":"MX","code":"MX","label":"Mexico","aliases":"mx mexico ciudad mexico mxn latam","priority":5,"hint":"Intl Cards & MXN/USD Wise transfer supported"},{"value":"AR","code":"AR","label":"Argentina","aliases":"ar argentina buenos aires ars latam","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"CL","code":"CL","label":"Chile","aliases":"cl chile santiago clp latam","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"CO","code":"CO","label":"Colombia","aliases":"co colombia bogota cop latam","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"SA","code":"SA","label":"Saudi Arabia","aliases":"sa saudi arabia ksa riyadh sar middle east","priority":5,"hint":"Intl Cards, Apple Pay & Wise USD supported"},{"value":"QA","code":"QA","label":"Qatar","aliases":"qa qatar doha qar middle east","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"KW","code":"KW","label":"Kuwait","aliases":"kw kuwait kwd middle east","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"ZA","code":"ZA","label":"South Africa","aliases":"za south africa cape town johannesburg zar africa","priority":5,"hint":"Intl Cards & ZAR/USD Wise supported"},{"value":"NG","code":"NG","label":"Nigeria","aliases":"ng nigeria lagos ngn africa","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"KE","code":"KE","label":"Kenya","aliases":"ke kenya nairobi kes africa","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"EG","code":"EG","label":"Egypt","aliases":"eg egypt cairo egp mena","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"TR","code":"TR","label":"Turkey","aliases":"tr turkey turkiye istanbul try","priority":4,"hint":"Intl Cards & TRY/USD Wise supported"},{"value":"CZ","code":"CZ","label":"Czechia (Czech Republic)","aliases":"cz czechia czech republic prague czk eu","priority":4,"hint":"EU Cards & CZK/EUR Wise supported"},{"value":"RO","code":"RO","label":"Romania","aliases":"ro romania bucharest ron eu","priority":4,"hint":"EU Cards & RON/EUR Wise supported"},{"value":"HU","code":"HU","label":"Hungary","aliases":"hu hungary budapest huf eu","priority":4,"hint":"EU Cards & HUF/EUR Wise supported"},{"value":"GR","code":"GR","label":"Greece","aliases":"gr greece athens eur eu","priority":4,"hint":"EU Cards & EUR SEPA via Wise supported"},{"value":"EE","code":"EE","label":"Estonia","aliases":"ee estonia tallinn eur eu baltic","priority":4,"hint":"EU Cards & EUR SEPA via Wise supported"},{"value":"LT","code":"LT","label":"Lithuania","aliases":"lt lithuania vilnius eur eu baltic","priority":4,"hint":"EU Cards & EUR SEPA via Wise supported"},{"value":"LV","code":"LV","label":"Latvia","aliases":"lv latvia riga eur eu baltic","priority":4,"hint":"EU Cards & EUR SEPA via Wise supported"},{"value":"UA","code":"UA","label":"Ukraine","aliases":"ua ukraine kyiv uah europe","priority":4,"hint":"Intl Cards & UAH/USD Wise supported"},{"value":"PK","code":"PK","label":"Pakistan","aliases":"pk pakistan lahore karachi pkr","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"BD","code":"BD","label":"Bangladesh","aliases":"bd bangladesh dhaka bdt","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"LK","code":"LK","label":"Sri Lanka","aliases":"lk sri lanka colombo lkr","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"OTHER","code":"GLB","label":"Other Country / Global","aliases":"other global international rest of world worldwide","priority":1,"hint":"Intl Cards, Apple Pay & Wise USD transfer supported"}];
+      var checkoutCountryHintEl = document.getElementById('checkout-country-hint');
+      function updateCheckoutCountryHint(countryItem) {
+        if (!checkoutCountryHintEl) return;
+        var priceTxt = (planPriceEl && planPriceEl.textContent) || '$49';
+        if (countryItem && countryItem.value === 'IN') {
+          if (priceTxt.indexOf('49') !== -1 && priceTxt.indexOf('499') === -1) {
+            checkoutCountryHintEl.textContent = 'India Intl Cards supported \u2022 Wise INR option: ~\u20B94,100 INR (Zero Card Fee)';
+            return;
+          }
+          if (priceTxt.indexOf('35') !== -1) {
+            checkoutCountryHintEl.textContent = 'India Intl Cards supported \u2022 Wise INR option: ~\u20B92,900 INR (Zero Card Fee)';
+            return;
+          }
+        }
+        checkoutCountryHintEl.textContent = (countryItem && countryItem.hint) || 'US Cards, Apple Pay, Google Pay & USD ACH/Wise supported';
+      }
+      var checkoutCountryCombo = window.__initAdsCombobox ? window.__initAdsCombobox({
+        wrapId: 'checkout-country-combobox',
+        inputId: 'checkout-country-input',
+        hiddenId: 'checkout-country-select',
+        listboxId: 'checkout-country-listbox',
+        toggleId: 'checkout-country-toggle',
+        options: CHECKOUT_COUNTRIES,
+        fixedPortal: true,
+        emptyMessage: 'No country match — try India, USA, America, UK, Canada',
+        onSelect: function (item) {
+          try { localStorage.setItem('ad_buyer_country', item.value); } catch (err) {}
+          updateCheckoutCountryHint(item);
+        }
+      }) : null;
+      if (checkoutCountryCombo) {
+        try {
+          var savedCountry = localStorage.getItem('ad_buyer_country');
+          if (savedCountry) checkoutCountryCombo.setValue(savedCountry, false);
+        } catch (err) {}
+        updateCheckoutCountryHint(checkoutCountryCombo.getSelectedItem());
+      }
+      window.__updateCheckoutCountryHint = function () {
+        if (checkoutCountryCombo) updateCheckoutCountryHint(checkoutCountryCombo.getSelectedItem());
+      };
+
       function setMethod(m) {
         var wise = m === 'wise';
         if (tc) tc.className = wise ? 'text-left rounded-xl border border-white/10 bg-white/[0.02] p-4 cursor-pointer' : 'text-left rounded-xl border border-white/40 bg-white/[0.08] p-4 cursor-pointer';

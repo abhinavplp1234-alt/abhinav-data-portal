@@ -15,6 +15,23 @@
     .mono { font-family:'JetBrains Mono', monospace; }
     .glass { background: linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.015)); background-color:#070708; border:1px solid rgba(255,255,255,0.09); }
     .btn-white { background:#fff; color:#000; border-radius:999px; }
+
+    .ads-combo-menu::-webkit-scrollbar{ width:6px; }
+    .ads-combo-menu::-webkit-scrollbar-track{ background:#09090b; border-radius:999px; }
+    .ads-combo-menu::-webkit-scrollbar-thumb{ background:rgba(255,255,255,0.18); border-radius:999px; }
+    .ads-combo-menu::-webkit-scrollbar-thumb:hover{ background:rgba(255,255,255,0.34); }
+    .ads-combo-opt{
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+      width:100%; text-align:left; padding:8px 10px; border-radius:8px;
+      font-size:12.5px; line-height:1.25; color:#d4d4d8; cursor:pointer;
+      transition:background-color .12s ease, color .12s ease;
+    }
+    .ads-combo-opt:hover, .ads-combo-opt[data-active="true"]{
+      background:rgba(255,255,255,0.11); color:#ffffff;
+    }
+    .ads-combo-opt[aria-selected="true"] .ads-combo-check{ opacity:1; }
+    .ads-combo-check{ opacity:0; color:#ffffff; flex-shrink:0; }
+
   </style>
 </head>
 <body class="bg-black text-white antialiased min-h-screen">
@@ -51,16 +68,28 @@
       </a>
     </section>
 
-    <!-- Filter Bar -->
-    <section class="glass rounded-2xl p-4 mb-6 grid sm:grid-cols-3 gap-3">
-      <select id="filter-state" aria-label="Filter by US State" class="rounded-xl border border-white/15 bg-black px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-white/40">
-        <option value="">All 20 US States</option>
-        <option value="texas">Texas (TX)</option><option value="california">California (CA)</option><option value="new-york">New York (NY)</option><option value="florida">Florida (FL)</option><option value="illinois">Illinois (IL)</option><option value="washington">Washington (WA)</option><option value="massachusetts">Massachusetts (MA)</option><option value="colorado">Colorado (CO)</option><option value="georgia">Georgia (GA)</option><option value="north-carolina">North Carolina (NC)</option><option value="virginia">Virginia (VA)</option><option value="arizona">Arizona (AZ)</option><option value="tennessee">Tennessee (TN)</option><option value="pennsylvania">Pennsylvania (PA)</option><option value="ohio">Ohio (OH)</option><option value="new-jersey">New Jersey (NJ)</option><option value="michigan">Michigan (MI)</option><option value="utah">Utah (UT)</option><option value="minnesota">Minnesota (MN)</option><option value="oregon">Oregon (OR)</option>
-      </select>
-      <select id="filter-industry" aria-label="Filter by B2B Industry" class="rounded-xl border border-white/15 bg-black px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-white/40">
-        <option value="">All 10 B2B Industries</option>
-        <option value="saas-sdr-hiring">SaaS Companies Hiring SDRs</option><option value="shopify-plus-brands">Shopify Plus Brands</option><option value="b2b-marketing-agencies">B2B Marketing Agencies</option><option value="tech-recruiting-firms">Tech Recruiting Firms</option><option value="dental-medical-practices">Dental &amp; Medical Practices</option><option value="commercial-roofers">Commercial Roofers</option><option value="law-firms">Law Firms</option><option value="real-estate-brokerages">Real Estate Brokerages</option><option value="wealth-advisors">Wealth Advisors</option><option value="logistics-companies">Logistics Companies</option>
-      </select>
+    <!-- Filter Bar (Searchable Comboboxes) -->
+    <section class="relative z-30 glass rounded-2xl p-4 mb-6 grid sm:grid-cols-3 gap-3">
+      <div id="filter-state-combobox" class="ads-combo relative">
+        <input id="filter-state" type="hidden" value="" />
+        <div data-combo-trigger="true" class="relative flex items-center rounded-xl border border-white/15 bg-black px-3.5 py-2.5 focus-within:border-white/40 transition-colors">
+          <input id="filter-state-input" type="text" role="combobox" aria-label="Filter by US State" aria-expanded="false" aria-autocomplete="list" aria-controls="filter-state-listbox" autocomplete="off" spellcheck="false" value="All 20 US States (Nationwide America)" placeholder="Type state (e.g. Texas, CA, NY)..." class="w-full bg-transparent text-sm text-white placeholder-zinc-500 focus:outline-none pr-6" />
+          <button id="filter-state-toggle" type="button" tabindex="-1" aria-label="Toggle US states" class="absolute right-2.5 text-zinc-400 hover:text-white p-1 cursor-pointer">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+        </div>
+        <div id="filter-state-listbox" role="listbox" aria-label="US States" class="ads-combo-menu hidden fixed z-[210] overflow-y-auto rounded-xl border border-white/15 bg-[#09090b]/98 backdrop-blur-2xl p-1 shadow-[0_24px_64px_rgba(0,0,0,0.96)]"></div>
+      </div>
+      <div id="filter-industry-combobox" class="ads-combo relative">
+        <input id="filter-industry" type="hidden" value="" />
+        <div data-combo-trigger="true" class="relative flex items-center rounded-xl border border-white/15 bg-black px-3.5 py-2.5 focus-within:border-white/40 transition-colors">
+          <input id="filter-industry-input" type="text" role="combobox" aria-label="Filter by B2B Industry" aria-expanded="false" aria-autocomplete="list" aria-controls="filter-industry-listbox" autocomplete="off" spellcheck="false" value="All 10 B2B Industries" placeholder="Type B2B industry..." class="w-full bg-transparent text-sm text-white placeholder-zinc-500 focus:outline-none pr-6" />
+          <button id="filter-industry-toggle" type="button" tabindex="-1" aria-label="Toggle B2B industries" class="absolute right-2.5 text-zinc-400 hover:text-white p-1 cursor-pointer">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+        </div>
+        <div id="filter-industry-listbox" role="listbox" aria-label="B2B Industries" class="ads-combo-menu hidden fixed z-[210] overflow-y-auto rounded-xl border border-white/15 bg-[#09090b]/98 backdrop-blur-2xl p-1 shadow-[0_24px_64px_rgba(0,0,0,0.96)]"></div>
+      </div>
       <input id="filter-search" type="search" placeholder="Search city, state, or niche..." class="rounded-xl border border-white/15 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-white/40" />
     </section>
 
@@ -2672,6 +2701,300 @@
 
   <script>
     (function () {
+
+      function filterComboList(options, rawQuery) {
+        var q = String(rawQuery || '').trim().toLowerCase();
+        if (!q) return options.slice();
+        var scored = [];
+        for (var i = 0; i < options.length; i++) {
+          var item = options[i];
+          var label = String(item.label || '').toLowerCase();
+          var value = String(item.value || '').toLowerCase();
+          var code = String(item.code || '').toLowerCase();
+          var aliasStr = String(item.aliases || '').toLowerCase();
+          var aliasTokens = aliasStr ? aliasStr.split(/[\s,]+/).filter(Boolean) : [];
+          var labelWords = label.split(/[\s,()\/\-]+/).filter(Boolean);
+          var prio = Number(item.priority || 0);
+          var score = 0;
+          if (value === q || code === q || label === q || aliasTokens.indexOf(q) !== -1) {
+            score = 100 + prio;
+          } else if (label.indexOf(q) === 0) {
+            score = 92 + prio;
+          } else {
+            var aliasHit = false;
+            for (var a = 0; a < aliasTokens.length; a++) {
+              if (aliasTokens[a].indexOf(q) === 0) { aliasHit = true; break; }
+            }
+            if (aliasHit) {
+              score = 86 + prio;
+            } else {
+              var wordHit = false;
+              for (var w = 0; w < labelWords.length; w++) {
+                if (labelWords[w].indexOf(q) === 0) { wordHit = true; break; }
+              }
+              if (wordHit) score = 78 + prio;
+              else if (q.length >= 2 && (label.indexOf(q) !== -1 || aliasStr.indexOf(q) !== -1 || value.indexOf(q) !== -1)) {
+                score = 40 + prio;
+              }
+            }
+          }
+          if (score > 0) scored.push({ item: item, score: score, idx: i });
+        }
+        scored.sort(function (a, b) { return (b.score - a.score) || (a.idx - b.idx); });
+        return scored.map(function (s) { return s.item; });
+      }
+
+      window.__initAdsCombobox = function (cfg) {
+        var wrap = document.getElementById(cfg.wrapId);
+        var inputEl = document.getElementById(cfg.inputId);
+        var hiddenEl = cfg.hiddenId ? document.getElementById(cfg.hiddenId) : null;
+        var menuEl = document.getElementById(cfg.listboxId);
+        var toggleEl = cfg.toggleId ? document.getElementById(cfg.toggleId) : null;
+        if (!wrap || !inputEl || !menuEl) return null;
+
+        var options = cfg.options || [];
+        var allowFreeText = Boolean(cfg.allowFreeText);
+        var useFixedPortal = Boolean(cfg.fixedPortal);
+        var emptyMessage = cfg.emptyMessage || 'No matching options found';
+        var selectedItem = options.find(function (o) {
+          return String(o.value) === String(hiddenEl ? hiddenEl.value : (cfg.initialValue || ''));
+        }) || (allowFreeText ? { value: inputEl.value || '', label: inputEl.value || '' } : options[0]);
+
+        if (!allowFreeText && selectedItem) {
+          if (hiddenEl) hiddenEl.value = selectedItem.value;
+          inputEl.value = selectedItem.label;
+        }
+
+        var isOpen = false;
+        var activeIdx = 0;
+        var currentFiltered = options.slice();
+
+        function escHtml(s) {
+          return String(s).replace(/[&<>"']/g, function (c) {
+            return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+          });
+        }
+
+        function positionMenu() {
+          if (!useFixedPortal || !isOpen) return;
+          var trigger = wrap.querySelector('[data-combo-trigger]') || wrap;
+          var rect = trigger.getBoundingClientRect();
+          var spaceBelow = window.innerHeight - rect.bottom;
+          var openUp = spaceBelow < 185 && rect.top > 195;
+          var maxH = Math.min(210, Math.max(120, openUp ? rect.top - 16 : spaceBelow - 16));
+          menuEl.style.position = 'fixed';
+          menuEl.style.left = Math.round(rect.left) + 'px';
+          menuEl.style.width = Math.round(rect.width) + 'px';
+          menuEl.style.maxHeight = Math.round(maxH) + 'px';
+          if (openUp) {
+            menuEl.style.top = 'auto';
+            menuEl.style.bottom = Math.round(window.innerHeight - rect.top + 6) + 'px';
+          } else {
+            menuEl.style.bottom = 'auto';
+            menuEl.style.top = Math.round(rect.bottom + 6) + 'px';
+          }
+        }
+
+        function renderMenu(queryText, preserveActiveIdx) {
+          currentFiltered = filterComboList(options, queryText);
+          if (!currentFiltered.length) {
+            activeIdx = -1;
+            menuEl.innerHTML = '<div class="px-3 py-2.5 mono text-[11px] text-zinc-500">' + escHtml(emptyMessage) + '</div>';
+            return;
+          }
+          if (activeIdx < 0 || activeIdx >= currentFiltered.length) {
+            activeIdx = 0;
+          }
+          if (!preserveActiveIdx && !queryText && selectedItem) {
+            var curIdx = currentFiltered.findIndex(function (o) { return o.value === selectedItem.value; });
+            if (curIdx >= 0) activeIdx = curIdx;
+          }
+
+          var curVal = hiddenEl ? hiddenEl.value : (selectedItem ? selectedItem.value : '');
+          menuEl.innerHTML = currentFiltered.map(function (item, idx) {
+            var isSelected = String(item.value) === String(curVal);
+            var isActive = idx === activeIdx;
+            var optId = cfg.listboxId + '-opt-' + idx;
+            var badge = item.code ? '<span class="mono text-[10px] px-1.5 py-0.5 rounded border border-white/15 bg-white/[0.04] text-zinc-400 shrink-0">' + escHtml(item.code) + '</span>' : '';
+            return '<button id="' + optId + '" type="button" role="option" data-opt-idx="' + idx + '" aria-selected="' + (isSelected ? 'true' : 'false') + '" data-active="' + (isActive ? 'true' : 'false') + '" class="ads-combo-opt">' +
+              '<span class="flex items-center gap-2 min-w-0"><span class="truncate">' + escHtml(item.label) + '</span>' + badge + '</span>' +
+              '<span class="ads-combo-check mono text-[11px]">&#10003;</span>' +
+            '</button>';
+          }).join('');
+
+          if (activeIdx >= 0) {
+            inputEl.setAttribute('aria-activedescendant', cfg.listboxId + '-opt-' + activeIdx);
+            var activeEl = menuEl.querySelector('[data-opt-idx="' + activeIdx + '"]');
+            if (activeEl && activeEl.scrollIntoView) {
+              try { activeEl.scrollIntoView({ block: 'nearest' }); } catch (err) {}
+            }
+          } else {
+            inputEl.removeAttribute('aria-activedescendant');
+          }
+        }
+
+        function openMenu(showAll) {
+          isOpen = true;
+          menuEl.classList.remove('hidden');
+          inputEl.setAttribute('aria-expanded', 'true');
+          activeIdx = 0;
+          renderMenu(showAll ? '' : inputEl.value, false);
+          positionMenu();
+        }
+
+        function closeMenu(restoreLabel) {
+          isOpen = false;
+          menuEl.classList.add('hidden');
+          inputEl.setAttribute('aria-expanded', 'false');
+          inputEl.removeAttribute('aria-activedescendant');
+          if (restoreLabel && !allowFreeText && selectedItem) {
+            inputEl.value = selectedItem.label;
+          }
+        }
+
+        function commitSelection(item, emitChange) {
+          if (!item) return;
+          selectedItem = item;
+          if (hiddenEl) hiddenEl.value = item.value;
+          inputEl.value = item.label;
+          closeMenu(false);
+          if (typeof cfg.onSelect === 'function') cfg.onSelect(item);
+          if (emitChange && hiddenEl) {
+            try { hiddenEl.dispatchEvent(new Event('change', { bubbles: true })); } catch (err) {}
+          }
+        }
+
+        var selectOnMouseUp = false;
+        inputEl.addEventListener('focus', function () {
+          selectOnMouseUp = true;
+          try { inputEl.select(); } catch (err) {}
+          openMenu(true);
+        });
+
+        inputEl.addEventListener('mouseup', function (e) {
+          if (selectOnMouseUp) {
+            selectOnMouseUp = false;
+            e.preventDefault();
+            try { inputEl.select(); } catch (err) {}
+          }
+        });
+
+        inputEl.addEventListener('click', function () {
+          if (!isOpen) {
+            try { inputEl.select(); } catch (err) {}
+            openMenu(true);
+          }
+        });
+
+        inputEl.addEventListener('input', function () {
+          activeIdx = 0;
+          if (!isOpen) {
+            isOpen = true;
+            menuEl.classList.remove('hidden');
+            inputEl.setAttribute('aria-expanded', 'true');
+          }
+          renderMenu(inputEl.value, true);
+          positionMenu();
+        });
+
+        inputEl.addEventListener('keydown', function (e) {
+          var effectiveQuery = (selectedItem && inputEl.value === selectedItem.label) ? '' : inputEl.value;
+          if (e.key === 'ArrowDown') {
+            e.preventDefault();
+            if (!isOpen) { openMenu(true); return; }
+            if (!currentFiltered.length) return;
+            activeIdx = (activeIdx + 1) % currentFiltered.length;
+            renderMenu(effectiveQuery, true);
+            return;
+          }
+          if (e.key === 'ArrowUp') {
+            e.preventDefault();
+            if (!isOpen) { openMenu(true); return; }
+            if (!currentFiltered.length) return;
+            activeIdx = (activeIdx - 1 + currentFiltered.length) % currentFiltered.length;
+            renderMenu(effectiveQuery, true);
+            return;
+          }
+          if (e.key === 'Enter') {
+            if (isOpen && currentFiltered.length > 0) {
+              e.preventDefault();
+              var pick = currentFiltered[activeIdx >= 0 ? activeIdx : 0];
+              commitSelection(pick, true);
+              return;
+            }
+          }
+          if (e.key === 'Escape') {
+            if (isOpen) {
+              e.preventDefault();
+              closeMenu(true);
+            }
+          }
+          if (e.key === 'Tab') {
+            if (isOpen) closeMenu(true);
+          }
+        });
+
+        menuEl.addEventListener('mousedown', function (e) {
+          var btn = e.target.closest ? e.target.closest('[data-opt-idx]') : null;
+          if (!btn) return;
+          e.preventDefault();
+          var idx = Number(btn.getAttribute('data-opt-idx'));
+          if (currentFiltered[idx]) commitSelection(currentFiltered[idx], true);
+        });
+
+        menuEl.addEventListener('mousemove', function (e) {
+          var btn = e.target.closest ? e.target.closest('[data-opt-idx]') : null;
+          if (!btn) return;
+          var idx = Number(btn.getAttribute('data-opt-idx'));
+          if (idx !== activeIdx && !isNaN(idx)) {
+            activeIdx = idx;
+            menuEl.querySelectorAll('[data-opt-idx]').forEach(function (el) {
+              el.setAttribute('data-active', Number(el.getAttribute('data-opt-idx')) === activeIdx ? 'true' : 'false');
+            });
+          }
+        });
+
+        if (toggleEl) {
+          toggleEl.addEventListener('mousedown', function (e) {
+            e.preventDefault();
+            if (isOpen) {
+              closeMenu(true);
+            } else {
+              inputEl.focus();
+              openMenu(true);
+            }
+          });
+        }
+
+        document.addEventListener('mousedown', function (e) {
+          if (isOpen && !wrap.contains(e.target) && !menuEl.contains(e.target)) {
+            closeMenu(true);
+          }
+        });
+
+        if (useFixedPortal) {
+          window.addEventListener('resize', function () { if (isOpen) positionMenu(); });
+          window.addEventListener('scroll', function (e) {
+            if (isOpen && e.target !== menuEl && !menuEl.contains(e.target)) positionMenu();
+          }, true);
+        }
+
+        return {
+          setValue: function (val, emitChange) {
+            var found = options.find(function (o) { return String(o.value) === String(val); });
+            if (found) commitSelection(found, emitChange);
+            else if (allowFreeText) {
+              if (hiddenEl) hiddenEl.value = val || '';
+              inputEl.value = val || '';
+            }
+          },
+          getValue: function () { return hiddenEl ? hiddenEl.value : inputEl.value; },
+          getSelectedItem: function () { return selectedItem; }
+        };
+      };
+
+      var HUB_STATE_OPTIONS = [{"value":"","code":"ALL","label":"All 20 US States (Nationwide America)","aliases":"all usa america nationwide united states","priority":10},{"value":"texas","code":"TX","label":"Texas (TX)","aliases":"Texas TX texas Austin, Dallas & Houston america usa","priority":9},{"value":"california","code":"CA","label":"California (CA)","aliases":"California CA california San Francisco, Los Angeles & San Diego america usa","priority":9},{"value":"new-york","code":"NY","label":"New York (NY)","aliases":"New York NY new-york New York City, Brooklyn & Albany america usa","priority":9},{"value":"florida","code":"FL","label":"Florida (FL)","aliases":"Florida FL florida Miami, Tampa & Orlando america usa","priority":8},{"value":"illinois","code":"IL","label":"Illinois (IL)","aliases":"Illinois IL illinois Chicago, Naperville & Evanston america usa","priority":8},{"value":"washington","code":"WA","label":"Washington (WA)","aliases":"Washington WA washington Seattle, Bellevue & Tacoma america usa","priority":8},{"value":"massachusetts","code":"MA","label":"Massachusetts (MA)","aliases":"Massachusetts MA massachusetts Boston, Cambridge & Waltham america usa","priority":7},{"value":"colorado","code":"CO","label":"Colorado (CO)","aliases":"Colorado CO colorado Denver, Boulder & Colorado Springs america usa","priority":7},{"value":"georgia","code":"GA","label":"Georgia (GA)","aliases":"Georgia GA georgia Atlanta, Alpharetta & Savannah america usa","priority":7},{"value":"north-carolina","code":"NC","label":"North Carolina (NC)","aliases":"North Carolina NC north-carolina Charlotte, Raleigh & Durham america usa","priority":6},{"value":"virginia","code":"VA","label":"Virginia (VA)","aliases":"Virginia VA virginia Arlington, Reston & Richmond america usa","priority":6},{"value":"arizona","code":"AZ","label":"Arizona (AZ)","aliases":"Arizona AZ arizona Phoenix, Scottsdale & Tempe america usa","priority":6},{"value":"tennessee","code":"TN","label":"Tennessee (TN)","aliases":"Tennessee TN tennessee Nashville, Memphis & Franklin america usa","priority":5},{"value":"pennsylvania","code":"PA","label":"Pennsylvania (PA)","aliases":"Pennsylvania PA pennsylvania Philadelphia, Pittsburgh & King of Prussia america usa","priority":5},{"value":"ohio","code":"OH","label":"Ohio (OH)","aliases":"Ohio OH ohio Columbus, Cincinnati & Cleveland america usa","priority":5},{"value":"new-jersey","code":"NJ","label":"New Jersey (NJ)","aliases":"New Jersey NJ new-jersey Jersey City, Newark & Princeton america usa","priority":4},{"value":"michigan","code":"MI","label":"Michigan (MI)","aliases":"Michigan MI michigan Detroit, Ann Arbor & Grand Rapids america usa","priority":4},{"value":"utah","code":"UT","label":"Utah (UT)","aliases":"Utah UT utah Salt Lake City, Lehi & Provo america usa","priority":4},{"value":"minnesota","code":"MN","label":"Minnesota (MN)","aliases":"Minnesota MN minnesota Minneapolis, St. Paul & Bloomington america usa","priority":3},{"value":"oregon","code":"OR","label":"Oregon (OR)","aliases":"Oregon OR oregon Portland, Beaverton & Eugene america usa","priority":3}];
+      var HUB_INDUSTRY_OPTIONS = [{"value":"","code":"ALL","label":"All 10 B2B Industries","aliases":"all industries b2b niches","priority":10},{"value":"saas-sdr-hiring","code":"01","label":"SaaS Companies Hiring SDRs","aliases":"SaaS Hiring SDRs saas-sdr-hiring VP Sales / Head of Growth","priority":8},{"value":"shopify-plus-brands","code":"02","label":"Shopify Plus Brands","aliases":"Shopify Plus DTC shopify-plus-brands Founder / Head of Ecommerce","priority":8},{"value":"b2b-marketing-agencies","code":"03","label":"B2B Marketing Agencies","aliases":"B2B Marketing Agencies b2b-marketing-agencies Managing Partner / Founder","priority":8},{"value":"tech-recruiting-firms","code":"04","label":"Tech Recruiting Firms","aliases":"Tech Recruiting tech-recruiting-firms Managing Partner / Principal Recruiter","priority":8},{"value":"dental-medical-practices","code":"05","label":"Dental & Medical Practices","aliases":"Dental & Medical dental-medical-practices Practice Owner / Clinic Director","priority":8},{"value":"commercial-roofers","code":"06","label":"Commercial Roofers","aliases":"Commercial Roofers commercial-roofers Owner / Commercial Estimator","priority":8},{"value":"law-firms","code":"07","label":"Law Firms","aliases":"Law Firms law-firms Managing Partner / Legal Ops","priority":8},{"value":"real-estate-brokerages","code":"08","label":"Real Estate Brokerages","aliases":"Real Estate Brokerages real-estate-brokerages Managing Broker / Team Principal","priority":8},{"value":"wealth-advisors","code":"09","label":"Wealth Advisors","aliases":"Wealth Advisors wealth-advisors Managing Director / Principal RIA","priority":8},{"value":"logistics-companies","code":"10","label":"Logistics Companies","aliases":"Logistics & Freight logistics-companies VP Operations / Freight Director","priority":8}];
       var selState = document.getElementById('filter-state');
       var selInd = document.getElementById('filter-industry');
       var inp = document.getElementById('filter-search');
@@ -2690,6 +3013,28 @@
           if (show) shown += 1;
         });
         if (countEl) countEl.textContent = String(shown);
+      }
+      if (window.__initAdsCombobox) {
+        window.__initAdsCombobox({
+          wrapId: 'filter-state-combobox',
+          inputId: 'filter-state-input',
+          hiddenId: 'filter-state',
+          listboxId: 'filter-state-listbox',
+          toggleId: 'filter-state-toggle',
+          options: HUB_STATE_OPTIONS,
+          fixedPortal: true,
+          emptyMessage: 'No US state match — try Texas, California, NY'
+        });
+        window.__initAdsCombobox({
+          wrapId: 'filter-industry-combobox',
+          inputId: 'filter-industry-input',
+          hiddenId: 'filter-industry',
+          listboxId: 'filter-industry-listbox',
+          toggleId: 'filter-industry-toggle',
+          options: HUB_INDUSTRY_OPTIONS,
+          fixedPortal: true,
+          emptyMessage: 'No industry match — try SaaS, Shopify, Agency'
+        });
       }
       if (selState) selState.addEventListener('change', applyFilters);
       if (selInd) selInd.addEventListener('change', applyFilters);

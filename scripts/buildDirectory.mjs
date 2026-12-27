@@ -1,6 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import {
+  buildCheckoutCountryBlockHtml,
+  COMBOBOX_CSS,
+  getCheckoutCountryInitScript,
+  getComboboxClientRuntimeScript
+} from '../../auto-b2b-closer/src/comboboxWidget.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -455,6 +461,7 @@ function renderDirectoryPageHtml(entry, allEntries, pool, config) {
     .btn-ghost:hover { border-color:rgba(255,255,255,0.38); background:rgba(255,255,255,0.08); }
     .live-dot { width:7px; height:7px; border-radius:999px; background:#22C55E; box-shadow:0 0 10px rgba(34,197,94,0.9); display:inline-block; }
     .grid-bg { background-image: linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px); background-size:72px 72px; mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, black 30%, transparent 80%); }
+${COMBOBOX_CSS}
   </style>
 </head>
 <body class="bg-black text-white antialiased min-h-screen">
@@ -644,9 +651,10 @@ function renderDirectoryPageHtml(entry, allEntries, pool, config) {
         <div class="rounded-xl border border-white/10 bg-black/75 p-5 flex flex-col justify-between gap-4">
           <div>
             <div class="mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">02 &middot; Order Summary</div>
-            <div class="mt-2 flex items-baseline justify-between"><span class="text-base font-semibold text-white">1,050 Verified ${escapeHtml(state.code)} Leads</span><span class="text-xl font-bold text-white">$49</span></div>
+            <div class="mt-2 flex items-baseline justify-between"><span class="text-base font-semibold text-white">1,050 Verified ${escapeHtml(state.code)} Leads</span><span id="checkout-plan-price" class="text-xl font-bold text-white">$49</span></div>
             <p class="text-xs text-zinc-400 mt-1.5">UTF-8 BOM CSV + Personalized_Icebreaker + P0802 Invoice + 2x Bounce Guarantee</p>
           </div>
+${buildCheckoutCountryBlockHtml()}
           <div id="panel-card" class="space-y-2.5 pt-3 border-t border-white/[0.08]">
             <a href="${escapeHtml(polarStarterUrl)}" target="_blank" rel="noopener noreferrer" class="btn-white w-full inline-flex items-center justify-center gap-2 py-3 text-xs font-semibold">Continue to Secure Card Checkout &rarr;</a>
           </div>
@@ -681,7 +689,10 @@ function renderDirectoryPageHtml(entry, allEntries, pool, config) {
       var cm = document.getElementById('checkout-modal'), tm = document.getElementById('terms-modal');
       var tc = document.getElementById('tab-card'), tw = document.getElementById('tab-wise');
       var pc = document.getElementById('panel-card'), pw = document.getElementById('panel-wise');
+      var planPriceEl = document.getElementById('checkout-plan-price');
       var inp = document.getElementById('wise-email-input'), err = document.getElementById('wise-email-error');
+${getComboboxClientRuntimeScript()}
+${getCheckoutCountryInitScript()}
       function setMethod(m) {
         var wise = m === 'wise';
         if (tc) tc.className = wise ? 'text-left rounded-xl border border-white/10 bg-white/[0.02] p-4 cursor-pointer' : 'text-left rounded-xl border border-white/40 bg-white/[0.08] p-4 cursor-pointer';
@@ -740,8 +751,26 @@ function renderDirectoryHubHtml(allEntries) {
       </div>
     </a>`).join('\n');
 
-  const stateOptions = US_STATES_20.map((s) => `<option value="${escapeHtml(s.slug)}">${escapeHtml(s.name)} (${escapeHtml(s.code)})</option>`).join('');
-  const industryOptions = US_INDUSTRIES_10.map((i) => `<option value="${escapeHtml(i.slug)}">${escapeHtml(i.title)}</option>`).join('');
+  const stateComboItems = [
+    { value: '', code: 'ALL', label: 'All 20 US States (Nationwide America)', aliases: 'all usa america nationwide united states', priority: 10 },
+    ...US_STATES_20.map((s, idx) => ({
+      value: s.slug,
+      code: s.code,
+      label: `${s.name} (${s.code})`,
+      aliases: `${s.name} ${s.code} ${s.slug} ${s.hubCities} america usa`,
+      priority: Math.max(1, 9 - Math.floor(idx / 3))
+    }))
+  ];
+  const industryComboItems = [
+    { value: '', code: 'ALL', label: 'All 10 B2B Industries', aliases: 'all industries b2b niches', priority: 10 },
+    ...US_INDUSTRIES_10.map((ind, idx) => ({
+      value: ind.slug,
+      code: String(idx + 1).padStart(2, '0'),
+      label: ind.title,
+      aliases: `${ind.shortName} ${ind.slug} ${ind.roleFocus}`,
+      priority: 8
+    }))
+  ];
 
   return `<!DOCTYPE html>
 <html lang="en" class="bg-black">
@@ -760,6 +789,7 @@ function renderDirectoryHubHtml(allEntries) {
     .mono { font-family:'JetBrains Mono', monospace; }
     .glass { background: linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.015)); background-color:#070708; border:1px solid rgba(255,255,255,0.09); }
     .btn-white { background:#fff; color:#000; border-radius:999px; }
+${COMBOBOX_CSS}
   </style>
 </head>
 <body class="bg-black text-white antialiased min-h-screen">
@@ -796,16 +826,28 @@ function renderDirectoryHubHtml(allEntries) {
       </a>
     </section>
 
-    <!-- Filter Bar -->
-    <section class="glass rounded-2xl p-4 mb-6 grid sm:grid-cols-3 gap-3">
-      <select id="filter-state" aria-label="Filter by US State" class="rounded-xl border border-white/15 bg-black px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-white/40">
-        <option value="">All 20 US States</option>
-        ${stateOptions}
-      </select>
-      <select id="filter-industry" aria-label="Filter by B2B Industry" class="rounded-xl border border-white/15 bg-black px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-white/40">
-        <option value="">All 10 B2B Industries</option>
-        ${industryOptions}
-      </select>
+    <!-- Filter Bar (Searchable Comboboxes) -->
+    <section class="relative z-30 glass rounded-2xl p-4 mb-6 grid sm:grid-cols-3 gap-3">
+      <div id="filter-state-combobox" class="ads-combo relative">
+        <input id="filter-state" type="hidden" value="" />
+        <div data-combo-trigger="true" class="relative flex items-center rounded-xl border border-white/15 bg-black px-3.5 py-2.5 focus-within:border-white/40 transition-colors">
+          <input id="filter-state-input" type="text" role="combobox" aria-label="Filter by US State" aria-expanded="false" aria-autocomplete="list" aria-controls="filter-state-listbox" autocomplete="off" spellcheck="false" value="All 20 US States (Nationwide America)" placeholder="Type state (e.g. Texas, CA, NY)..." class="w-full bg-transparent text-sm text-white placeholder-zinc-500 focus:outline-none pr-6" />
+          <button id="filter-state-toggle" type="button" tabindex="-1" aria-label="Toggle US states" class="absolute right-2.5 text-zinc-400 hover:text-white p-1 cursor-pointer">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+        </div>
+        <div id="filter-state-listbox" role="listbox" aria-label="US States" class="ads-combo-menu hidden fixed z-[210] overflow-y-auto rounded-xl border border-white/15 bg-[#09090b]/98 backdrop-blur-2xl p-1 shadow-[0_24px_64px_rgba(0,0,0,0.96)]"></div>
+      </div>
+      <div id="filter-industry-combobox" class="ads-combo relative">
+        <input id="filter-industry" type="hidden" value="" />
+        <div data-combo-trigger="true" class="relative flex items-center rounded-xl border border-white/15 bg-black px-3.5 py-2.5 focus-within:border-white/40 transition-colors">
+          <input id="filter-industry-input" type="text" role="combobox" aria-label="Filter by B2B Industry" aria-expanded="false" aria-autocomplete="list" aria-controls="filter-industry-listbox" autocomplete="off" spellcheck="false" value="All 10 B2B Industries" placeholder="Type B2B industry..." class="w-full bg-transparent text-sm text-white placeholder-zinc-500 focus:outline-none pr-6" />
+          <button id="filter-industry-toggle" type="button" tabindex="-1" aria-label="Toggle B2B industries" class="absolute right-2.5 text-zinc-400 hover:text-white p-1 cursor-pointer">
+            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+        </div>
+        <div id="filter-industry-listbox" role="listbox" aria-label="B2B Industries" class="ads-combo-menu hidden fixed z-[210] overflow-y-auto rounded-xl border border-white/15 bg-[#09090b]/98 backdrop-blur-2xl p-1 shadow-[0_24px_64px_rgba(0,0,0,0.96)]"></div>
+      </div>
       <input id="filter-search" type="search" placeholder="Search city, state, or niche..." class="rounded-xl border border-white/15 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white placeholder-zinc-500 focus:outline-none focus:border-white/40" />
     </section>
 
@@ -818,6 +860,9 @@ function renderDirectoryHubHtml(allEntries) {
 
   <script>
     (function () {
+${getComboboxClientRuntimeScript()}
+      var HUB_STATE_OPTIONS = ${JSON.stringify(stateComboItems)};
+      var HUB_INDUSTRY_OPTIONS = ${JSON.stringify(industryComboItems)};
       var selState = document.getElementById('filter-state');
       var selInd = document.getElementById('filter-industry');
       var inp = document.getElementById('filter-search');
@@ -836,6 +881,28 @@ function renderDirectoryHubHtml(allEntries) {
           if (show) shown += 1;
         });
         if (countEl) countEl.textContent = String(shown);
+      }
+      if (window.__initAdsCombobox) {
+        window.__initAdsCombobox({
+          wrapId: 'filter-state-combobox',
+          inputId: 'filter-state-input',
+          hiddenId: 'filter-state',
+          listboxId: 'filter-state-listbox',
+          toggleId: 'filter-state-toggle',
+          options: HUB_STATE_OPTIONS,
+          fixedPortal: true,
+          emptyMessage: 'No US state match — try Texas, California, NY'
+        });
+        window.__initAdsCombobox({
+          wrapId: 'filter-industry-combobox',
+          inputId: 'filter-industry-input',
+          hiddenId: 'filter-industry',
+          listboxId: 'filter-industry-listbox',
+          toggleId: 'filter-industry-toggle',
+          options: HUB_INDUSTRY_OPTIONS,
+          fixedPortal: true,
+          emptyMessage: 'No industry match — try SaaS, Shopify, Agency'
+        });
       }
       if (selState) selState.addEventListener('change', applyFilters);
       if (selInd) selInd.addEventListener('change', applyFilters);
