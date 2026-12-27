@@ -1,2 +1,9 @@
 User-agent: *
+Allow: /
+Allow: /us-leads/
+Allow: /llms.txt
 Disallow: /p-
+Disallow: /previews/
+Disallow: /deliveries/
+
+Sitemap: https://abhinavplp1234-alt.github.io/abhinav-data-portal/sitemap.xml
