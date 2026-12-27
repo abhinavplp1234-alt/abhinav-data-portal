@@ -6,7 +6,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const PORTAL_DIR = path.resolve(__dirname, '..');
 const AUTO_CLOSER_DIR = path.resolve(PORTAL_DIR, '../auto-b2b-closer');
-const PORTAL_BASE_URL = 'https://abhinavplp1234-alt.github.io/abhinav-data-portal';
+const PORTAL_BASE_URL = 'https://adsleads.vercel.app';
 
 export const US_STATES_20 = [
   { slug: 'texas', code: 'TX', name: 'Texas', hubCities: 'Austin, Dallas & Houston', economyHook: 'zero state income tax corporate relocations across the Texas Triangle' },

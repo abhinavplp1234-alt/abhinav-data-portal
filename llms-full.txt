@@ -4,13 +4,13 @@
 > Total Indexed URLs in sitemap.xml: 256
 
 ## 1. Platform & Free Client-Side Outreach Tools
-- Portal Home: https://abhinavplp1234-alt.github.io/abhinav-data-portal/
-- 200 State × Industry Directory Hub: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/index.html
-- 50 Niche Packs Hub: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/index.html
-- [Cold Email Pipeline & ROI Calculator](https://abhinavplp1234-alt.github.io/abhinav-data-portal/tools/b2b-roi-calculator.html): Calculate booked meetings, deliverability lift, cost per call, and revenue ROI for verified US B2B campaigns.
-- [Instant Browser CSV Lead Cleaner & Deduplicator](https://abhinavplp1234-alt.github.io/abhinav-data-portal/tools/csv-lead-cleaner.html): Deduplicate email/domain lists, filter role-based/non-US addresses, and export Excel-ready UTF-8 BOM CSV locally in your browser.
-- [Cold Email Spam-Word & CAN-SPAM Compliance Grader](https://abhinavplp1234-alt.github.io/abhinav-data-portal/tools/can-spam-checker.html): Grade your cold outreach subject and copy from 0–100 against spam triggers, word count, and CAN-SPAM requirements.
-- Sitemap: https://abhinavplp1234-alt.github.io/abhinav-data-portal/sitemap.xml
+- Portal Home: https://adsleads.vercel.app/
+- 200 State × Industry Directory Hub: https://adsleads.vercel.app/us-directory/index.html
+- 50 Niche Packs Hub: https://adsleads.vercel.app/us-leads/index.html
+- [Cold Email Pipeline & ROI Calculator](https://adsleads.vercel.app/tools/b2b-roi-calculator.html): Calculate booked meetings, deliverability lift, cost per call, and revenue ROI for verified US B2B campaigns.
+- [Instant Browser CSV Lead Cleaner & Deduplicator](https://adsleads.vercel.app/tools/csv-lead-cleaner.html): Deduplicate email/domain lists, filter role-based/non-US addresses, and export Excel-ready UTF-8 BOM CSV locally in your browser.
+- [Cold Email Spam-Word & CAN-SPAM Compliance Grader](https://adsleads.vercel.app/tools/can-spam-checker.html): Grade your cold outreach subject and copy from 0–100 against spam triggers, word count, and CAN-SPAM requirements.
+- Sitemap: https://adsleads.vercel.app/sitemap.xml
 - Apify Profile (5 Live Actors): https://apify.com/abhinav1
 
 ## 2. Export Deliverables & 3-Layer Zero-Fail Guarantee
@@ -18,7 +18,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 
 ## 3. Complete 200-Page US State × B2B Industry Catalog
 ### 1. Texas SaaS Companies Hiring SDRs (TX)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-texas.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-texas.html
 - Metro Hubs: Austin, Dallas & Houston
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -26,7 +26,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 2. California SaaS Companies Hiring SDRs (CA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-california.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-california.html
 - Metro Hubs: San Francisco, Los Angeles & San Diego
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -34,7 +34,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 3. New York SaaS Companies Hiring SDRs (NY)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-new-york.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-new-york.html
 - Metro Hubs: New York City, Brooklyn & Albany
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -42,7 +42,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 4. Florida SaaS Companies Hiring SDRs (FL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-florida.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-florida.html
 - Metro Hubs: Miami, Tampa & Orlando
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -50,7 +50,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 5. Illinois SaaS Companies Hiring SDRs (IL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-illinois.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-illinois.html
 - Metro Hubs: Chicago, Naperville & Evanston
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -58,7 +58,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 6. Washington SaaS Companies Hiring SDRs (WA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-washington.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-washington.html
 - Metro Hubs: Seattle, Bellevue & Tacoma
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -66,7 +66,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 7. Massachusetts SaaS Companies Hiring SDRs (MA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-massachusetts.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-massachusetts.html
 - Metro Hubs: Boston, Cambridge & Waltham
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -74,7 +74,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 8. Colorado SaaS Companies Hiring SDRs (CO)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-colorado.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-colorado.html
 - Metro Hubs: Denver, Boulder & Colorado Springs
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -82,7 +82,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 9. Georgia SaaS Companies Hiring SDRs (GA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-georgia.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-georgia.html
 - Metro Hubs: Atlanta, Alpharetta & Savannah
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -90,7 +90,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 10. North Carolina SaaS Companies Hiring SDRs (NC)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-north-carolina.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-north-carolina.html
 - Metro Hubs: Charlotte, Raleigh & Durham
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -98,7 +98,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 11. Virginia SaaS Companies Hiring SDRs (VA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-virginia.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-virginia.html
 - Metro Hubs: Arlington, Reston & Richmond
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -106,7 +106,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 12. Arizona SaaS Companies Hiring SDRs (AZ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-arizona.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-arizona.html
 - Metro Hubs: Phoenix, Scottsdale & Tempe
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -114,7 +114,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 13. Tennessee SaaS Companies Hiring SDRs (TN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-tennessee.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-tennessee.html
 - Metro Hubs: Nashville, Memphis & Franklin
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -122,7 +122,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 14. Pennsylvania SaaS Companies Hiring SDRs (PA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-pennsylvania.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-pennsylvania.html
 - Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -130,7 +130,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 15. Ohio SaaS Companies Hiring SDRs (OH)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-ohio.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-ohio.html
 - Metro Hubs: Columbus, Cincinnati & Cleveland
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -138,7 +138,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 16. New Jersey SaaS Companies Hiring SDRs (NJ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-new-jersey.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-new-jersey.html
 - Metro Hubs: Jersey City, Newark & Princeton
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -146,7 +146,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 17. Michigan SaaS Companies Hiring SDRs (MI)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-michigan.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-michigan.html
 - Metro Hubs: Detroit, Ann Arbor & Grand Rapids
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -154,7 +154,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 18. Utah SaaS Companies Hiring SDRs (UT)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-utah.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-utah.html
 - Metro Hubs: Salt Lake City, Lehi & Provo
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -162,7 +162,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 19. Minnesota SaaS Companies Hiring SDRs (MN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-minnesota.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-minnesota.html
 - Metro Hubs: Minneapolis, St. Paul & Bloomington
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -170,7 +170,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 20. Oregon SaaS Companies Hiring SDRs (OR)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-oregon.html
+- URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-oregon.html
 - Metro Hubs: Portland, Beaverton & Eugene
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
@@ -178,7 +178,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 21. Texas Shopify Plus Brands (TX)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-texas.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-texas.html
 - Metro Hubs: Austin, Dallas & Houston
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -186,7 +186,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 22. California Shopify Plus Brands (CA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-california.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-california.html
 - Metro Hubs: San Francisco, Los Angeles & San Diego
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -194,7 +194,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 23. New York Shopify Plus Brands (NY)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-new-york.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-new-york.html
 - Metro Hubs: New York City, Brooklyn & Albany
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -202,7 +202,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 24. Florida Shopify Plus Brands (FL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-florida.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-florida.html
 - Metro Hubs: Miami, Tampa & Orlando
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -210,7 +210,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 25. Illinois Shopify Plus Brands (IL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-illinois.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-illinois.html
 - Metro Hubs: Chicago, Naperville & Evanston
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -218,7 +218,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 26. Washington Shopify Plus Brands (WA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-washington.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-washington.html
 - Metro Hubs: Seattle, Bellevue & Tacoma
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -226,7 +226,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 27. Massachusetts Shopify Plus Brands (MA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-massachusetts.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-massachusetts.html
 - Metro Hubs: Boston, Cambridge & Waltham
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -234,7 +234,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 28. Colorado Shopify Plus Brands (CO)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-colorado.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-colorado.html
 - Metro Hubs: Denver, Boulder & Colorado Springs
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -242,7 +242,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 29. Georgia Shopify Plus Brands (GA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-georgia.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-georgia.html
 - Metro Hubs: Atlanta, Alpharetta & Savannah
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -250,7 +250,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 30. North Carolina Shopify Plus Brands (NC)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-north-carolina.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-north-carolina.html
 - Metro Hubs: Charlotte, Raleigh & Durham
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -258,7 +258,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 31. Virginia Shopify Plus Brands (VA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-virginia.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-virginia.html
 - Metro Hubs: Arlington, Reston & Richmond
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -266,7 +266,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 32. Arizona Shopify Plus Brands (AZ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-arizona.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-arizona.html
 - Metro Hubs: Phoenix, Scottsdale & Tempe
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -274,7 +274,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 33. Tennessee Shopify Plus Brands (TN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-tennessee.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-tennessee.html
 - Metro Hubs: Nashville, Memphis & Franklin
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -282,7 +282,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 34. Pennsylvania Shopify Plus Brands (PA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-pennsylvania.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-pennsylvania.html
 - Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -290,7 +290,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 35. Ohio Shopify Plus Brands (OH)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-ohio.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-ohio.html
 - Metro Hubs: Columbus, Cincinnati & Cleveland
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -298,7 +298,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 36. New Jersey Shopify Plus Brands (NJ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-new-jersey.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-new-jersey.html
 - Metro Hubs: Jersey City, Newark & Princeton
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -306,7 +306,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 37. Michigan Shopify Plus Brands (MI)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-michigan.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-michigan.html
 - Metro Hubs: Detroit, Ann Arbor & Grand Rapids
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -314,7 +314,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 38. Utah Shopify Plus Brands (UT)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-utah.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-utah.html
 - Metro Hubs: Salt Lake City, Lehi & Provo
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -322,7 +322,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 39. Minnesota Shopify Plus Brands (MN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-minnesota.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-minnesota.html
 - Metro Hubs: Minneapolis, St. Paul & Bloomington
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -330,7 +330,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 40. Oregon Shopify Plus Brands (OR)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-oregon.html
+- URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-oregon.html
 - Metro Hubs: Portland, Beaverton & Eugene
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
@@ -338,7 +338,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 41. Texas B2B Marketing Agencies (TX)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-texas.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-texas.html
 - Metro Hubs: Austin, Dallas & Houston
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -346,7 +346,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 42. California B2B Marketing Agencies (CA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-california.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-california.html
 - Metro Hubs: San Francisco, Los Angeles & San Diego
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -354,7 +354,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 43. New York B2B Marketing Agencies (NY)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-new-york.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-new-york.html
 - Metro Hubs: New York City, Brooklyn & Albany
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -362,7 +362,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 44. Florida B2B Marketing Agencies (FL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-florida.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-florida.html
 - Metro Hubs: Miami, Tampa & Orlando
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -370,7 +370,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 45. Illinois B2B Marketing Agencies (IL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-illinois.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-illinois.html
 - Metro Hubs: Chicago, Naperville & Evanston
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -378,7 +378,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 46. Washington B2B Marketing Agencies (WA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-washington.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-washington.html
 - Metro Hubs: Seattle, Bellevue & Tacoma
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -386,7 +386,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 47. Massachusetts B2B Marketing Agencies (MA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-massachusetts.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-massachusetts.html
 - Metro Hubs: Boston, Cambridge & Waltham
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -394,7 +394,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 48. Colorado B2B Marketing Agencies (CO)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-colorado.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-colorado.html
 - Metro Hubs: Denver, Boulder & Colorado Springs
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -402,7 +402,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 49. Georgia B2B Marketing Agencies (GA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-georgia.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-georgia.html
 - Metro Hubs: Atlanta, Alpharetta & Savannah
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -410,7 +410,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 50. North Carolina B2B Marketing Agencies (NC)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-north-carolina.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-north-carolina.html
 - Metro Hubs: Charlotte, Raleigh & Durham
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -418,7 +418,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 51. Virginia B2B Marketing Agencies (VA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-virginia.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-virginia.html
 - Metro Hubs: Arlington, Reston & Richmond
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -426,7 +426,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 52. Arizona B2B Marketing Agencies (AZ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-arizona.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-arizona.html
 - Metro Hubs: Phoenix, Scottsdale & Tempe
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -434,7 +434,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 53. Tennessee B2B Marketing Agencies (TN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-tennessee.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-tennessee.html
 - Metro Hubs: Nashville, Memphis & Franklin
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -442,7 +442,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 54. Pennsylvania B2B Marketing Agencies (PA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-pennsylvania.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-pennsylvania.html
 - Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -450,7 +450,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 55. Ohio B2B Marketing Agencies (OH)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-ohio.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-ohio.html
 - Metro Hubs: Columbus, Cincinnati & Cleveland
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -458,7 +458,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 56. New Jersey B2B Marketing Agencies (NJ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-new-jersey.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-new-jersey.html
 - Metro Hubs: Jersey City, Newark & Princeton
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -466,7 +466,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 57. Michigan B2B Marketing Agencies (MI)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-michigan.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-michigan.html
 - Metro Hubs: Detroit, Ann Arbor & Grand Rapids
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -474,7 +474,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 58. Utah B2B Marketing Agencies (UT)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-utah.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-utah.html
 - Metro Hubs: Salt Lake City, Lehi & Provo
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -482,7 +482,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 59. Minnesota B2B Marketing Agencies (MN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-minnesota.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-minnesota.html
 - Metro Hubs: Minneapolis, St. Paul & Bloomington
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -490,7 +490,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 60. Oregon B2B Marketing Agencies (OR)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-oregon.html
+- URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-oregon.html
 - Metro Hubs: Portland, Beaverton & Eugene
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
@@ -498,7 +498,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 61. Texas Tech Recruiting Firms (TX)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-texas.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-texas.html
 - Metro Hubs: Austin, Dallas & Houston
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -506,7 +506,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 62. California Tech Recruiting Firms (CA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-california.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-california.html
 - Metro Hubs: San Francisco, Los Angeles & San Diego
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -514,7 +514,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 63. New York Tech Recruiting Firms (NY)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-new-york.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-new-york.html
 - Metro Hubs: New York City, Brooklyn & Albany
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -522,7 +522,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 64. Florida Tech Recruiting Firms (FL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-florida.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-florida.html
 - Metro Hubs: Miami, Tampa & Orlando
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -530,7 +530,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 65. Illinois Tech Recruiting Firms (IL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-illinois.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-illinois.html
 - Metro Hubs: Chicago, Naperville & Evanston
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -538,7 +538,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 66. Washington Tech Recruiting Firms (WA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-washington.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-washington.html
 - Metro Hubs: Seattle, Bellevue & Tacoma
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -546,7 +546,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 67. Massachusetts Tech Recruiting Firms (MA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-massachusetts.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-massachusetts.html
 - Metro Hubs: Boston, Cambridge & Waltham
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -554,7 +554,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 68. Colorado Tech Recruiting Firms (CO)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-colorado.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-colorado.html
 - Metro Hubs: Denver, Boulder & Colorado Springs
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -562,7 +562,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 69. Georgia Tech Recruiting Firms (GA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-georgia.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-georgia.html
 - Metro Hubs: Atlanta, Alpharetta & Savannah
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -570,7 +570,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 70. North Carolina Tech Recruiting Firms (NC)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-north-carolina.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-north-carolina.html
 - Metro Hubs: Charlotte, Raleigh & Durham
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -578,7 +578,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 71. Virginia Tech Recruiting Firms (VA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-virginia.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-virginia.html
 - Metro Hubs: Arlington, Reston & Richmond
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -586,7 +586,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 72. Arizona Tech Recruiting Firms (AZ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-arizona.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-arizona.html
 - Metro Hubs: Phoenix, Scottsdale & Tempe
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -594,7 +594,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 73. Tennessee Tech Recruiting Firms (TN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-tennessee.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-tennessee.html
 - Metro Hubs: Nashville, Memphis & Franklin
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -602,7 +602,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 74. Pennsylvania Tech Recruiting Firms (PA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-pennsylvania.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-pennsylvania.html
 - Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -610,7 +610,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 75. Ohio Tech Recruiting Firms (OH)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-ohio.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-ohio.html
 - Metro Hubs: Columbus, Cincinnati & Cleveland
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -618,7 +618,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 76. New Jersey Tech Recruiting Firms (NJ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-new-jersey.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-new-jersey.html
 - Metro Hubs: Jersey City, Newark & Princeton
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -626,7 +626,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 77. Michigan Tech Recruiting Firms (MI)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-michigan.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-michigan.html
 - Metro Hubs: Detroit, Ann Arbor & Grand Rapids
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -634,7 +634,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 78. Utah Tech Recruiting Firms (UT)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-utah.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-utah.html
 - Metro Hubs: Salt Lake City, Lehi & Provo
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -642,7 +642,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 79. Minnesota Tech Recruiting Firms (MN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-minnesota.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-minnesota.html
 - Metro Hubs: Minneapolis, St. Paul & Bloomington
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -650,7 +650,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 80. Oregon Tech Recruiting Firms (OR)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-oregon.html
+- URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-oregon.html
 - Metro Hubs: Portland, Beaverton & Eugene
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
@@ -658,7 +658,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 81. Texas Dental & Medical Practices (TX)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-texas.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-texas.html
 - Metro Hubs: Austin, Dallas & Houston
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -666,7 +666,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 82. California Dental & Medical Practices (CA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-california.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-california.html
 - Metro Hubs: San Francisco, Los Angeles & San Diego
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -674,7 +674,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 83. New York Dental & Medical Practices (NY)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-new-york.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-new-york.html
 - Metro Hubs: New York City, Brooklyn & Albany
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -682,7 +682,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 84. Florida Dental & Medical Practices (FL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-florida.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-florida.html
 - Metro Hubs: Miami, Tampa & Orlando
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -690,7 +690,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 85. Illinois Dental & Medical Practices (IL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-illinois.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-illinois.html
 - Metro Hubs: Chicago, Naperville & Evanston
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -698,7 +698,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 86. Washington Dental & Medical Practices (WA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-washington.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-washington.html
 - Metro Hubs: Seattle, Bellevue & Tacoma
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -706,7 +706,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 87. Massachusetts Dental & Medical Practices (MA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-massachusetts.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-massachusetts.html
 - Metro Hubs: Boston, Cambridge & Waltham
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -714,7 +714,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 88. Colorado Dental & Medical Practices (CO)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-colorado.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-colorado.html
 - Metro Hubs: Denver, Boulder & Colorado Springs
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -722,7 +722,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 89. Georgia Dental & Medical Practices (GA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-georgia.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-georgia.html
 - Metro Hubs: Atlanta, Alpharetta & Savannah
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -730,7 +730,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 90. North Carolina Dental & Medical Practices (NC)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-north-carolina.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-north-carolina.html
 - Metro Hubs: Charlotte, Raleigh & Durham
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -738,7 +738,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 91. Virginia Dental & Medical Practices (VA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-virginia.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-virginia.html
 - Metro Hubs: Arlington, Reston & Richmond
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -746,7 +746,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 92. Arizona Dental & Medical Practices (AZ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-arizona.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-arizona.html
 - Metro Hubs: Phoenix, Scottsdale & Tempe
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -754,7 +754,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 93. Tennessee Dental & Medical Practices (TN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-tennessee.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-tennessee.html
 - Metro Hubs: Nashville, Memphis & Franklin
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -762,7 +762,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 94. Pennsylvania Dental & Medical Practices (PA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-pennsylvania.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-pennsylvania.html
 - Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -770,7 +770,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 95. Ohio Dental & Medical Practices (OH)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-ohio.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-ohio.html
 - Metro Hubs: Columbus, Cincinnati & Cleveland
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -778,7 +778,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 96. New Jersey Dental & Medical Practices (NJ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-new-jersey.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-new-jersey.html
 - Metro Hubs: Jersey City, Newark & Princeton
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -786,7 +786,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 97. Michigan Dental & Medical Practices (MI)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-michigan.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-michigan.html
 - Metro Hubs: Detroit, Ann Arbor & Grand Rapids
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -794,7 +794,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 98. Utah Dental & Medical Practices (UT)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-utah.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-utah.html
 - Metro Hubs: Salt Lake City, Lehi & Provo
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -802,7 +802,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 99. Minnesota Dental & Medical Practices (MN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-minnesota.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-minnesota.html
 - Metro Hubs: Minneapolis, St. Paul & Bloomington
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -810,7 +810,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 100. Oregon Dental & Medical Practices (OR)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-oregon.html
+- URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-oregon.html
 - Metro Hubs: Portland, Beaverton & Eugene
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
@@ -818,7 +818,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 101. Texas Commercial Roofers (TX)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-texas.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-texas.html
 - Metro Hubs: Austin, Dallas & Houston
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -826,7 +826,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 102. California Commercial Roofers (CA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-california.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-california.html
 - Metro Hubs: San Francisco, Los Angeles & San Diego
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -834,7 +834,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 103. New York Commercial Roofers (NY)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-new-york.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-new-york.html
 - Metro Hubs: New York City, Brooklyn & Albany
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -842,7 +842,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 104. Florida Commercial Roofers (FL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-florida.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-florida.html
 - Metro Hubs: Miami, Tampa & Orlando
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -850,7 +850,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 105. Illinois Commercial Roofers (IL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-illinois.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-illinois.html
 - Metro Hubs: Chicago, Naperville & Evanston
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -858,7 +858,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 106. Washington Commercial Roofers (WA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-washington.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-washington.html
 - Metro Hubs: Seattle, Bellevue & Tacoma
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -866,7 +866,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 107. Massachusetts Commercial Roofers (MA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-massachusetts.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-massachusetts.html
 - Metro Hubs: Boston, Cambridge & Waltham
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -874,7 +874,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 108. Colorado Commercial Roofers (CO)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-colorado.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-colorado.html
 - Metro Hubs: Denver, Boulder & Colorado Springs
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -882,7 +882,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 109. Georgia Commercial Roofers (GA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-georgia.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-georgia.html
 - Metro Hubs: Atlanta, Alpharetta & Savannah
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -890,7 +890,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 110. North Carolina Commercial Roofers (NC)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-north-carolina.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-north-carolina.html
 - Metro Hubs: Charlotte, Raleigh & Durham
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -898,7 +898,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 111. Virginia Commercial Roofers (VA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-virginia.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-virginia.html
 - Metro Hubs: Arlington, Reston & Richmond
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -906,7 +906,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 112. Arizona Commercial Roofers (AZ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-arizona.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-arizona.html
 - Metro Hubs: Phoenix, Scottsdale & Tempe
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -914,7 +914,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 113. Tennessee Commercial Roofers (TN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-tennessee.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-tennessee.html
 - Metro Hubs: Nashville, Memphis & Franklin
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -922,7 +922,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 114. Pennsylvania Commercial Roofers (PA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-pennsylvania.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-pennsylvania.html
 - Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -930,7 +930,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 115. Ohio Commercial Roofers (OH)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-ohio.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-ohio.html
 - Metro Hubs: Columbus, Cincinnati & Cleveland
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -938,7 +938,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 116. New Jersey Commercial Roofers (NJ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-new-jersey.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-new-jersey.html
 - Metro Hubs: Jersey City, Newark & Princeton
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -946,7 +946,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 117. Michigan Commercial Roofers (MI)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-michigan.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-michigan.html
 - Metro Hubs: Detroit, Ann Arbor & Grand Rapids
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -954,7 +954,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 118. Utah Commercial Roofers (UT)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-utah.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-utah.html
 - Metro Hubs: Salt Lake City, Lehi & Provo
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -962,7 +962,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 119. Minnesota Commercial Roofers (MN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-minnesota.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-minnesota.html
 - Metro Hubs: Minneapolis, St. Paul & Bloomington
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -970,7 +970,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 120. Oregon Commercial Roofers (OR)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-oregon.html
+- URL: https://adsleads.vercel.app/us-directory/commercial-roofers-oregon.html
 - Metro Hubs: Portland, Beaverton & Eugene
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
@@ -978,7 +978,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 121. Texas Law Firms (TX)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-texas.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-texas.html
 - Metro Hubs: Austin, Dallas & Houston
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -986,7 +986,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 122. California Law Firms (CA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-california.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-california.html
 - Metro Hubs: San Francisco, Los Angeles & San Diego
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -994,7 +994,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 123. New York Law Firms (NY)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-new-york.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-new-york.html
 - Metro Hubs: New York City, Brooklyn & Albany
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1002,7 +1002,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 124. Florida Law Firms (FL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-florida.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-florida.html
 - Metro Hubs: Miami, Tampa & Orlando
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1010,7 +1010,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 125. Illinois Law Firms (IL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-illinois.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-illinois.html
 - Metro Hubs: Chicago, Naperville & Evanston
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1018,7 +1018,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 126. Washington Law Firms (WA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-washington.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-washington.html
 - Metro Hubs: Seattle, Bellevue & Tacoma
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1026,7 +1026,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 127. Massachusetts Law Firms (MA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-massachusetts.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-massachusetts.html
 - Metro Hubs: Boston, Cambridge & Waltham
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1034,7 +1034,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 128. Colorado Law Firms (CO)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-colorado.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-colorado.html
 - Metro Hubs: Denver, Boulder & Colorado Springs
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1042,7 +1042,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 129. Georgia Law Firms (GA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-georgia.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-georgia.html
 - Metro Hubs: Atlanta, Alpharetta & Savannah
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1050,7 +1050,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 130. North Carolina Law Firms (NC)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-north-carolina.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-north-carolina.html
 - Metro Hubs: Charlotte, Raleigh & Durham
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1058,7 +1058,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 131. Virginia Law Firms (VA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-virginia.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-virginia.html
 - Metro Hubs: Arlington, Reston & Richmond
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1066,7 +1066,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 132. Arizona Law Firms (AZ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-arizona.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-arizona.html
 - Metro Hubs: Phoenix, Scottsdale & Tempe
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1074,7 +1074,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 133. Tennessee Law Firms (TN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-tennessee.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-tennessee.html
 - Metro Hubs: Nashville, Memphis & Franklin
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1082,7 +1082,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 134. Pennsylvania Law Firms (PA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-pennsylvania.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-pennsylvania.html
 - Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1090,7 +1090,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 135. Ohio Law Firms (OH)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-ohio.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-ohio.html
 - Metro Hubs: Columbus, Cincinnati & Cleveland
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1098,7 +1098,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 136. New Jersey Law Firms (NJ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-new-jersey.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-new-jersey.html
 - Metro Hubs: Jersey City, Newark & Princeton
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1106,7 +1106,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 137. Michigan Law Firms (MI)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-michigan.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-michigan.html
 - Metro Hubs: Detroit, Ann Arbor & Grand Rapids
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1114,7 +1114,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 138. Utah Law Firms (UT)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-utah.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-utah.html
 - Metro Hubs: Salt Lake City, Lehi & Provo
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1122,7 +1122,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 139. Minnesota Law Firms (MN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-minnesota.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-minnesota.html
 - Metro Hubs: Minneapolis, St. Paul & Bloomington
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1130,7 +1130,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 140. Oregon Law Firms (OR)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-oregon.html
+- URL: https://adsleads.vercel.app/us-directory/law-firms-oregon.html
 - Metro Hubs: Portland, Beaverton & Eugene
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
@@ -1138,7 +1138,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 141. Texas Real Estate Brokerages (TX)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-texas.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-texas.html
 - Metro Hubs: Austin, Dallas & Houston
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1146,7 +1146,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 142. California Real Estate Brokerages (CA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-california.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-california.html
 - Metro Hubs: San Francisco, Los Angeles & San Diego
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1154,7 +1154,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 143. New York Real Estate Brokerages (NY)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-new-york.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-new-york.html
 - Metro Hubs: New York City, Brooklyn & Albany
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1162,7 +1162,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 144. Florida Real Estate Brokerages (FL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-florida.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-florida.html
 - Metro Hubs: Miami, Tampa & Orlando
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1170,7 +1170,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 145. Illinois Real Estate Brokerages (IL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-illinois.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-illinois.html
 - Metro Hubs: Chicago, Naperville & Evanston
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1178,7 +1178,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 146. Washington Real Estate Brokerages (WA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-washington.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-washington.html
 - Metro Hubs: Seattle, Bellevue & Tacoma
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1186,7 +1186,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 147. Massachusetts Real Estate Brokerages (MA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-massachusetts.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-massachusetts.html
 - Metro Hubs: Boston, Cambridge & Waltham
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1194,7 +1194,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 148. Colorado Real Estate Brokerages (CO)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-colorado.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-colorado.html
 - Metro Hubs: Denver, Boulder & Colorado Springs
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1202,7 +1202,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 149. Georgia Real Estate Brokerages (GA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-georgia.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-georgia.html
 - Metro Hubs: Atlanta, Alpharetta & Savannah
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1210,7 +1210,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 150. North Carolina Real Estate Brokerages (NC)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-north-carolina.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-north-carolina.html
 - Metro Hubs: Charlotte, Raleigh & Durham
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1218,7 +1218,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 151. Virginia Real Estate Brokerages (VA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-virginia.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-virginia.html
 - Metro Hubs: Arlington, Reston & Richmond
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1226,7 +1226,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 152. Arizona Real Estate Brokerages (AZ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-arizona.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-arizona.html
 - Metro Hubs: Phoenix, Scottsdale & Tempe
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1234,7 +1234,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 153. Tennessee Real Estate Brokerages (TN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-tennessee.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-tennessee.html
 - Metro Hubs: Nashville, Memphis & Franklin
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1242,7 +1242,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 154. Pennsylvania Real Estate Brokerages (PA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-pennsylvania.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-pennsylvania.html
 - Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1250,7 +1250,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 155. Ohio Real Estate Brokerages (OH)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-ohio.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-ohio.html
 - Metro Hubs: Columbus, Cincinnati & Cleveland
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1258,7 +1258,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 156. New Jersey Real Estate Brokerages (NJ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-new-jersey.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-new-jersey.html
 - Metro Hubs: Jersey City, Newark & Princeton
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1266,7 +1266,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 157. Michigan Real Estate Brokerages (MI)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-michigan.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-michigan.html
 - Metro Hubs: Detroit, Ann Arbor & Grand Rapids
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1274,7 +1274,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 158. Utah Real Estate Brokerages (UT)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-utah.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-utah.html
 - Metro Hubs: Salt Lake City, Lehi & Provo
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1282,7 +1282,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 159. Minnesota Real Estate Brokerages (MN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-minnesota.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-minnesota.html
 - Metro Hubs: Minneapolis, St. Paul & Bloomington
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1290,7 +1290,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 160. Oregon Real Estate Brokerages (OR)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-oregon.html
+- URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-oregon.html
 - Metro Hubs: Portland, Beaverton & Eugene
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
@@ -1298,7 +1298,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 161. Texas Wealth Advisors (TX)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-texas.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-texas.html
 - Metro Hubs: Austin, Dallas & Houston
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1306,7 +1306,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 162. California Wealth Advisors (CA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-california.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-california.html
 - Metro Hubs: San Francisco, Los Angeles & San Diego
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1314,7 +1314,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 163. New York Wealth Advisors (NY)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-new-york.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-new-york.html
 - Metro Hubs: New York City, Brooklyn & Albany
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1322,7 +1322,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 164. Florida Wealth Advisors (FL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-florida.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-florida.html
 - Metro Hubs: Miami, Tampa & Orlando
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1330,7 +1330,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 165. Illinois Wealth Advisors (IL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-illinois.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-illinois.html
 - Metro Hubs: Chicago, Naperville & Evanston
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1338,7 +1338,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 166. Washington Wealth Advisors (WA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-washington.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-washington.html
 - Metro Hubs: Seattle, Bellevue & Tacoma
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1346,7 +1346,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 167. Massachusetts Wealth Advisors (MA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-massachusetts.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-massachusetts.html
 - Metro Hubs: Boston, Cambridge & Waltham
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1354,7 +1354,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 168. Colorado Wealth Advisors (CO)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-colorado.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-colorado.html
 - Metro Hubs: Denver, Boulder & Colorado Springs
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1362,7 +1362,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 169. Georgia Wealth Advisors (GA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-georgia.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-georgia.html
 - Metro Hubs: Atlanta, Alpharetta & Savannah
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1370,7 +1370,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 170. North Carolina Wealth Advisors (NC)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-north-carolina.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-north-carolina.html
 - Metro Hubs: Charlotte, Raleigh & Durham
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1378,7 +1378,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 171. Virginia Wealth Advisors (VA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-virginia.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-virginia.html
 - Metro Hubs: Arlington, Reston & Richmond
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1386,7 +1386,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 172. Arizona Wealth Advisors (AZ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-arizona.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-arizona.html
 - Metro Hubs: Phoenix, Scottsdale & Tempe
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1394,7 +1394,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 173. Tennessee Wealth Advisors (TN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-tennessee.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-tennessee.html
 - Metro Hubs: Nashville, Memphis & Franklin
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1402,7 +1402,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 174. Pennsylvania Wealth Advisors (PA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-pennsylvania.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-pennsylvania.html
 - Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1410,7 +1410,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 175. Ohio Wealth Advisors (OH)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-ohio.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-ohio.html
 - Metro Hubs: Columbus, Cincinnati & Cleveland
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1418,7 +1418,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 176. New Jersey Wealth Advisors (NJ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-new-jersey.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-new-jersey.html
 - Metro Hubs: Jersey City, Newark & Princeton
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1426,7 +1426,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 177. Michigan Wealth Advisors (MI)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-michigan.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-michigan.html
 - Metro Hubs: Detroit, Ann Arbor & Grand Rapids
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1434,7 +1434,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 178. Utah Wealth Advisors (UT)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-utah.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-utah.html
 - Metro Hubs: Salt Lake City, Lehi & Provo
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1442,7 +1442,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 179. Minnesota Wealth Advisors (MN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-minnesota.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-minnesota.html
 - Metro Hubs: Minneapolis, St. Paul & Bloomington
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1450,7 +1450,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 180. Oregon Wealth Advisors (OR)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-oregon.html
+- URL: https://adsleads.vercel.app/us-directory/wealth-advisors-oregon.html
 - Metro Hubs: Portland, Beaverton & Eugene
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
@@ -1458,7 +1458,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 181. Texas Logistics Companies (TX)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-texas.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-texas.html
 - Metro Hubs: Austin, Dallas & Houston
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1466,7 +1466,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 182. California Logistics Companies (CA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-california.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-california.html
 - Metro Hubs: San Francisco, Los Angeles & San Diego
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1474,7 +1474,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 183. New York Logistics Companies (NY)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-new-york.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-new-york.html
 - Metro Hubs: New York City, Brooklyn & Albany
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1482,7 +1482,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 184. Florida Logistics Companies (FL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-florida.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-florida.html
 - Metro Hubs: Miami, Tampa & Orlando
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1490,7 +1490,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 185. Illinois Logistics Companies (IL)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-illinois.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-illinois.html
 - Metro Hubs: Chicago, Naperville & Evanston
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1498,7 +1498,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 186. Washington Logistics Companies (WA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-washington.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-washington.html
 - Metro Hubs: Seattle, Bellevue & Tacoma
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1506,7 +1506,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 187. Massachusetts Logistics Companies (MA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-massachusetts.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-massachusetts.html
 - Metro Hubs: Boston, Cambridge & Waltham
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1514,7 +1514,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 188. Colorado Logistics Companies (CO)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-colorado.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-colorado.html
 - Metro Hubs: Denver, Boulder & Colorado Springs
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1522,7 +1522,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 189. Georgia Logistics Companies (GA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-georgia.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-georgia.html
 - Metro Hubs: Atlanta, Alpharetta & Savannah
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1530,7 +1530,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 190. North Carolina Logistics Companies (NC)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-north-carolina.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-north-carolina.html
 - Metro Hubs: Charlotte, Raleigh & Durham
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1538,7 +1538,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 191. Virginia Logistics Companies (VA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-virginia.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-virginia.html
 - Metro Hubs: Arlington, Reston & Richmond
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1546,7 +1546,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 192. Arizona Logistics Companies (AZ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-arizona.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-arizona.html
 - Metro Hubs: Phoenix, Scottsdale & Tempe
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1554,7 +1554,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 193. Tennessee Logistics Companies (TN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-tennessee.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-tennessee.html
 - Metro Hubs: Nashville, Memphis & Franklin
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1562,7 +1562,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 194. Pennsylvania Logistics Companies (PA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-pennsylvania.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-pennsylvania.html
 - Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1570,7 +1570,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 195. Ohio Logistics Companies (OH)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-ohio.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-ohio.html
 - Metro Hubs: Columbus, Cincinnati & Cleveland
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1578,7 +1578,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 196. New Jersey Logistics Companies (NJ)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-new-jersey.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-new-jersey.html
 - Metro Hubs: Jersey City, Newark & Princeton
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1586,7 +1586,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 197. Michigan Logistics Companies (MI)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-michigan.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-michigan.html
 - Metro Hubs: Detroit, Ann Arbor & Grand Rapids
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1594,7 +1594,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 198. Utah Logistics Companies (UT)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-utah.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-utah.html
 - Metro Hubs: Salt Lake City, Lehi & Provo
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1602,7 +1602,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 199. Minnesota Logistics Companies (MN)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-minnesota.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-minnesota.html
 - Metro Hubs: Minneapolis, St. Paul & Bloomington
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1610,7 +1610,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 200. Oregon Logistics Companies (OR)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-oregon.html
+- URL: https://adsleads.vercel.app/us-directory/logistics-companies-oregon.html
 - Metro Hubs: Portland, Beaverton & Eugene
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
@@ -1619,53 +1619,53 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 
 
 ## 4. Complete 50 US B2B Niche Lead Catalog
-- [ashby ai startup hiring leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ashby-ai-startup-hiring-leads.html)
-- [ashby saas hiring leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ashby-saas-hiring-leads.html)
-- [austin b2b saas leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/austin-b2b-saas-leads.html)
-- [b2b content marketing agency leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-content-marketing-agency-leads-us.html)
-- [b2b marketing agency leads california](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-california.html)
-- [b2b marketing agency leads florida](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-florida.html)
-- [b2b marketing agency leads illinois](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-illinois.html)
-- [b2b marketing agency leads new york](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-new-york.html)
-- [b2b marketing agency leads texas](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-texas.html)
-- [b2b podcast newsletter sponsor leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-podcast-newsletter-sponsor-leads.html)
-- [boston biotech software leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/boston-biotech-software-leads.html)
-- [ecommerce marketing agency leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ecommerce-marketing-agency-leads-us.html)
-- [executive recruiting agency leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/executive-recruiting-agency-leads-us.html)
-- [finance accounting recruiting leads ny](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/finance-accounting-recruiting-leads-ny.html)
-- [healthcare staffing agency leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/healthcare-staffing-agency-leads-us.html)
-- [local chiropractor clinic leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-chiropractor-clinic-leads-us.html)
-- [local hvac contractor leads florida](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-hvac-contractor-leads-florida.html)
-- [local hvac contractor leads texas](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-hvac-contractor-leads-texas.html)
-- [local law firm attorney leads california](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-law-firm-attorney-leads-california.html)
-- [local medical dental leads california](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-california.html)
-- [local medical dental leads florida](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-florida.html)
-- [local medical dental leads new york](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-new-york.html)
-- [local medical dental leads texas](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-texas.html)
-- [local medspa aesthetic leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medspa-aesthetic-leads-us.html)
-- [local roofing contractor leads texas](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-roofing-contractor-leads-texas.html)
-- [new york fintech hiring leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/new-york-fintech-hiring-leads.html)
-- [ppc performance agency leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ppc-performance-agency-leads-us.html)
-- [san francisco saas founder leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/san-francisco-saas-founder-leads.html)
-- [seattle cloud saas leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/seattle-cloud-saas-leads.html)
-- [seo agency leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/seo-agency-leads-us.html)
-- [shopify apparel fashion leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-apparel-fashion-leads-us.html)
-- [shopify beauty skincare leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-beauty-skincare-leads-us.html)
-- [shopify ecommerce leads california](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-california.html)
-- [shopify ecommerce leads florida](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-florida.html)
-- [shopify ecommerce leads new york](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-new-york.html)
-- [shopify ecommerce leads texas](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-texas.html)
-- [shopify home goods leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-home-goods-leads-us.html)
-- [shopify pet brands leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-pet-brands-leads-us.html)
-- [shopify plus dtc brand leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-plus-dtc-brand-leads.html)
-- [shopify supplements wellness leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-supplements-wellness-leads-us.html)
-- [substack creator sponsors us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-creator-sponsors-us.html)
-- [substack finance newsletter leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-finance-newsletter-leads-us.html)
-- [substack marketing creator leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-marketing-creator-leads-us.html)
-- [substack tech newsletter leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-tech-newsletter-leads-us.html)
-- [tech staffing agency leads california](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/tech-staffing-agency-leads-california.html)
-- [tech staffing agency leads texas](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/tech-staffing-agency-leads-texas.html)
-- [us b2b devtools company leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/us-b2b-devtools-company-leads.html)
-- [us hrtech enterprise saas leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/us-hrtech-enterprise-saas-leads.html)
-- [us saas sdr hiring leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/us-saas-sdr-hiring-leads.html)
-- [web design development agency leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/web-design-development-agency-leads-us.html)
+- [ashby ai startup hiring leads](https://adsleads.vercel.app/us-leads/ashby-ai-startup-hiring-leads.html)
+- [ashby saas hiring leads](https://adsleads.vercel.app/us-leads/ashby-saas-hiring-leads.html)
+- [austin b2b saas leads](https://adsleads.vercel.app/us-leads/austin-b2b-saas-leads.html)
+- [b2b content marketing agency leads us](https://adsleads.vercel.app/us-leads/b2b-content-marketing-agency-leads-us.html)
+- [b2b marketing agency leads california](https://adsleads.vercel.app/us-leads/b2b-marketing-agency-leads-california.html)
+- [b2b marketing agency leads florida](https://adsleads.vercel.app/us-leads/b2b-marketing-agency-leads-florida.html)
+- [b2b marketing agency leads illinois](https://adsleads.vercel.app/us-leads/b2b-marketing-agency-leads-illinois.html)
+- [b2b marketing agency leads new york](https://adsleads.vercel.app/us-leads/b2b-marketing-agency-leads-new-york.html)
+- [b2b marketing agency leads texas](https://adsleads.vercel.app/us-leads/b2b-marketing-agency-leads-texas.html)
+- [b2b podcast newsletter sponsor leads](https://adsleads.vercel.app/us-leads/b2b-podcast-newsletter-sponsor-leads.html)
+- [boston biotech software leads](https://adsleads.vercel.app/us-leads/boston-biotech-software-leads.html)
+- [ecommerce marketing agency leads us](https://adsleads.vercel.app/us-leads/ecommerce-marketing-agency-leads-us.html)
+- [executive recruiting agency leads us](https://adsleads.vercel.app/us-leads/executive-recruiting-agency-leads-us.html)
+- [finance accounting recruiting leads ny](https://adsleads.vercel.app/us-leads/finance-accounting-recruiting-leads-ny.html)
+- [healthcare staffing agency leads us](https://adsleads.vercel.app/us-leads/healthcare-staffing-agency-leads-us.html)
+- [local chiropractor clinic leads us](https://adsleads.vercel.app/us-leads/local-chiropractor-clinic-leads-us.html)
+- [local hvac contractor leads florida](https://adsleads.vercel.app/us-leads/local-hvac-contractor-leads-florida.html)
+- [local hvac contractor leads texas](https://adsleads.vercel.app/us-leads/local-hvac-contractor-leads-texas.html)
+- [local law firm attorney leads california](https://adsleads.vercel.app/us-leads/local-law-firm-attorney-leads-california.html)
+- [local medical dental leads california](https://adsleads.vercel.app/us-leads/local-medical-dental-leads-california.html)
+- [local medical dental leads florida](https://adsleads.vercel.app/us-leads/local-medical-dental-leads-florida.html)
+- [local medical dental leads new york](https://adsleads.vercel.app/us-leads/local-medical-dental-leads-new-york.html)
+- [local medical dental leads texas](https://adsleads.vercel.app/us-leads/local-medical-dental-leads-texas.html)
+- [local medspa aesthetic leads us](https://adsleads.vercel.app/us-leads/local-medspa-aesthetic-leads-us.html)
+- [local roofing contractor leads texas](https://adsleads.vercel.app/us-leads/local-roofing-contractor-leads-texas.html)
+- [new york fintech hiring leads](https://adsleads.vercel.app/us-leads/new-york-fintech-hiring-leads.html)
+- [ppc performance agency leads us](https://adsleads.vercel.app/us-leads/ppc-performance-agency-leads-us.html)
+- [san francisco saas founder leads](https://adsleads.vercel.app/us-leads/san-francisco-saas-founder-leads.html)
+- [seattle cloud saas leads](https://adsleads.vercel.app/us-leads/seattle-cloud-saas-leads.html)
+- [seo agency leads us](https://adsleads.vercel.app/us-leads/seo-agency-leads-us.html)
+- [shopify apparel fashion leads us](https://adsleads.vercel.app/us-leads/shopify-apparel-fashion-leads-us.html)
+- [shopify beauty skincare leads us](https://adsleads.vercel.app/us-leads/shopify-beauty-skincare-leads-us.html)
+- [shopify ecommerce leads california](https://adsleads.vercel.app/us-leads/shopify-ecommerce-leads-california.html)
+- [shopify ecommerce leads florida](https://adsleads.vercel.app/us-leads/shopify-ecommerce-leads-florida.html)
+- [shopify ecommerce leads new york](https://adsleads.vercel.app/us-leads/shopify-ecommerce-leads-new-york.html)
+- [shopify ecommerce leads texas](https://adsleads.vercel.app/us-leads/shopify-ecommerce-leads-texas.html)
+- [shopify home goods leads us](https://adsleads.vercel.app/us-leads/shopify-home-goods-leads-us.html)
+- [shopify pet brands leads us](https://adsleads.vercel.app/us-leads/shopify-pet-brands-leads-us.html)
+- [shopify plus dtc brand leads](https://adsleads.vercel.app/us-leads/shopify-plus-dtc-brand-leads.html)
+- [shopify supplements wellness leads us](https://adsleads.vercel.app/us-leads/shopify-supplements-wellness-leads-us.html)
+- [substack creator sponsors us](https://adsleads.vercel.app/us-leads/substack-creator-sponsors-us.html)
+- [substack finance newsletter leads us](https://adsleads.vercel.app/us-leads/substack-finance-newsletter-leads-us.html)
+- [substack marketing creator leads us](https://adsleads.vercel.app/us-leads/substack-marketing-creator-leads-us.html)
+- [substack tech newsletter leads us](https://adsleads.vercel.app/us-leads/substack-tech-newsletter-leads-us.html)
+- [tech staffing agency leads california](https://adsleads.vercel.app/us-leads/tech-staffing-agency-leads-california.html)
+- [tech staffing agency leads texas](https://adsleads.vercel.app/us-leads/tech-staffing-agency-leads-texas.html)
+- [us b2b devtools company leads](https://adsleads.vercel.app/us-leads/us-b2b-devtools-company-leads.html)
+- [us hrtech enterprise saas leads](https://adsleads.vercel.app/us-leads/us-hrtech-enterprise-saas-leads.html)
+- [us saas sdr hiring leads](https://adsleads.vercel.app/us-leads/us-saas-sdr-hiring-leads.html)
+- [web design development agency leads us](https://adsleads.vercel.app/us-leads/web-design-development-agency-leads-us.html)

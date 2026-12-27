@@ -1,0 +1,34 @@
+name: Deploy to Vercel Production
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy-vercel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Deploy portal to Vercel (if VERCEL_TOKEN is configured)
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: team_1XxXr6zbWx8SS37c6q9YpAKa
+          VERCEL_PROJECT_ID: prj_Lm6oXWAD62hb33U96dsJmcSdJi5F
+        run: |
+          if [ -z "$VERCEL_TOKEN" ]; then
+            echo "VERCEL_TOKEN secret not set yet; skipping cloud Vercel deploy (GitHub Pages + local Vercel deploy remain active)."
+            exit 0
+          fi
+          npx --yes vercel@69.10.0 deploy --prod --yes --token="$VERCEL_TOKEN"

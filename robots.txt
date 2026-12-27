@@ -9,4 +9,4 @@ Disallow: /p-
 Disallow: /previews/
 Disallow: /deliveries/
 
-Sitemap: https://abhinavplp1234-alt.github.io/abhinav-data-portal/sitemap.xml
+Sitemap: https://adsleads.vercel.app/sitemap.xml
