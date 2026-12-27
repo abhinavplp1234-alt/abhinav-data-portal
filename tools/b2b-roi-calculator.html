@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-black">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>Cold Email Pipeline &amp; ROI Calculator | Free B2B Tool — Abhinav Data Systems</title>
+  <meta name="description" content="Free interactive B2B Cold Email ROI &amp; Pipeline Calculator. Model booked sales calls, deliverability lift from DNS MX verification, cost per meeting, and revenue ROI cleanly in your browser." />
+  <link rel="canonical" href="https://abhinavplp1234-alt.github.io/abhinav-data-portal/tools/b2b-roi-calculator.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <style>
+    body { font-family:'Inter', system-ui, -apple-system, sans-serif; background:#000; color:#fff; letter-spacing:-0.01em; }
+    .mono { font-family:'JetBrains Mono', monospace; }
+    .display-tight { letter-spacing:-0.04em; }
+    .metallic { background: linear-gradient(180deg, #FFFFFF 0%, #E4E4E7 42%, #71717A 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent; }
+    .glass { background: linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.015)); background-color:#070708; border:1px solid rgba(255,255,255,0.09); }
+    .btn-white { background:#fff; color:#000; border-radius:999px; transition: all .25s ease; }
+    .btn-white:hover { box-shadow: 0 0 28px rgba(255,255,255,0.22); transform: translateY(-1px); }
+    .btn-ghost { border:1px solid rgba(255,255,255,0.16); border-radius:999px; color:#fff; background:rgba(255,255,255,0.03); transition: all .25s ease; }
+    .btn-ghost:hover { border-color:rgba(255,255,255,0.38); background:rgba(255,255,255,0.08); }
+    .live-dot { width:7px; height:7px; border-radius:999px; background:#22C55E; box-shadow:0 0 10px rgba(34,197,94,0.9); display:inline-block; }
+    .grid-bg { background-image: linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px); background-size:72px 72px; mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, black 30%, transparent 80%); }
+    input[type="range"] { accent-color: #ffffff; }
+  </style>
+</head>
+<body class="bg-black text-white antialiased min-h-screen">
+  <div class="fixed inset-0 grid-bg pointer-events-none z-0" aria-hidden="true"></div>
+
+  <header class="sticky top-0 z-40">
+    <div class="mx-auto max-w-[1180px] px-5 md:px-8 pt-4">
+      <div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/10 bg-black/80 px-4 md:px-5 py-2.5 backdrop-blur-xl">
+        <a href="../index.html" class="flex items-center gap-3 text-sm font-semibold text-white">
+          <span class="grid h-7 w-7 place-items-center rounded-lg bg-white text-black"><i data-lucide="database" class="h-4 w-4"></i></span>
+          <span class="display-tight font-semibold">Abhinav <span class="text-zinc-500 font-medium">Data Systems</span></span>
+        </a>
+        <nav class="flex flex-wrap items-center gap-4 md:gap-5 mono text-[11px] uppercase tracking-[0.12em] text-zinc-400">
+          <a href="./b2b-roi-calculator.html" class="text-white">ROI Calculator</a>
+          <a href="./csv-lead-cleaner.html" class="hover:text-white transition-colors">CSV Cleaner</a>
+          <a href="./can-spam-checker.html" class="hover:text-white transition-colors">CAN-SPAM Grader</a>
+          <a href="../us-directory/index.html" class="hidden md:inline hover:text-white transition-colors">200 Directories</a>
+          <button type="button" data-checkout-trigger="true" class="btn-white px-4 py-1.5 text-[11px] font-semibold text-black cursor-pointer">Unlock $49</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10 mx-auto max-w-[1180px] px-5 md:px-8 py-12">
+    <div class="mono text-[11px] text-zinc-500 mb-4 flex items-center gap-2">
+      <a href="../index.html" class="hover:text-white">Home</a><span>/</span>
+      <span>Free Tools</span><span>/</span>
+      <span class="text-zinc-300">Cold Email Pipeline &amp; ROI Calculator</span>
+    </div>
+
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+      <div>
+        <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1.5">
+          <span class="live-dot"></span>
+          <span class="mono text-[11px] uppercase tracking-[0.14em] text-zinc-300">100% Free Client-Side Utility &middot; Zero Sign-Up</span>
+        </div>
+        <h1 class="display-tight metallic text-4xl sm:text-5xl font-bold leading-[1.03] mt-4">Cold Email Pipeline &amp; ROI Calculator</h1>
+        <p class="text-sm sm:text-base text-zinc-400 max-w-2xl mt-3 leading-relaxed">Model your expected replies, booked sales calls, deal revenue, and cost per meeting when sending to DNS MX-verified US B2B contacts with Personalized_Icebreaker openers versus unverified list dumps.</p>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" data-preset="starter" class="btn-ghost px-4 py-2 text-xs font-medium cursor-pointer">Preset: 1,050 Pack ($49)</button>
+        <button type="button" data-preset="growth" class="btn-ghost px-4 py-2 text-xs font-medium cursor-pointer">Preset: Weekly Autopilot ($199/mo)</button>
+        <button type="button" data-preset="vip" class="btn-ghost px-4 py-2 text-xs font-medium cursor-pointer">Preset: Daily Agency (15,000)</button>
+      </div>
+    </div>
+
+    <div class="grid lg:grid-cols-[1.05fr_1fr] gap-6 items-start">
+      <!-- INPUT CONTROLS -->
+      <section class="glass rounded-2xl p-6 space-y-5">
+        <h2 class="text-base font-semibold text-white border-b border-white/10 pb-3">Campaign Assumptions</h2>
+
+        <div>
+          <div class="flex justify-between text-xs mb-1.5">
+            <label for="inp-leads" class="text-zinc-300 font-medium">Verified US Leads Contacted / Month</label>
+            <span id="val-leads" class="mono text-white font-semibold">1,050</span>
+          </div>
+          <input id="inp-leads" type="range" min="250" max="20000" step="50" value="1050" class="w-full" />
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label for="inp-ltv" class="block text-xs text-zinc-300 font-medium mb-1.5">Average Deal Value / LTV ($ USD)</label>
+            <input id="inp-ltv" type="number" min="100" max="500000" step="100" value="4500" class="w-full rounded-xl border border-white/15 bg-white/[0.04] px-3.5 py-2.5 mono text-sm text-white focus:outline-none focus:border-white/45" />
+          </div>
+          <div>
+            <label for="inp-cost" class="block text-xs text-zinc-300 font-medium mb-1.5">Monthly Data Cost ($ USD)</label>
+            <input id="inp-cost" type="number" min="1" max="50000" step="1" value="49" class="w-full rounded-xl border border-white/15 bg-white/[0.04] px-3.5 py-2.5 mono text-sm text-white focus:outline-none focus:border-white/45" />
+          </div>
+        </div>
+
+        <div>
+          <div class="flex justify-between text-xs mb-1.5">
+            <label for="inp-reply" class="text-zinc-300 font-medium">Positive Reply Rate (%)</label>
+            <span id="val-reply" class="mono text-white font-semibold">3.2%</span>
+          </div>
+          <input id="inp-reply" type="range" min="0.5" max="12" step="0.1" value="3.2" class="w-full" />
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <div class="flex justify-between text-xs mb-1.5">
+              <label for="inp-meet" class="text-zinc-300 font-medium">Reply &rarr; Booked Call (%)</label>
+              <span id="val-meet" class="mono text-white font-semibold">32%</span>
+            </div>
+            <input id="inp-meet" type="range" min="5" max="80" step="1" value="32" class="w-full" />
+          </div>
+          <div>
+            <div class="flex justify-between text-xs mb-1.5">
+              <label for="inp-close" class="text-zinc-300 font-medium">Call &rarr; Closed Deal (%)</label>
+              <span id="val-close" class="mono text-white font-semibold">22%</span>
+            </div>
+            <input id="inp-close" type="range" min="5" max="70" step="1" value="22" class="w-full" />
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-4 pt-2 border-t border-white/[0.08]">
+          <div>
+            <div class="flex justify-between text-xs mb-1.5">
+              <label for="inp-deliv-mx" class="text-zinc-300 font-medium">DNS MX Verified Inbox Rate (%)</label>
+              <span id="val-deliv-mx" class="mono text-zinc-200 font-semibold">98%</span>
+            </div>
+            <input id="inp-deliv-mx" type="range" min="70" max="100" step="1" value="98" class="w-full" />
+          </div>
+          <div>
+            <div class="flex justify-between text-xs mb-1.5">
+              <label for="inp-deliv-raw" class="text-zinc-400 font-medium">Unverified List Inbox Rate (%)</label>
+              <span id="val-deliv-raw" class="mono text-zinc-400 font-semibold">72%</span>
+            </div>
+            <input id="inp-deliv-raw" type="range" min="40" max="95" step="1" value="72" class="w-full" />
+          </div>
+        </div>
+
+        <label class="flex items-center gap-3 rounded-xl border border-white/15 bg-white/[0.03] p-3.5 cursor-pointer">
+          <input id="inp-icebreaker" type="checkbox" checked class="h-4 w-4 accent-white" />
+          <span class="text-xs text-zinc-200">Include <code class="text-white">Personalized_Icebreaker</code> opener boost (+35% positive reply lift)</span>
+        </label>
+      </section>
+
+      <!-- LIVE OUTPUTS -->
+      <section class="space-y-4">
+        <div class="glass rounded-2xl p-6">
+          <span class="mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">Projected Monthly Pipeline Revenue</span>
+          <div id="out-revenue" class="display-tight metallic text-4xl sm:text-5xl font-bold mt-2">$14,472</div>
+          <div class="mt-4 grid grid-cols-2 sm:grid-cols-3 gap-3 pt-4 border-t border-white/[0.08]">
+            <div>
+              <span class="mono text-[10px] uppercase text-zinc-500">ROI Multiple</span>
+              <div id="out-roi" class="mono text-xl font-semibold text-white mt-0.5">295x</div>
+            </div>
+            <div>
+              <span class="mono text-[10px] uppercase text-zinc-500">Booked Meetings</span>
+              <div id="out-meetings" class="mono text-xl font-semibold text-white mt-0.5">14.2</div>
+            </div>
+            <div>
+              <span class="mono text-[10px] uppercase text-zinc-500">Cost / Meeting</span>
+              <div id="out-cpm" class="mono text-xl font-semibold text-white mt-0.5">$3.45</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass rounded-2xl p-6">
+          <h3 class="text-sm font-semibold text-white mb-4">DNS MX Verified Pack vs. Unverified List</h3>
+          <div class="space-y-3 text-xs">
+            <div class="flex justify-between py-2 border-b border-white/[0.06]">
+              <span class="text-zinc-400">Inboxes Actually Reached</span>
+              <span><strong id="out-reached" class="mono text-white">1,029</strong> <span class="text-zinc-500">(vs. <span id="out-raw-reached">756</span> raw)</span></span>
+            </div>
+            <div class="flex justify-between py-2 border-b border-white/[0.06]">
+              <span class="text-zinc-400">Positive Replies</span>
+              <span id="out-replies" class="mono text-white font-semibold">44.4</span>
+            </div>
+            <div class="flex justify-between py-2 border-b border-white/[0.06]">
+              <span class="text-zinc-400">Closed Deals Expected</span>
+              <span id="out-deals" class="mono text-white font-semibold">3.1</span>
+            </div>
+            <div class="flex justify-between py-2">
+              <span class="text-zinc-400">Hard Bounces Avoided (Sender Rep Saved)</span>
+              <span id="out-saved" class="mono text-zinc-200 font-semibold">+273 bad emails blocked</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass rounded-2xl p-6 border-white/20 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div>
+            <div class="text-sm font-semibold text-white" id="cta-headline">Ready to launch with 1,050 verified US leads?</div>
+            <p class="text-xs text-zinc-400 mt-1">Includes Personalized_Icebreaker column + 2x Free Bounce Guarantee.</p>
+          </div>
+          <button type="button" data-checkout-trigger="true" class="btn-white shrink-0 px-5 py-3 text-xs font-semibold cursor-pointer">Unlock 1,050 Leads ($49) &rarr;</button>
+        </div>
+      </section>
+    </div>
+
+    <footer class="border-t border-white/10 mt-14 pt-6 flex flex-wrap items-center justify-between gap-3 mono text-[11px] text-zinc-500">
+      <span>Abhinav Data Systems &middot; Export Code P0802 &middot; <a href="mailto:abhinav.b2bdata@gmail.com" class="text-zinc-300 underline">abhinav.b2bdata@gmail.com</a></span>
+      <span class="flex flex-wrap gap-4">
+        <a href="./csv-lead-cleaner.html" class="hover:text-white">CSV Lead Cleaner</a>
+        <a href="./can-spam-checker.html" class="hover:text-white">CAN-SPAM Checker</a>
+        <a href="../us-directory/index.html" class="hover:text-white">200 Directories</a>
+        <a href="../us-leads/index.html" class="hover:text-white">50 Niche Packs</a>
+      </span>
+    </footer>
+  </main>
+
+  <!-- 2-Column Checkout Modal -->
+  <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-md p-4" role="dialog" aria-modal="true">
+    <div class="glass w-full max-w-[680px] rounded-2xl p-6">
+      <div class="flex items-start justify-between pb-4 border-b border-white/[0.08]">
+        <div>
+          <span class="mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">Abhinav Data Systems &middot; Instant Unlock</span>
+          <h3 class="text-xl font-semibold text-white mt-1">Choose Payment Method ($49 Starter / $199 Weekly)</h3>
+        </div>
+        <button id="checkout-close" type="button" class="text-zinc-400 hover:text-white cursor-pointer"><i data-lucide="x" class="h-4 w-4"></i></button>
+      </div>
+      <div class="mt-5 grid md:grid-cols-2 gap-4">
+        <div class="space-y-3">
+          <button id="tab-card" type="button" class="w-full text-left rounded-xl border border-white/40 bg-white/[0.08] p-4 cursor-pointer">
+            <div class="flex justify-between"><span class="text-sm font-semibold text-white">Credit Card / Apple Pay</span><span class="mono text-[10px] px-2 py-0.5 rounded-full bg-white text-black font-semibold">Instant</span></div>
+            <p class="text-xs text-zinc-400 mt-1">Polar.sh instant checkout with automatic CSV delivery.</p>
+          </button>
+          <button id="tab-wise" type="button" class="w-full text-left rounded-xl border border-white/10 bg-white/[0.02] p-4 cursor-pointer">
+            <div class="flex justify-between"><span class="text-sm font-semibold text-zinc-200">Wise Transfer</span><span class="mono text-[10px] px-2 py-0.5 rounded-full border border-white/20 text-zinc-300">0% Fee</span></div>
+            <p class="text-xs text-zinc-500 mt-1">Pay zero card fee via Wise.</p>
+          </button>
+        </div>
+        <div class="rounded-xl border border-white/10 bg-black/75 p-5 flex flex-col justify-between gap-4">
+          <div class="text-xs text-zinc-300"><strong>Starter 1,050 Verified Leads — $49</strong><br/><span class="text-zinc-400">UTF-8 BOM CSV + Personalized_Icebreaker + P0802 Invoice</span></div>
+          <div id="panel-card" class="space-y-2.5">
+            <a href="https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit?reference_id=TOOL-ROI&theme=dark" target="_blank" rel="noopener noreferrer" class="btn-white w-full inline-flex items-center justify-center py-3 text-xs font-semibold">Continue to $49 Card Checkout &rarr;</a>
+            <a href="https://buy.polar.sh/polar_cl_gGZ271SYonFjoNPJgG8Un9tRXTH8K6e40esIq3ae9iQ?reference_id=TOOL-ROI-WK&theme=dark" target="_blank" rel="noopener noreferrer" class="btn-ghost w-full inline-flex items-center justify-center py-2.5 text-xs">Or Switch on $199/mo Weekly Autopilot</a>
+          </div>
+          <form id="panel-wise" class="hidden space-y-2.5" novalidate>
+            <input id="wise-email-input" type="email" required placeholder="you@company.com" class="w-full rounded-lg border border-white/15 bg-white/[0.04] px-3 py-2 text-sm text-white" />
+            <p id="wise-email-error" class="hidden mono text-[11px] text-zinc-300">Enter a valid delivery email.</p>
+            <button type="submit" class="btn-white w-full py-3 text-xs font-semibold cursor-pointer">Continue to Wise Transfer &rarr;</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      try { if (window.lucide) window.lucide.createIcons(); } catch (e) {}
+      var ids = ['inp-leads', 'inp-ltv', 'inp-cost', 'inp-reply', 'inp-meet', 'inp-close', 'inp-deliv-mx', 'inp-deliv-raw', 'inp-icebreaker'];
+      var els = {};
+      ids.forEach(function (id) { els[id] = document.getElementById(id); });
+
+      function fmtMoney(n) {
+        return '$' + Math.round(n).toLocaleString('en-US');
+      }
+
+      function compute() {
+        var leads = Number(els['inp-leads'].value || 1050);
+        var ltv = Math.max(0, Number(els['inp-ltv'].value || 0));
+        var cost = Math.max(1, Number(els['inp-cost'].value || 49));
+        var baseReply = Number(els['inp-reply'].value || 3.2) / 100;
+        var meetRate = Number(els['inp-meet'].value || 32) / 100;
+        var closeRate = Number(els['inp-close'].value || 22) / 100;
+        var delivMx = Number(els['inp-deliv-mx'].value || 98) / 100;
+        var delivRaw = Number(els['inp-deliv-raw'].value || 72) / 100;
+        var iceMult = els['inp-icebreaker'].checked ? 1.35 : 1.0;
+
+        document.getElementById('val-leads').textContent = leads.toLocaleString('en-US');
+        document.getElementById('val-reply').textContent = (baseReply * 100).toFixed(1) + '%';
+        document.getElementById('val-meet').textContent = Math.round(meetRate * 100) + '%';
+        document.getElementById('val-close').textContent = Math.round(closeRate * 100) + '%';
+        document.getElementById('val-deliv-mx').textContent = Math.round(delivMx * 100) + '%';
+        document.getElementById('val-deliv-raw').textContent = Math.round(delivRaw * 100) + '%';
+
+        var reached = leads * delivMx;
+        var rawReached = leads * delivRaw;
+        var replies = reached * (baseReply * iceMult);
+        var meetings = replies * meetRate;
+        var deals = meetings * closeRate;
+        var revenue = deals * ltv;
+        var roi = cost > 0 ? revenue / cost : 0;
+        var cpm = meetings > 0 ? cost / meetings : cost;
+        var bouncesSaved = Math.max(0, Math.round(reached - rawReached));
+
+        document.getElementById('out-revenue').textContent = fmtMoney(revenue);
+        document.getElementById('out-roi').textContent = roi >= 10 ? Math.round(roi).toLocaleString('en-US') + 'x' : roi.toFixed(1) + 'x';
+        document.getElementById('out-meetings').textContent = meetings.toFixed(1);
+        document.getElementById('out-cpm').textContent = '$' + cpm.toFixed(2);
+        document.getElementById('out-reached').textContent = Math.round(reached).toLocaleString('en-US');
+        document.getElementById('out-raw-reached').textContent = Math.round(rawReached).toLocaleString('en-US');
+        document.getElementById('out-replies').textContent = replies.toFixed(1);
+        document.getElementById('out-deals').textContent = deals.toFixed(1);
+        document.getElementById('out-saved').textContent = '+' + bouncesSaved.toLocaleString('en-US') + ' fewer bad emails';
+      }
+
+      ids.forEach(function (id) {
+        if (!els[id]) return;
+        els[id].addEventListener('input', compute);
+        els[id].addEventListener('change', compute);
+      });
+
+      document.querySelectorAll('[data-preset]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var p = btn.getAttribute('data-preset');
+          if (p === 'starter') { els['inp-leads'].value = 1050; els['inp-cost'].value = 49; }
+          if (p === 'growth') { els['inp-leads'].value = 4000; els['inp-cost'].value = 199; }
+          if (p === 'vip') { els['inp-leads'].value = 15000; els['inp-cost'].value = 499; }
+          compute();
+        });
+      });
+
+      compute();
+
+      var cm = document.getElementById('checkout-modal'), tc = document.getElementById('tab-card'), tw = document.getElementById('tab-wise');
+      var pc = document.getElementById('panel-card'), pw = document.getElementById('panel-wise');
+      var inp = document.getElementById('wise-email-input'), err = document.getElementById('wise-email-error');
+      function setM(m) {
+        var w = m === 'wise';
+        tc.className = w ? 'w-full text-left rounded-xl border border-white/10 bg-white/[0.02] p-4 cursor-pointer' : 'w-full text-left rounded-xl border border-white/40 bg-white/[0.08] p-4 cursor-pointer';
+        tw.className = w ? 'w-full text-left rounded-xl border border-white/40 bg-white/[0.08] p-4 cursor-pointer' : 'w-full text-left rounded-xl border border-white/10 bg-white/[0.02] p-4 cursor-pointer';
+        pc.classList.toggle('hidden', w); pw.classList.toggle('hidden', !w);
+      }
+      document.querySelectorAll('[data-checkout-trigger]').forEach(function (b) { b.addEventListener('click', function () { setM('card'); cm.classList.remove('hidden'); cm.classList.add('flex'); }); });
+      tc.addEventListener('click', function () { setM('card'); });
+      tw.addEventListener('click', function () { setM('wise'); });
+      document.getElementById('checkout-close').addEventListener('click', function () { cm.classList.add('hidden'); cm.classList.remove('flex'); });
+      cm.addEventListener('click', function (e) { if (e.target === cm) { cm.classList.add('hidden'); cm.classList.remove('flex'); } });
+      pw.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var em = inp.value.trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)) { err.classList.remove('hidden'); return; }
+        err.classList.add('hidden');
+        try { localStorage.setItem('ad_delivery_email', em); } catch (ex) {}
+        cm.classList.add('hidden'); cm.classList.remove('flex');
+        window.open('https://wise.com/pay/me/mukeshkumars150', '_blank', 'noopener,noreferrer');
+      });
+    })();
+  </script>
+</body>
+</html>

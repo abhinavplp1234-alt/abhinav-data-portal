@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-black">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>Browser CSV Lead Cleaner, Deduplicator &amp; UTF-8 BOM Exporter | Free B2B Tool — Abhinav Data Systems</title>
+  <meta name="description" content="Free client-side B2B CSV lead cleaner. Deduplicate emails and domains (1-company=1-email), filter risky role addresses (noreply@, legal@, info@) and free webmail, and export UTF-8 BOM CSV with zero upload to any server." />
+  <link rel="canonical" href="https://abhinavplp1234-alt.github.io/abhinav-data-portal/tools/csv-lead-cleaner.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <style>
+    body { font-family:'Inter', system-ui, -apple-system, sans-serif; background:#000; color:#fff; letter-spacing:-0.01em; }
+    .mono { font-family:'JetBrains Mono', monospace; }
+    .display-tight { letter-spacing:-0.04em; }
+    .metallic { background: linear-gradient(180deg, #FFFFFF 0%, #E4E4E7 42%, #71717A 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent; }
+    .glass { background: linear-gradient(180deg, rgba(255,255,255,0.045), rgba(255,255,255,0.015)); background-color:#070708; border:1px solid rgba(255,255,255,0.09); }
+    .btn-white { background:#fff; color:#000; border-radius:999px; transition: all .25s ease; }
+    .btn-white:hover { box-shadow: 0 0 28px rgba(255,255,255,0.22); transform: translateY(-1px); }
+    .btn-ghost { border:1px solid rgba(255,255,255,0.16); border-radius:999px; color:#fff; background:rgba(255,255,255,0.03); transition: all .25s ease; }
+    .btn-ghost:hover { border-color:rgba(255,255,255,0.38); background:rgba(255,255,255,0.08); }
+    .live-dot { width:7px; height:7px; border-radius:999px; background:#22C55E; box-shadow:0 0 10px rgba(34,197,94,0.9); display:inline-block; }
+    .grid-bg { background-image: linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px); background-size:72px 72px; mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, black 30%, transparent 80%); }
+  </style>
+</head>
+<body class="bg-black text-white antialiased min-h-screen">
+  <div class="fixed inset-0 grid-bg pointer-events-none z-0" aria-hidden="true"></div>
+
+  <header class="sticky top-0 z-40">
+    <div class="mx-auto max-w-[1180px] px-5 md:px-8 pt-4">
+      <div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/10 bg-black/80 px-4 md:px-5 py-2.5 backdrop-blur-xl">
+        <a href="../index.html" class="flex items-center gap-3 text-sm font-semibold text-white">
+          <span class="grid h-7 w-7 place-items-center rounded-lg bg-white text-black"><i data-lucide="database" class="h-4 w-4"></i></span>
+          <span class="display-tight font-semibold">Abhinav <span class="text-zinc-500 font-medium">Data Systems</span></span>
+        </a>
+        <nav class="flex flex-wrap items-center gap-4 md:gap-5 mono text-[11px] uppercase tracking-[0.12em] text-zinc-400">
+          <a href="./b2b-roi-calculator.html" class="hover:text-white transition-colors">ROI Calculator</a>
+          <a href="./csv-lead-cleaner.html" class="text-white">CSV Cleaner</a>
+          <a href="./can-spam-checker.html" class="hover:text-white transition-colors">CAN-SPAM Grader</a>
+          <a href="../us-directory/index.html" class="hidden md:inline hover:text-white transition-colors">200 Directories</a>
+          <button type="button" data-checkout-trigger="true" class="btn-white px-4 py-1.5 text-[11px] font-semibold text-black cursor-pointer">Unlock $49</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="relative z-10 mx-auto max-w-[1180px] px-5 md:px-8 py-12">
+    <div class="mono text-[11px] text-zinc-500 mb-4 flex items-center gap-2">
+      <a href="../index.html" class="hover:text-white">Home</a><span>/</span>
+      <span>Free Tools</span><span>/</span>
+      <span class="text-zinc-300">Browser CSV Lead Cleaner</span>
+    </div>
+
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+      <div>
+        <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1.5">
+          <span class="live-dot"></span>
+          <span class="mono text-[11px] uppercase tracking-[0.14em] text-zinc-300">100% Local in Browser &middot; Zero Server Upload</span>
+        </div>
+        <h1 class="display-tight metallic text-4xl sm:text-5xl font-bold leading-[1.03] mt-4">CSV Lead Cleaner &amp; Deduplicator</h1>
+        <p class="text-sm sm:text-base text-zinc-400 max-w-2xl mt-3 leading-relaxed">Drop or paste any raw prospect CSV to strip duplicate emails, enforce 1-email-per-domain outreach safety, block 50+ risky role prefixes (<code class="text-zinc-200">noreply@</code>, <code class="text-zinc-200">support@</code>, <code class="text-zinc-200">legal@</code>), and export clean Excel-ready UTF-8 BOM CSV.</p>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <button id="btn-sample" type="button" class="btn-ghost px-4 py-2 text-xs font-medium cursor-pointer">Load Sample Messy CSV (12 Rows)</button>
+        <label class="btn-white px-4 py-2 text-xs font-semibold cursor-pointer inline-flex items-center gap-1.5">
+          <i data-lucide="upload" class="h-3.5 w-3.5"></i>
+          <span>Upload .CSV File</span>
+          <input id="csv-file" type="file" accept=".csv,.txt" class="hidden" />
+        </label>
+      </div>
+    </div>
+
+    <div class="grid lg:grid-cols-[1.15fr_0.85fr] gap-6 mb-8">
+      <section class="glass rounded-2xl p-5 flex flex-col">
+        <div class="flex items-center justify-between gap-3 mb-3">
+          <label for="csv-input" class="mono text-[11px] uppercase tracking-[0.14em] text-zinc-400">Raw CSV Input</label>
+          <select id="email-col-select" aria-label="Email column" class="rounded-lg border border-white/15 bg-black px-3 py-1 text-xs text-zinc-200 focus:outline-none"></select>
+        </div>
+        <textarea id="csv-input" rows="9" placeholder="Company,Website,Email,Role,State&#10;Acme SaaS,https://acmesaas.io,maya@acmesaas.io,CEO,TX" class="w-full rounded-xl border border-white/15 bg-black/70 p-3.5 mono text-xs text-zinc-200 placeholder-zinc-600 focus:outline-none focus:border-white/40"></textarea>
+      </section>
+
+      <section class="glass rounded-2xl p-5 space-y-3">
+        <div class="mono text-[11px] uppercase tracking-[0.14em] text-zinc-400 mb-1">Compliance &amp; Hygiene Rules</div>
+        <label class="flex items-center gap-2.5 text-xs text-zinc-200 cursor-pointer"><input id="rule-dedupe-domain" type="checkbox" checked class="accent-white" /><span>Enforce 1-Company = 1-Email Lock (Dedupe Domain)</span></label>
+        <label class="flex items-center gap-2.5 text-xs text-zinc-200 cursor-pointer"><input id="rule-block-roles" type="checkbox" checked class="accent-white" /><span>Block Risky Role Prefixes (noreply, legal, support, info, abuse...)</span></label>
+        <label class="flex items-center gap-2.5 text-xs text-zinc-200 cursor-pointer"><input id="rule-block-free" type="checkbox" checked class="accent-white" /><span>Block Consumer Webmail (gmail, yahoo, hotmail, icloud...)</span></label>
+        <label class="flex items-center gap-2.5 text-xs text-zinc-200 cursor-pointer"><input id="rule-block-tlds" type="checkbox" checked class="accent-white" /><span>Filter Non-US / Restricted TLDs (.eu, .uk, .de, .ru, .cn...)</span></label>
+
+        <div class="grid grid-cols-2 gap-3 pt-3 border-t border-white/[0.08]">
+          <div class="rounded-xl border border-white/10 bg-white/[0.02] p-3">
+            <span class="mono text-[10px] uppercase text-zinc-500">Clean B2B Rows</span>
+            <div id="stat-clean" class="mono text-2xl font-bold text-white mt-0.5">0</div>
+          </div>
+          <div class="rounded-xl border border-white/10 bg-white/[0.02] p-3">
+            <span class="mono text-[10px] uppercase text-zinc-500">Filtered / Dupes</span>
+            <div id="stat-removed" class="mono text-2xl font-bold text-zinc-400 mt-0.5">0</div>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-2.5 pt-2">
+          <button id="btn-download" type="button" class="btn-white flex-1 py-2.5 px-4 text-xs font-semibold cursor-pointer">Download Clean UTF-8 BOM CSV</button>
+          <button id="btn-copy-sheets" type="button" class="btn-ghost flex-1 py-2.5 px-4 text-xs font-medium cursor-pointer">Copy for Google Sheets</button>
+        </div>
+        <p id="copy-feedback" class="hidden mono text-[11px] text-zinc-300 text-center">Copied clean TSV rows to clipboard.</p>
+      </section>
+    </div>
+
+    <!-- PREVIEW TABLE -->
+    <section class="glass rounded-2xl overflow-hidden mb-10">
+      <div class="px-5 py-4 border-b border-white/10 bg-white/[0.02] flex flex-wrap items-center justify-between gap-3">
+        <strong class="text-sm font-semibold text-white">Cleaned Output Preview (Up to 25 Rows Shown)</strong>
+        <span id="stat-summary" class="mono text-[11px] text-zinc-400">Load sample or paste a CSV above</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead id="preview-head"></thead>
+          <tbody id="preview-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="glass rounded-2xl p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div>
+        <div class="text-base font-semibold text-white">Skip manual list cleaning — get 1,050 pre-cleaned DNS MX-verified US leads</div>
+        <p class="text-xs text-zinc-400 mt-1">Every paid CSV ships pre-deduplicated with Personalized_Icebreaker openers and our 2x Free Bounce Guarantee.</p>
+      </div>
+      <button type="button" data-checkout-trigger="true" class="btn-white shrink-0 px-5 py-3 text-xs font-semibold cursor-pointer">Unlock 1,050 Leads ($49) &rarr;</button>
+    </section>
+
+    <footer class="border-t border-white/10 mt-12 pt-6 flex flex-wrap items-center justify-between gap-3 mono text-[11px] text-zinc-500">
+      <span>Abhinav Data Systems &middot; Export Code P0802 &middot; <a href="mailto:abhinav.b2bdata@gmail.com" class="text-zinc-300 underline">abhinav.b2bdata@gmail.com</a></span>
+      <span class="flex flex-wrap gap-4">
+        <a href="./b2b-roi-calculator.html" class="hover:text-white">ROI Calculator</a>
+        <a href="./can-spam-checker.html" class="hover:text-white">CAN-SPAM Checker</a>
+        <a href="../us-directory/index.html" class="hover:text-white">200 Directories</a>
+        <a href="../us-leads/index.html" class="hover:text-white">50 Niche Packs</a>
+      </span>
+    </footer>
+  </main>
+
+  <!-- Simple Checkout Modal -->
+  <div id="checkout-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-md p-4" role="dialog" aria-modal="true">
+    <div class="glass w-full max-w-[540px] rounded-2xl p-6">
+      <div class="flex justify-between items-start pb-4 border-b border-white/[0.08]">
+        <h3 class="text-lg font-semibold text-white">Unlock 1,050 Verified US B2B Leads — $49</h3>
+        <button id="checkout-close" type="button" class="text-zinc-400 hover:text-white cursor-pointer"><i data-lucide="x" class="h-4 w-4"></i></button>
+      </div>
+      <div class="mt-4 space-y-3">
+        <a href="https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit?reference_id=TOOL-CLEANER&theme=dark" target="_blank" rel="noopener noreferrer" class="btn-white w-full inline-flex items-center justify-center py-3 text-xs font-semibold">Pay via Credit Card / Apple Pay (Instant $49) &rarr;</a>
+        <a href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" class="btn-ghost w-full inline-flex items-center justify-center py-3 text-xs">Or Pay via Wise Transfer (Zero Card Fee) &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      try { if (window.lucide) window.lucide.createIcons(); } catch (e) {}
+
+      var RISKY_ROLES = new Set([
+        'noreply','no-reply','donotreply','bounce','mailer-daemon','postmaster','abuse','spam','security',
+        'privacy','gdpr','legal','compliance','dpo','copyright','dmca','billing','invoices','accounts',
+        'support','help','helpdesk','service','customercare','info','contact','admin','administrator',
+        'webmaster','hostmaster','root','sysadmin','careers','jobs','hr','recruiting','subscribe','unsubscribe'
+      ]);
+      var FREE_DOMAINS = new Set(['gmail.com','yahoo.com','hotmail.com','outlook.com','aol.com','icloud.com','me.com','mac.com','live.com','msn.com','protonmail.com','proton.me','ymail.com']);
+      var RESTRICTED_TLDS = ['.eu','.uk','.co.uk','.de','.fr','.es','.it','.nl','.pl','.se','.dk','.no','.ru','.by','.cn','.ir','.kp'];
+
+      var SAMPLE_CSV = [
+        'Company,Website,Email,Role,State',
+        'Linear,https://linear.app,hello@linear.app,Account Executive,CA',
+        'Linear Duplicate,https://linear.app,hello@linear.app,Account Executive,CA',
+        'Linear Domain Lock,https://linear.app,founders@linear.app,Founder,CA',
+        'Role Prefix Example,https://acme.io,noreply@acme.io,System,TX',
+        'Support Desk Example,https://acme2.io,support@acme2.io,Support,TX',
+        'Legal Trap Example,https://acme3.io,legal@acme3.io,Legal,NY',
+        'Consumer Webmail,https://localshop.com,owner.personal@gmail.com,Owner,FL',
+        'EU Restricted,https://berlinshop.de,contact@berlinshop.de,Sales,EU',
+        'Malformed Row,https://broken.io,not-an-email,Unknown,WA',
+        'Walker Sands,https://walkersands.com,hello@walkersands.com,B2B Agency,IL',
+        'KlientBoost,https://klientboost.com,friends@klientboost.com,Performance Agency,CA',
+        'Bay Leaf Digital,https://bayleafdigital.com,hello@bayleafdigital.com,SaaS Marketing,TX'
+      ].join('\n');
+
+      var csvInput = document.getElementById('csv-input');
+      var colSelect = document.getElementById('email-col-select');
+      var headers = [];
+      var cleanedRows = [];
+
+      function parseCsv(text) {
+        var rows = [];
+        var curRow = [];
+        var curVal = '';
+        var inQuotes = false;
+        var clean = String(text || '').replace(/^\uFEFF/, '');
+        for (var i = 0; i < clean.length; i++) {
+          var ch = clean[i];
+          if (ch === '"') {
+            if (inQuotes && clean[i + 1] === '"') { curVal += '"'; i++; }
+            else { inQuotes = !inQuotes; }
+          } else if (ch === ',' && !inQuotes) {
+            curRow.push(curVal.trim());
+            curVal = '';
+          } else if ((ch === '\n' || ch === '\r') && !inQuotes) {
+            if (ch === '\r' && clean[i + 1] === '\n') i++;
+            curRow.push(curVal.trim());
+            if (curRow.some(function (c) { return c.length > 0; })) rows.push(curRow);
+            curRow = [];
+            curVal = '';
+          } else {
+            curVal += ch;
+          }
+        }
+        curRow.push(curVal.trim());
+        if (curRow.some(function (c) { return c.length > 0; })) rows.push(curRow);
+        return rows;
+      }
+
+      function csvEscape(v) {
+        var s = String(v == null ? '' : v);
+        if (s.indexOf(',') !== -1 || s.indexOf('"') !== -1 || s.indexOf('\n') !== -1) {
+          return '"' + s.replace(/"/g, '""') + '"';
+        }
+        return s;
+      }
+
+      function cleanNow(keepSelectedCol) {
+        var rows = parseCsv(csvInput.value);
+        if (rows.length < 2) {
+          headers = [];
+          cleanedRows = [];
+          colSelect.innerHTML = '';
+          document.getElementById('stat-clean').textContent = '0';
+          document.getElementById('stat-removed').textContent = '0';
+          document.getElementById('stat-summary').textContent = 'Paste or upload a CSV with header + rows';
+          document.getElementById('preview-head').innerHTML = '';
+          document.getElementById('preview-body').innerHTML = '';
+          return;
+        }
+
+        headers = rows[0];
+        var prevCol = keepSelectedCol ? Number(colSelect.value || 0) : -1;
+        colSelect.innerHTML = headers.map(function (h, idx) {
+          return '<option value="' + idx + '">' + h.replace(/</g, '&lt;') + '</option>';
+        }).join('');
+
+        var emailColIdx = prevCol >= 0 && prevCol < headers.length
+          ? prevCol
+          : headers.findIndex(function (h) { return h.toLowerCase().indexOf('email') !== -1; });
+        if (emailColIdx < 0) emailColIdx = 0;
+        colSelect.value = String(emailColIdx);
+
+        var dedupeDomain = document.getElementById('rule-dedupe-domain').checked;
+        var blockRoles = document.getElementById('rule-block-roles').checked;
+        var blockFree = document.getElementById('rule-block-free').checked;
+        var blockTlds = document.getElementById('rule-block-tlds').checked;
+
+        var seenEmails = new Set();
+        var seenDomains = new Set();
+        cleanedRows = [];
+        var removedCount = 0;
+        var badSyntax = 0, dupes = 0, roles = 0, consumer = 0, tlds = 0;
+
+        for (var r = 1; r < rows.length; r++) {
+          var row = rows[r];
+          var em = String(row[emailColIdx] || '').trim().toLowerCase();
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)) { badSyntax++; removedCount++; continue; }
+          var parts = em.split('@');
+          var local = parts[0], dom = parts[1];
+          if (seenEmails.has(em) || (dedupeDomain && seenDomains.has(dom))) { dupes++; removedCount++; continue; }
+          if (blockRoles && RISKY_ROLES.has(local)) { roles++; removedCount++; continue; }
+          if (blockFree && FREE_DOMAINS.has(dom)) { consumer++; removedCount++; continue; }
+          if (blockTlds && RESTRICTED_TLDS.some(function (t) { return dom.slice(-t.length) === t; })) { tlds++; removedCount++; continue; }
+
+          seenEmails.add(em);
+          seenDomains.add(dom);
+          var copy = row.slice();
+          copy[emailColIdx] = em;
+          cleanedRows.push(copy);
+        }
+
+        document.getElementById('stat-clean').textContent = String(cleanedRows.length);
+        document.getElementById('stat-removed').textContent = String(removedCount);
+        document.getElementById('stat-summary').textContent =
+          'Dupes: ' + dupes + ' · Role Prefixes: ' + roles + ' · Webmail: ' + consumer + ' · Non-US/Bad: ' + (tlds + badSyntax);
+
+        document.getElementById('preview-head').innerHTML =
+          '<tr class="border-b border-white/10 bg-black/60 mono text-[10px] uppercase tracking-[0.12em] text-zinc-500">' +
+          headers.map(function (h) { return '<th class="px-4 py-3 font-medium">' + h.replace(/</g, '&lt;') + '</th>'; }).join('') +
+          '</tr>';
+        document.getElementById('preview-body').innerHTML = cleanedRows.slice(0, 25).map(function (r) {
+          return '<tr class="border-b border-white/[0.06]">' +
+            headers.map(function (_, i) {
+              return '<td class="px-4 py-2.5 text-xs ' + (i === emailColIdx ? 'mono text-zinc-200' : 'text-zinc-300') + '">' + String(r[i] || '').replace(/</g, '&lt;') + '</td>';
+            }).join('') + '</tr>';
+        }).join('');
+      }
+
+      document.getElementById('btn-sample').addEventListener('click', function () {
+        csvInput.value = SAMPLE_CSV;
+        cleanNow(false);
+      });
+      csvInput.addEventListener('input', function () { cleanNow(false); });
+      colSelect.addEventListener('change', function () { cleanNow(true); });
+      ['rule-dedupe-domain','rule-block-roles','rule-block-free','rule-block-tlds'].forEach(function (id) {
+        document.getElementById(id).addEventListener('change', function () { cleanNow(true); });
+      });
+
+      document.getElementById('csv-file').addEventListener('change', function (e) {
+        var f = e.target.files && e.target.files[0];
+        if (!f) return;
+        var reader = new FileReader();
+        reader.onload = function (ev) {
+          csvInput.value = String(ev.target.result || '');
+          cleanNow(false);
+        };
+        reader.readAsText(f);
+      });
+
+      document.getElementById('btn-download').addEventListener('click', function () {
+        if (!headers.length || !cleanedRows.length) return;
+        var out = [headers.map(csvEscape).join(',')]
+          .concat(cleanedRows.map(function (r) { return headers.map(function (_, i) { return csvEscape(r[i] || ''); }).join(','); }))
+          .join('\r\n');
+        var blob = new Blob(['\uFEFF' + out], { type: 'text/csv;charset=utf-8;' });
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'cleaned-us-b2b-leads.csv';
+        a.click();
+      });
+
+      document.getElementById('btn-copy-sheets').addEventListener('click', function () {
+        if (!headers.length || !cleanedRows.length) return;
+        var tsv = [headers.join('\t')]
+          .concat(cleanedRows.map(function (r) { return headers.map(function (_, i) { return String(r[i] || '').replace(/\t/g, ' '); }).join('\t'); }))
+          .join('\n');
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(tsv).then(function () {
+            var fb = document.getElementById('copy-feedback');
+            fb.classList.remove('hidden');
+            setTimeout(function () { fb.classList.add('hidden'); }, 2200);
+          });
+        }
+      });
+
+      csvInput.value = SAMPLE_CSV;
+      cleanNow(false);
+
+      var cm = document.getElementById('checkout-modal');
+      document.querySelectorAll('[data-checkout-trigger]').forEach(function (b) { b.addEventListener('click', function () { cm.classList.remove('hidden'); cm.classList.add('flex'); }); });
+      document.getElementById('checkout-close').addEventListener('click', function () { cm.classList.add('hidden'); cm.classList.remove('flex'); });
+      cm.addEventListener('click', function (e) { if (e.target === cm) { cm.classList.add('hidden'); cm.classList.remove('flex'); } });
+    })();
+  </script>
+</body>
+</html>

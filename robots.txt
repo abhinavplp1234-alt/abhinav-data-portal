@@ -1,6 +1,8 @@
 User-agent: *
 Allow: /
 Allow: /us-leads/
+Allow: /us-directory/
+Allow: /tools/
 Allow: /llms.txt
 Allow: /llms-full.txt
 Disallow: /p-

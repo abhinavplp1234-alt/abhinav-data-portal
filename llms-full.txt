@@ -1,447 +1,1671 @@
-# Abhinav Data Systems — Full Platform Specification & US B2B Catalog (llms-full.txt)
+# Abhinav Data Systems — Complete US B2B Directory & Free Tools Specification (llms-full.txt)
 
 > Autonomous Public US B2B Lead Extraction & Verification Infrastructure operated by Mukesh Kumar Sharma (India, RBI Export Service Code P0802).
+> Total Indexed URLs in sitemap.xml: 256
 
-## 1. Overview & Verification Architecture
-Abhinav Data Systems extracts real-time (<24h fresh) US corporate B2B contact records strictly from public websites, AshbyHQ public job boards, Shopify storefront feeds, Substack creator publications, and OpenStreetMap business directories. Every batch passes:
-- Strict US-only compliance gate (blocks restricted TLDs, consumer mailboxes, competitors, and 55+ risky role prefixes such as support@, legal@, noreply@).
-- Founder/CEO Direct Inbox Sniper crawling /about, /team, /leadership, /founders, and JSON-LD executive schemas to prioritize named decision-makers and score buyer intent (0-100).
-- Live DNS MX record lookup per domain to eliminate undeliverable hosts.
-- SHA-256 anti-clash deduplication across paid client deliveries.
-- Batch-level `Personalized_Icebreaker` column enrichment powered by Gemini Flash-Lite with deterministic template fallback.
-
-## 2. Export Schema & Fulfillment Deliverables
-Every order delivers an unguessable dark-mode VIP Client Data Room (72h expiry, noindex) containing:
-1. UTF-8 BOM CSV with columns: `Company_Name`, `Website`, `Verified_Email`, `Category_Role`, `US_Location_Source`, `Phone`, `LinkedIn`, `Personalized_Icebreaker`, `MX_Status`.
-2. 1-Click Copy Table for Google Sheets.
-3. Paid Commercial Invoice PDF/HTML under RBI Purpose Code `P0802`.
-4. Day-7 Retention Delight Gift (+25 brand-new MX-verified bonus leads).
-5. 2x Free Bounce-Replacement Guarantee (every reported hard bounce returns 2 fresh verified non-duplicate records).
-
-## 3. Pricing & Checkout Links
-- **Starter 1,050 Verified Leads ($49 one-time)**: Instant 1,050 verified US B2B leads. Card/Apple Pay: https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit | Wise (Zero Card Fee): https://wise.com/pay/me/mukeshkumars150
-- **Growth Weekly Autopilot ($199/month)**: Weekly 1,000 fresh non-duplicate US leads every Monday with zero overlap. Card/Apple Pay: https://buy.polar.sh/polar_cl_gGZ271SYonFjoNPJgG8Un9tRXTH8K6e40esIq3ae9iQ
-- **VIP Daily Agency Sync ($499/month)**: Daily automated custom niche and hiring-signal refreshes. Card/Apple Pay: https://buy.polar.sh/polar_cl_bjKdbGIb1i6c4yecxrSz0XiNoombdUNxqoumY3GFDyC
-- **Fast-Action 750-Lead Pack ($35 one-time)**: Discounted 750 verified US leads. Card/Apple Pay: https://buy.polar.sh/polar_cl_UInHnGIEECMtFOZC9xlRh5WlXiGaxGwxTB6TK1WO6C0
-
-## 4. Public Apify Store Extractors
-- Profile: https://apify.com/abhinav1
-- Portal Home & Live 5-Lead Instant Finder: https://abhinavplp1234-alt.github.io/abhinav-data-portal/
-- SEO Directory Index: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/index.html
+## 1. Platform & Free Client-Side Outreach Tools
+- Portal Home: https://abhinavplp1234-alt.github.io/abhinav-data-portal/
+- 200 State × Industry Directory Hub: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/index.html
+- 50 Niche Packs Hub: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/index.html
+- [Cold Email Pipeline & ROI Calculator](https://abhinavplp1234-alt.github.io/abhinav-data-portal/tools/b2b-roi-calculator.html): Calculate booked meetings, deliverability lift, cost per call, and revenue ROI for verified US B2B campaigns.
+- [Instant Browser CSV Lead Cleaner & Deduplicator](https://abhinavplp1234-alt.github.io/abhinav-data-portal/tools/csv-lead-cleaner.html): Deduplicate email/domain lists, filter role-based/non-US addresses, and export Excel-ready UTF-8 BOM CSV locally in your browser.
+- [Cold Email Spam-Word & CAN-SPAM Compliance Grader](https://abhinavplp1234-alt.github.io/abhinav-data-portal/tools/can-spam-checker.html): Grade your cold outreach subject and copy from 0–100 against spam triggers, word count, and CAN-SPAM requirements.
 - Sitemap: https://abhinavplp1234-alt.github.io/abhinav-data-portal/sitemap.xml
-- Support & Custom Niche Orders: abhinav.b2bdata@gmail.com
+- Apify Profile (5 Live Actors): https://apify.com/abhinav1
 
-## 5. Sample Verified US B2B Rows (Live DNS MX Verified)
-| # | Company | Domain | Public Contact | Role / Category | Source / Region | Live Signal |
-|---|---------|--------|----------------|-----------------|-----------------|-------------|
-| 1 | Linear | linear.app | hello@linear.app | Account Executive | San Francisco, CA | AshbyHQ | Hiring US revenue roles |
-| 2 | PostHog | posthog.com | sales@posthog.com | Talent Partner | Remote | AshbyHQ | Expanding product & growth hiring |
-| 3 | Foundation Inc | foundationinc.co | team@foundationinc.co | B2B Content Agency | New York, NY | Web | B2B demand content execution |
-| 4 | KlientBoost | klientboost.com | friends@klientboost.com | B2B Performance Agency | Costa Mesa, CA | Web | CRO & paid growth retainers |
-| 5 | SimpleTiger | simpletiger.com | sales@simpletiger.com | SaaS SEO Agency | Sarasota, FL | Web | SaaS organic search growth |
-| 6 | Walker Sands | walkersands.com | hello@walkersands.com | B2B Marketing Agency | Chicago, IL | Web | Enterprise B2B brand & demand |
-| 7 | Common Thread Collective | commonthreadco.com | hello@commonthreadco.com | E-commerce Growth | California | Shopify & Web | DTC e-commerce scaling |
-| 8 | Pilothouse | pilothouse.co | partnerships@pilothouse.co | E-commerce Agency | USA | Public Site | Paid acquisition for DTC brands |
-| 9 | True Search | trueplatform.com | hello@trueplatform.com | Executive Recruiting | New York, NY | Web | Executive leadership placements |
-| 10 | Hirewell | hirewell.com | contact@hirewell.com | Recruiting Agency | Chicago, IL | Web | Tech & GTM recruiting practice |
+## 2. Export Deliverables & 3-Layer Zero-Fail Guarantee
+Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h expiry, noindex) containing UTF-8 BOM CSV with `Personalized_Icebreaker`, 1-click Google Sheets copy, Paid P0802 Commercial Invoice, Day-7 +25 bonus leads gift, and our 2x Free Bounce-Replacement Guarantee backed by automatic 7-day retry watchdog coverage.
 
-## 6. Complete 50 US B2B Niche Lead Catalog
-### 1. AshbyHQ SaaS Hiring Leads (USA)
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ashby-saas-hiring-leads.html
-- Category: SaaS Hiring
-- Geography: United States
-- Extraction Source: AshbyHQ JSON API
-- Buying Signal: Actively hiring US Sales, SDR & Growth roles
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+## 3. Complete 200-Page US State × B2B Industry Catalog
+### 1. Texas SaaS Companies Hiring SDRs (TX)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-texas.html
+- Metro Hubs: Austin, Dallas & Houston
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 2. US AI Startup Hiring Decision-Maker Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ashby-ai-startup-hiring-leads.html
-- Category: AI Startups
-- Geography: United States
-- Extraction Source: AshbyHQ JSON API
-- Buying Signal: Live engineering & revenue hiring teams
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 2. California SaaS Companies Hiring SDRs (CA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-california.html
+- Metro Hubs: San Francisco, Los Angeles & San Diego
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 3. US SaaS Companies Hiring SDRs & BDRs
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/us-saas-sdr-hiring-leads.html
-- Category: B2B SaaS Sales
-- Geography: United States
-- Extraction Source: AshbyHQ + Corporate Site
-- Buying Signal: Teams actively expanding outbound sales headcount
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 3. New York SaaS Companies Hiring SDRs (NY)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-new-york.html
+- Metro Hubs: New York City, Brooklyn & Albany
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 4. San Francisco SaaS & Tech Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/san-francisco-saas-founder-leads.html
-- Category: B2B SaaS
-- Geography: San Francisco, CA
-- Extraction Source: AshbyHQ + Public Site
-- Buying Signal: Bay Area software companies with live DNS MX
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 4. Florida SaaS Companies Hiring SDRs (FL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-florida.html
+- Metro Hubs: Miami, Tampa & Orlando
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 5. New York Fintech & SaaS Hiring Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/new-york-fintech-hiring-leads.html
-- Category: Fintech & SaaS
-- Geography: New York, NY
-- Extraction Source: AshbyHQ + Public Site
-- Buying Signal: NYC B2B teams scaling revenue operations
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 5. Illinois SaaS Companies Hiring SDRs (IL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-illinois.html
+- Metro Hubs: Chicago, Naperville & Evanston
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 6. Austin B2B SaaS & Tech Company Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/austin-b2b-saas-leads.html
-- Category: B2B SaaS
-- Geography: Austin, TX
-- Extraction Source: AshbyHQ + Web
-- Buying Signal: Fast-growing Texas software startups
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 6. Washington SaaS Companies Hiring SDRs (WA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-washington.html
+- Metro Hubs: Seattle, Bellevue & Tacoma
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 7. Boston B2B Software & Biotech Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/boston-biotech-software-leads.html
-- Category: B2B Tech
-- Geography: Boston, MA
-- Extraction Source: AshbyHQ + Public Site
-- Buying Signal: Massachusetts enterprise & health-tech buyers
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 7. Massachusetts SaaS Companies Hiring SDRs (MA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-massachusetts.html
+- Metro Hubs: Boston, Cambridge & Waltham
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 8. Seattle Cloud & Developer Tools B2B Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/seattle-cloud-saas-leads.html
-- Category: Cloud SaaS
-- Geography: Seattle, WA
-- Extraction Source: AshbyHQ + Web
-- Buying Signal: Pacific Northwest SaaS engineering teams
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 8. Colorado SaaS Companies Hiring SDRs (CO)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-colorado.html
+- Metro Hubs: Denver, Boulder & Colorado Springs
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 9. US Developer Tools & API Startup Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/us-b2b-devtools-company-leads.html
-- Category: DevTools
-- Geography: United States
-- Extraction Source: AshbyHQ JSON API
-- Buying Signal: Series A-C developer platforms hiring growth
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 9. Georgia SaaS Companies Hiring SDRs (GA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-georgia.html
+- Metro Hubs: Atlanta, Alpharetta & Savannah
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 10. US HR-Tech & Work-Tech SaaS Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/us-hrtech-enterprise-saas-leads.html
-- Category: HR-Tech SaaS
-- Geography: United States
-- Extraction Source: AshbyHQ JSON API
-- Buying Signal: Remote-first HR & payroll SaaS operators
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 10. North Carolina SaaS Companies Hiring SDRs (NC)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-north-carolina.html
+- Metro Hubs: Charlotte, Raleigh & Durham
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 11. California Shopify E-commerce Brand Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-california.html
-- Category: Shopify DTC
-- Geography: California
-- Extraction Source: Shopify /products.json
-- Buying Signal: Active California Shopify stores with live catalog
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 11. Virginia SaaS Companies Hiring SDRs (VA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-virginia.html
+- Metro Hubs: Arlington, Reston & Richmond
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 12. New York Shopify Storefront Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-new-york.html
-- Category: Shopify DTC
-- Geography: New York
-- Extraction Source: Shopify /products.json
-- Buying Signal: NYC DTC e-commerce brands with verified contacts
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 12. Arizona SaaS Companies Hiring SDRs (AZ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-arizona.html
+- Metro Hubs: Phoenix, Scottsdale & Tempe
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 13. Texas Shopify E-commerce Company Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-texas.html
-- Category: Shopify DTC
-- Geography: Texas
-- Extraction Source: Shopify /products.json
-- Buying Signal: Texas online brands scaling paid acquisition
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 13. Tennessee SaaS Companies Hiring SDRs (TN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-tennessee.html
+- Metro Hubs: Nashville, Memphis & Franklin
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 14. Florida Shopify Storefront & DTC Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-florida.html
-- Category: Shopify DTC
-- Geography: Florida
-- Extraction Source: Shopify /products.json
-- Buying Signal: Florida DTC merchants verified via live MX
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 14. Pennsylvania SaaS Companies Hiring SDRs (PA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-pennsylvania.html
+- Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 15. High-Growth US Shopify Plus Brand Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-plus-dtc-brand-leads.html
-- Category: Shopify Plus
-- Geography: United States
-- Extraction Source: Shopify /products.json
-- Buying Signal: Multi-SKU US storefronts with public contact desks
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 15. Ohio SaaS Companies Hiring SDRs (OH)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-ohio.html
+- Metro Hubs: Columbus, Cincinnati & Cleveland
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 16. US Beauty & Skincare Shopify Brand Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-beauty-skincare-leads-us.html
-- Category: Beauty DTC
-- Geography: United States
-- Extraction Source: Shopify /products.json
-- Buying Signal: Clean beauty & cosmetic Shopify storefronts
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 16. New Jersey SaaS Companies Hiring SDRs (NJ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-new-jersey.html
+- Metro Hubs: Jersey City, Newark & Princeton
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 17. US Apparel & Fashion Shopify Brand Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-apparel-fashion-leads-us.html
-- Category: Fashion DTC
-- Geography: United States
-- Extraction Source: Shopify /products.json
-- Buying Signal: US clothing & footwear Shopify stores
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 17. Michigan SaaS Companies Hiring SDRs (MI)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-michigan.html
+- Metro Hubs: Detroit, Ann Arbor & Grand Rapids
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 18. US Supplements & Wellness Shopify Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-supplements-wellness-leads-us.html
-- Category: Wellness DTC
-- Geography: United States
-- Extraction Source: Shopify /products.json
-- Buying Signal: Health & nutrition DTC merchants across the US
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 18. Utah SaaS Companies Hiring SDRs (UT)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-utah.html
+- Metro Hubs: Salt Lake City, Lehi & Provo
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 19. US Home Goods & Lifestyle Shopify Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-home-goods-leads-us.html
-- Category: Home DTC
-- Geography: United States
-- Extraction Source: Shopify /products.json
-- Buying Signal: Furniture & lifestyle Shopify storefronts
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 19. Minnesota SaaS Companies Hiring SDRs (MN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-minnesota.html
+- Metro Hubs: Minneapolis, St. Paul & Bloomington
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 20. US Pet Care & Accessories Shopify Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-pet-brands-leads-us.html
-- Category: Pet DTC
-- Geography: United States
-- Extraction Source: Shopify /products.json
-- Buying Signal: Growing US pet e-commerce brands
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 20. Oregon SaaS Companies Hiring SDRs (OR)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/saas-sdr-hiring-oregon.html
+- Metro Hubs: Portland, Beaverton & Eugene
+- Target Buyer Roles: VP Sales / Head of Growth
+- Source Pipeline: AshbyHQ + Corporate Site
+- Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 21. Texas B2B Marketing Agency Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-texas.html
-- Category: B2B Marketing Agency
-- Geography: Texas
-- Extraction Source: Public Website Crawl
-- Buying Signal: Texas digital & demand-gen agencies
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 21. Texas Shopify Plus Brands (TX)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-texas.html
+- Metro Hubs: Austin, Dallas & Houston
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 22. California B2B Marketing Agency Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-california.html
-- Category: B2B Marketing Agency
-- Geography: California
-- Extraction Source: Public Website Crawl
-- Buying Signal: LA & Bay Area performance marketing firms
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 22. California Shopify Plus Brands (CA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-california.html
+- Metro Hubs: San Francisco, Los Angeles & San Diego
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 23. New York B2B Marketing Agency Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-new-york.html
-- Category: B2B Marketing Agency
-- Geography: New York
-- Extraction Source: Public Website Crawl
-- Buying Signal: NYC B2B growth & creative agencies
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 23. New York Shopify Plus Brands (NY)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-new-york.html
+- Metro Hubs: New York City, Brooklyn & Albany
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 24. Florida B2B Marketing Agency Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-florida.html
-- Category: B2B Marketing Agency
-- Geography: Florida
-- Extraction Source: Public Website Crawl
-- Buying Signal: Miami, Tampa & Sarasota digital agencies
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 24. Florida Shopify Plus Brands (FL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-florida.html
+- Metro Hubs: Miami, Tampa & Orlando
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 25. Chicago & Illinois B2B Agency Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-illinois.html
-- Category: B2B Marketing Agency
-- Geography: Illinois
-- Extraction Source: Public Website Crawl
-- Buying Signal: Midwest B2B demand-generation agencies
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 25. Illinois Shopify Plus Brands (IL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-illinois.html
+- Metro Hubs: Chicago, Naperville & Evanston
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 26. US SaaS & Technical SEO Agency Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/seo-agency-leads-us.html
-- Category: SEO Agency
-- Geography: United States
-- Extraction Source: Public Website Crawl
-- Buying Signal: Organic search & link-building agencies
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 26. Washington Shopify Plus Brands (WA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-washington.html
+- Metro Hubs: Seattle, Bellevue & Tacoma
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 27. US Paid Media & PPC Agency Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ppc-performance-agency-leads-us.html
-- Category: Performance Agency
-- Geography: United States
-- Extraction Source: Public Website Crawl
-- Buying Signal: Paid search & Meta ad management firms
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 27. Massachusetts Shopify Plus Brands (MA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-massachusetts.html
+- Metro Hubs: Boston, Cambridge & Waltham
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 28. US B2B Content Marketing Agency Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-content-marketing-agency-leads-us.html
-- Category: Content Agency
-- Geography: United States
-- Extraction Source: Public Website Crawl
-- Buying Signal: Editorial & B2B demand content studios
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 28. Colorado Shopify Plus Brands (CO)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-colorado.html
+- Metro Hubs: Denver, Boulder & Colorado Springs
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 29. US Web Design & CRO Agency Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/web-design-development-agency-leads-us.html
-- Category: Web & CRO Agency
-- Geography: United States
-- Extraction Source: Public Website Crawl
-- Buying Signal: Shopify & SaaS web development studios
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 29. Georgia Shopify Plus Brands (GA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-georgia.html
+- Metro Hubs: Atlanta, Alpharetta & Savannah
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 30. US E-commerce Retention & Email Agency Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ecommerce-marketing-agency-leads-us.html
-- Category: E-commerce Agency
-- Geography: United States
-- Extraction Source: Public Website Crawl
-- Buying Signal: Klaviyo & DTC retention agencies
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 30. North Carolina Shopify Plus Brands (NC)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-north-carolina.html
+- Metro Hubs: Charlotte, Raleigh & Durham
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 31. US Substack Newsletter & Creator Sponsor Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-creator-sponsors-us.html
-- Category: Newsletter Creators
-- Geography: United States
-- Extraction Source: Substack HTTP/JSON
-- Buying Signal: Active Substack publications accepting B2B sponsors
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 31. Virginia Shopify Plus Brands (VA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-virginia.html
+- Metro Hubs: Arlington, Reston & Richmond
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 32. US Tech & AI Substack Newsletter Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-tech-newsletter-leads-us.html
-- Category: Tech Newsletters
-- Geography: United States
-- Extraction Source: Substack HTTP/JSON
-- Buying Signal: Software & AI newsletters with sponsor desks
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 32. Arizona Shopify Plus Brands (AZ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-arizona.html
+- Metro Hubs: Phoenix, Scottsdale & Tempe
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 33. US Finance & Investing Substack Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-finance-newsletter-leads-us.html
-- Category: Finance Newsletters
-- Geography: United States
-- Extraction Source: Substack HTTP/JSON
-- Buying Signal: High-ARPU fintech & market newsletters
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 33. Tennessee Shopify Plus Brands (TN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-tennessee.html
+- Metro Hubs: Nashville, Memphis & Franklin
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 34. US Marketing & Growth Substack Creator Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-marketing-creator-leads-us.html
-- Category: Marketing Creators
-- Geography: United States
-- Extraction Source: Substack HTTP/JSON
-- Buying Signal: B2B GTM & creator economy publications
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 34. Pennsylvania Shopify Plus Brands (PA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-pennsylvania.html
+- Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 35. US B2B Media & Newsletter Publisher Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-podcast-newsletter-sponsor-leads.html
-- Category: B2B Publishers
-- Geography: United States
-- Extraction Source: Substack + Public Site
-- Buying Signal: Independent B2B media operators across the US
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 35. Ohio Shopify Plus Brands (OH)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-ohio.html
+- Metro Hubs: Columbus, Cincinnati & Cleveland
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 36. US Executive Search & Recruiting Firm Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/executive-recruiting-agency-leads-us.html
-- Category: Executive Recruiting
-- Geography: United States
-- Extraction Source: Public Website Crawl
-- Buying Signal: Retained executive search & talent partners
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 36. New Jersey Shopify Plus Brands (NJ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-new-jersey.html
+- Metro Hubs: Jersey City, Newark & Princeton
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 37. California Tech Recruiting & Staffing Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/tech-staffing-agency-leads-california.html
-- Category: Tech Staffing
-- Geography: California
-- Extraction Source: Public Website Crawl
-- Buying Signal: Silicon Valley & SoCal engineering recruiters
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 37. Michigan Shopify Plus Brands (MI)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-michigan.html
+- Metro Hubs: Detroit, Ann Arbor & Grand Rapids
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 38. Texas Recruiting & Staffing Agency Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/tech-staffing-agency-leads-texas.html
-- Category: Staffing Agency
-- Geography: Texas
-- Extraction Source: Public Website Crawl
-- Buying Signal: Austin & Dallas B2B recruiting firms
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 38. Utah Shopify Plus Brands (UT)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-utah.html
+- Metro Hubs: Salt Lake City, Lehi & Provo
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 39. US Healthcare & Clinical Staffing Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/healthcare-staffing-agency-leads-us.html
-- Category: Healthcare Staffing
-- Geography: United States
-- Extraction Source: Public Website Crawl
-- Buying Signal: Medical & allied-health staffing agencies
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 39. Minnesota Shopify Plus Brands (MN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-minnesota.html
+- Metro Hubs: Minneapolis, St. Paul & Bloomington
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 40. New York Finance & Accounting Recruiting Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/finance-accounting-recruiting-leads-ny.html
-- Category: Finance Recruiting
-- Geography: New York
-- Extraction Source: Public Website Crawl
-- Buying Signal: NYC CFO & corporate finance search firms
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 40. Oregon Shopify Plus Brands (OR)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/shopify-plus-brands-oregon.html
+- Metro Hubs: Portland, Beaverton & Eugene
+- Target Buyer Roles: Founder / Head of Ecommerce
+- Source Pipeline: Shopify /products.json + Web
+- Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 41. Florida Dental & Medical Practice Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-florida.html
-- Category: Dental & Medical
-- Geography: Florida
-- Extraction Source: OpenStreetMap + Web
-- Buying Signal: Verified private dental & medical clinics in FL
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 41. Texas B2B Marketing Agencies (TX)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-texas.html
+- Metro Hubs: Austin, Dallas & Houston
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 42. Texas Dental & Medical Clinic Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-texas.html
-- Category: Dental & Medical
-- Geography: Texas
-- Extraction Source: OpenStreetMap + Web
-- Buying Signal: Houston, Dallas & Austin private practices
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 42. California B2B Marketing Agencies (CA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-california.html
+- Metro Hubs: San Francisco, Los Angeles & San Diego
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 43. California Dental & Medical Group Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-california.html
-- Category: Dental & Medical
-- Geography: California
-- Extraction Source: OpenStreetMap + Web
-- Buying Signal: Verified CA private practices with live MX
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 43. New York B2B Marketing Agencies (NY)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-new-york.html
+- Metro Hubs: New York City, Brooklyn & Albany
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 44. New York Dental & Healthcare Clinic Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-new-york.html
-- Category: Dental & Medical
-- Geography: New York
-- Extraction Source: OpenStreetMap + Web
-- Buying Signal: NYC & Tri-State medical office contacts
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 44. Florida B2B Marketing Agencies (FL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-florida.html
+- Metro Hubs: Miami, Tampa & Orlando
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 45. Texas Commercial & Residential HVAC Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-hvac-contractor-leads-texas.html
-- Category: HVAC Contractors
-- Geography: Texas
-- Extraction Source: OpenStreetMap + Web
-- Buying Signal: Licensed Texas HVAC service companies
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 45. Illinois B2B Marketing Agencies (IL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-illinois.html
+- Metro Hubs: Chicago, Naperville & Evanston
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 46. Florida HVAC & Mechanical Contractor Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-hvac-contractor-leads-florida.html
-- Category: HVAC Contractors
-- Geography: Florida
-- Extraction Source: OpenStreetMap + Web
-- Buying Signal: Verified Florida cooling & HVAC operators
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 46. Washington B2B Marketing Agencies (WA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-washington.html
+- Metro Hubs: Seattle, Bellevue & Tacoma
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 47. Texas Roofing & Exterior Contractor Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-roofing-contractor-leads-texas.html
-- Category: Roofing Contractors
-- Geography: Texas
-- Extraction Source: OpenStreetMap + Web
-- Buying Signal: High-ticket TX commercial & home roofers
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 47. Massachusetts B2B Marketing Agencies (MA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-massachusetts.html
+- Metro Hubs: Boston, Cambridge & Waltham
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 48. California Law Firm & Legal Practice Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-law-firm-attorney-leads-california.html
-- Category: Law Firms
-- Geography: California
-- Extraction Source: OpenStreetMap + Web
-- Buying Signal: Verified CA corporate & litigation practices
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 48. Colorado B2B Marketing Agencies (CO)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-colorado.html
+- Metro Hubs: Denver, Boulder & Colorado Springs
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 49. US Chiropractic & Physical Therapy Clinic Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-chiropractor-clinic-leads-us.html
-- Category: Chiropractic Clinics
-- Geography: United States
-- Extraction Source: OpenStreetMap + Web
-- Buying Signal: Independent US wellness & spine clinics
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 49. Georgia B2B Marketing Agencies (GA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-georgia.html
+- Metro Hubs: Atlanta, Alpharetta & Savannah
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
-### 50. US MedSpa & Aesthetic Clinic B2B Leads
-- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medspa-aesthetic-leads-us.html
-- Category: MedSpa Clinics
-- Geography: United States
-- Extraction Source: OpenStreetMap + Web
-- Buying Signal: High-margin US medspa owners & clinics
-- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+### 50. North Carolina B2B Marketing Agencies (NC)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-north-carolina.html
+- Metro Hubs: Charlotte, Raleigh & Durham
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 51. Virginia B2B Marketing Agencies (VA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-virginia.html
+- Metro Hubs: Arlington, Reston & Richmond
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 52. Arizona B2B Marketing Agencies (AZ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-arizona.html
+- Metro Hubs: Phoenix, Scottsdale & Tempe
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 53. Tennessee B2B Marketing Agencies (TN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-tennessee.html
+- Metro Hubs: Nashville, Memphis & Franklin
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 54. Pennsylvania B2B Marketing Agencies (PA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-pennsylvania.html
+- Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 55. Ohio B2B Marketing Agencies (OH)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-ohio.html
+- Metro Hubs: Columbus, Cincinnati & Cleveland
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 56. New Jersey B2B Marketing Agencies (NJ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-new-jersey.html
+- Metro Hubs: Jersey City, Newark & Princeton
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 57. Michigan B2B Marketing Agencies (MI)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-michigan.html
+- Metro Hubs: Detroit, Ann Arbor & Grand Rapids
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 58. Utah B2B Marketing Agencies (UT)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-utah.html
+- Metro Hubs: Salt Lake City, Lehi & Provo
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 59. Minnesota B2B Marketing Agencies (MN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-minnesota.html
+- Metro Hubs: Minneapolis, St. Paul & Bloomington
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 60. Oregon B2B Marketing Agencies (OR)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/b2b-marketing-agencies-oregon.html
+- Metro Hubs: Portland, Beaverton & Eugene
+- Target Buyer Roles: Managing Partner / Founder
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 61. Texas Tech Recruiting Firms (TX)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-texas.html
+- Metro Hubs: Austin, Dallas & Houston
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 62. California Tech Recruiting Firms (CA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-california.html
+- Metro Hubs: San Francisco, Los Angeles & San Diego
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 63. New York Tech Recruiting Firms (NY)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-new-york.html
+- Metro Hubs: New York City, Brooklyn & Albany
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 64. Florida Tech Recruiting Firms (FL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-florida.html
+- Metro Hubs: Miami, Tampa & Orlando
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 65. Illinois Tech Recruiting Firms (IL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-illinois.html
+- Metro Hubs: Chicago, Naperville & Evanston
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 66. Washington Tech Recruiting Firms (WA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-washington.html
+- Metro Hubs: Seattle, Bellevue & Tacoma
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 67. Massachusetts Tech Recruiting Firms (MA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-massachusetts.html
+- Metro Hubs: Boston, Cambridge & Waltham
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 68. Colorado Tech Recruiting Firms (CO)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-colorado.html
+- Metro Hubs: Denver, Boulder & Colorado Springs
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 69. Georgia Tech Recruiting Firms (GA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-georgia.html
+- Metro Hubs: Atlanta, Alpharetta & Savannah
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 70. North Carolina Tech Recruiting Firms (NC)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-north-carolina.html
+- Metro Hubs: Charlotte, Raleigh & Durham
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 71. Virginia Tech Recruiting Firms (VA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-virginia.html
+- Metro Hubs: Arlington, Reston & Richmond
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 72. Arizona Tech Recruiting Firms (AZ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-arizona.html
+- Metro Hubs: Phoenix, Scottsdale & Tempe
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 73. Tennessee Tech Recruiting Firms (TN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-tennessee.html
+- Metro Hubs: Nashville, Memphis & Franklin
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 74. Pennsylvania Tech Recruiting Firms (PA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-pennsylvania.html
+- Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 75. Ohio Tech Recruiting Firms (OH)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-ohio.html
+- Metro Hubs: Columbus, Cincinnati & Cleveland
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 76. New Jersey Tech Recruiting Firms (NJ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-new-jersey.html
+- Metro Hubs: Jersey City, Newark & Princeton
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 77. Michigan Tech Recruiting Firms (MI)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-michigan.html
+- Metro Hubs: Detroit, Ann Arbor & Grand Rapids
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 78. Utah Tech Recruiting Firms (UT)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-utah.html
+- Metro Hubs: Salt Lake City, Lehi & Provo
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 79. Minnesota Tech Recruiting Firms (MN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-minnesota.html
+- Metro Hubs: Minneapolis, St. Paul & Bloomington
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 80. Oregon Tech Recruiting Firms (OR)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/tech-recruiting-firms-oregon.html
+- Metro Hubs: Portland, Beaverton & Eugene
+- Target Buyer Roles: Managing Partner / Principal Recruiter
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 81. Texas Dental & Medical Practices (TX)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-texas.html
+- Metro Hubs: Austin, Dallas & Houston
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 82. California Dental & Medical Practices (CA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-california.html
+- Metro Hubs: San Francisco, Los Angeles & San Diego
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 83. New York Dental & Medical Practices (NY)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-new-york.html
+- Metro Hubs: New York City, Brooklyn & Albany
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 84. Florida Dental & Medical Practices (FL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-florida.html
+- Metro Hubs: Miami, Tampa & Orlando
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 85. Illinois Dental & Medical Practices (IL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-illinois.html
+- Metro Hubs: Chicago, Naperville & Evanston
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 86. Washington Dental & Medical Practices (WA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-washington.html
+- Metro Hubs: Seattle, Bellevue & Tacoma
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 87. Massachusetts Dental & Medical Practices (MA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-massachusetts.html
+- Metro Hubs: Boston, Cambridge & Waltham
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 88. Colorado Dental & Medical Practices (CO)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-colorado.html
+- Metro Hubs: Denver, Boulder & Colorado Springs
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 89. Georgia Dental & Medical Practices (GA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-georgia.html
+- Metro Hubs: Atlanta, Alpharetta & Savannah
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 90. North Carolina Dental & Medical Practices (NC)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-north-carolina.html
+- Metro Hubs: Charlotte, Raleigh & Durham
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 91. Virginia Dental & Medical Practices (VA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-virginia.html
+- Metro Hubs: Arlington, Reston & Richmond
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 92. Arizona Dental & Medical Practices (AZ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-arizona.html
+- Metro Hubs: Phoenix, Scottsdale & Tempe
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 93. Tennessee Dental & Medical Practices (TN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-tennessee.html
+- Metro Hubs: Nashville, Memphis & Franklin
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 94. Pennsylvania Dental & Medical Practices (PA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-pennsylvania.html
+- Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 95. Ohio Dental & Medical Practices (OH)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-ohio.html
+- Metro Hubs: Columbus, Cincinnati & Cleveland
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 96. New Jersey Dental & Medical Practices (NJ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-new-jersey.html
+- Metro Hubs: Jersey City, Newark & Princeton
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 97. Michigan Dental & Medical Practices (MI)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-michigan.html
+- Metro Hubs: Detroit, Ann Arbor & Grand Rapids
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 98. Utah Dental & Medical Practices (UT)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-utah.html
+- Metro Hubs: Salt Lake City, Lehi & Provo
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 99. Minnesota Dental & Medical Practices (MN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-minnesota.html
+- Metro Hubs: Minneapolis, St. Paul & Bloomington
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 100. Oregon Dental & Medical Practices (OR)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/dental-medical-practices-oregon.html
+- Metro Hubs: Portland, Beaverton & Eugene
+- Target Buyer Roles: Practice Owner / Clinic Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 101. Texas Commercial Roofers (TX)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-texas.html
+- Metro Hubs: Austin, Dallas & Houston
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 102. California Commercial Roofers (CA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-california.html
+- Metro Hubs: San Francisco, Los Angeles & San Diego
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 103. New York Commercial Roofers (NY)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-new-york.html
+- Metro Hubs: New York City, Brooklyn & Albany
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 104. Florida Commercial Roofers (FL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-florida.html
+- Metro Hubs: Miami, Tampa & Orlando
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 105. Illinois Commercial Roofers (IL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-illinois.html
+- Metro Hubs: Chicago, Naperville & Evanston
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 106. Washington Commercial Roofers (WA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-washington.html
+- Metro Hubs: Seattle, Bellevue & Tacoma
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 107. Massachusetts Commercial Roofers (MA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-massachusetts.html
+- Metro Hubs: Boston, Cambridge & Waltham
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 108. Colorado Commercial Roofers (CO)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-colorado.html
+- Metro Hubs: Denver, Boulder & Colorado Springs
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 109. Georgia Commercial Roofers (GA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-georgia.html
+- Metro Hubs: Atlanta, Alpharetta & Savannah
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 110. North Carolina Commercial Roofers (NC)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-north-carolina.html
+- Metro Hubs: Charlotte, Raleigh & Durham
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 111. Virginia Commercial Roofers (VA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-virginia.html
+- Metro Hubs: Arlington, Reston & Richmond
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 112. Arizona Commercial Roofers (AZ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-arizona.html
+- Metro Hubs: Phoenix, Scottsdale & Tempe
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 113. Tennessee Commercial Roofers (TN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-tennessee.html
+- Metro Hubs: Nashville, Memphis & Franklin
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 114. Pennsylvania Commercial Roofers (PA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-pennsylvania.html
+- Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 115. Ohio Commercial Roofers (OH)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-ohio.html
+- Metro Hubs: Columbus, Cincinnati & Cleveland
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 116. New Jersey Commercial Roofers (NJ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-new-jersey.html
+- Metro Hubs: Jersey City, Newark & Princeton
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 117. Michigan Commercial Roofers (MI)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-michigan.html
+- Metro Hubs: Detroit, Ann Arbor & Grand Rapids
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 118. Utah Commercial Roofers (UT)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-utah.html
+- Metro Hubs: Salt Lake City, Lehi & Provo
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 119. Minnesota Commercial Roofers (MN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-minnesota.html
+- Metro Hubs: Minneapolis, St. Paul & Bloomington
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 120. Oregon Commercial Roofers (OR)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/commercial-roofers-oregon.html
+- Metro Hubs: Portland, Beaverton & Eugene
+- Target Buyer Roles: Owner / Commercial Estimator
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 121. Texas Law Firms (TX)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-texas.html
+- Metro Hubs: Austin, Dallas & Houston
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 122. California Law Firms (CA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-california.html
+- Metro Hubs: San Francisco, Los Angeles & San Diego
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 123. New York Law Firms (NY)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-new-york.html
+- Metro Hubs: New York City, Brooklyn & Albany
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 124. Florida Law Firms (FL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-florida.html
+- Metro Hubs: Miami, Tampa & Orlando
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 125. Illinois Law Firms (IL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-illinois.html
+- Metro Hubs: Chicago, Naperville & Evanston
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 126. Washington Law Firms (WA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-washington.html
+- Metro Hubs: Seattle, Bellevue & Tacoma
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 127. Massachusetts Law Firms (MA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-massachusetts.html
+- Metro Hubs: Boston, Cambridge & Waltham
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 128. Colorado Law Firms (CO)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-colorado.html
+- Metro Hubs: Denver, Boulder & Colorado Springs
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 129. Georgia Law Firms (GA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-georgia.html
+- Metro Hubs: Atlanta, Alpharetta & Savannah
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 130. North Carolina Law Firms (NC)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-north-carolina.html
+- Metro Hubs: Charlotte, Raleigh & Durham
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 131. Virginia Law Firms (VA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-virginia.html
+- Metro Hubs: Arlington, Reston & Richmond
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 132. Arizona Law Firms (AZ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-arizona.html
+- Metro Hubs: Phoenix, Scottsdale & Tempe
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 133. Tennessee Law Firms (TN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-tennessee.html
+- Metro Hubs: Nashville, Memphis & Franklin
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 134. Pennsylvania Law Firms (PA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-pennsylvania.html
+- Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 135. Ohio Law Firms (OH)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-ohio.html
+- Metro Hubs: Columbus, Cincinnati & Cleveland
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 136. New Jersey Law Firms (NJ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-new-jersey.html
+- Metro Hubs: Jersey City, Newark & Princeton
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 137. Michigan Law Firms (MI)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-michigan.html
+- Metro Hubs: Detroit, Ann Arbor & Grand Rapids
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 138. Utah Law Firms (UT)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-utah.html
+- Metro Hubs: Salt Lake City, Lehi & Provo
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 139. Minnesota Law Firms (MN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-minnesota.html
+- Metro Hubs: Minneapolis, St. Paul & Bloomington
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 140. Oregon Law Firms (OR)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/law-firms-oregon.html
+- Metro Hubs: Portland, Beaverton & Eugene
+- Target Buyer Roles: Managing Partner / Legal Ops
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 141. Texas Real Estate Brokerages (TX)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-texas.html
+- Metro Hubs: Austin, Dallas & Houston
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 142. California Real Estate Brokerages (CA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-california.html
+- Metro Hubs: San Francisco, Los Angeles & San Diego
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 143. New York Real Estate Brokerages (NY)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-new-york.html
+- Metro Hubs: New York City, Brooklyn & Albany
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 144. Florida Real Estate Brokerages (FL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-florida.html
+- Metro Hubs: Miami, Tampa & Orlando
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 145. Illinois Real Estate Brokerages (IL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-illinois.html
+- Metro Hubs: Chicago, Naperville & Evanston
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 146. Washington Real Estate Brokerages (WA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-washington.html
+- Metro Hubs: Seattle, Bellevue & Tacoma
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 147. Massachusetts Real Estate Brokerages (MA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-massachusetts.html
+- Metro Hubs: Boston, Cambridge & Waltham
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 148. Colorado Real Estate Brokerages (CO)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-colorado.html
+- Metro Hubs: Denver, Boulder & Colorado Springs
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 149. Georgia Real Estate Brokerages (GA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-georgia.html
+- Metro Hubs: Atlanta, Alpharetta & Savannah
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 150. North Carolina Real Estate Brokerages (NC)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-north-carolina.html
+- Metro Hubs: Charlotte, Raleigh & Durham
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 151. Virginia Real Estate Brokerages (VA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-virginia.html
+- Metro Hubs: Arlington, Reston & Richmond
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 152. Arizona Real Estate Brokerages (AZ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-arizona.html
+- Metro Hubs: Phoenix, Scottsdale & Tempe
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 153. Tennessee Real Estate Brokerages (TN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-tennessee.html
+- Metro Hubs: Nashville, Memphis & Franklin
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 154. Pennsylvania Real Estate Brokerages (PA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-pennsylvania.html
+- Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 155. Ohio Real Estate Brokerages (OH)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-ohio.html
+- Metro Hubs: Columbus, Cincinnati & Cleveland
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 156. New Jersey Real Estate Brokerages (NJ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-new-jersey.html
+- Metro Hubs: Jersey City, Newark & Princeton
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 157. Michigan Real Estate Brokerages (MI)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-michigan.html
+- Metro Hubs: Detroit, Ann Arbor & Grand Rapids
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 158. Utah Real Estate Brokerages (UT)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-utah.html
+- Metro Hubs: Salt Lake City, Lehi & Provo
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 159. Minnesota Real Estate Brokerages (MN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-minnesota.html
+- Metro Hubs: Minneapolis, St. Paul & Bloomington
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 160. Oregon Real Estate Brokerages (OR)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/real-estate-brokerages-oregon.html
+- Metro Hubs: Portland, Beaverton & Eugene
+- Target Buyer Roles: Managing Broker / Team Principal
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 161. Texas Wealth Advisors (TX)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-texas.html
+- Metro Hubs: Austin, Dallas & Houston
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 162. California Wealth Advisors (CA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-california.html
+- Metro Hubs: San Francisco, Los Angeles & San Diego
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 163. New York Wealth Advisors (NY)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-new-york.html
+- Metro Hubs: New York City, Brooklyn & Albany
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 164. Florida Wealth Advisors (FL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-florida.html
+- Metro Hubs: Miami, Tampa & Orlando
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 165. Illinois Wealth Advisors (IL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-illinois.html
+- Metro Hubs: Chicago, Naperville & Evanston
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 166. Washington Wealth Advisors (WA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-washington.html
+- Metro Hubs: Seattle, Bellevue & Tacoma
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 167. Massachusetts Wealth Advisors (MA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-massachusetts.html
+- Metro Hubs: Boston, Cambridge & Waltham
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 168. Colorado Wealth Advisors (CO)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-colorado.html
+- Metro Hubs: Denver, Boulder & Colorado Springs
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 169. Georgia Wealth Advisors (GA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-georgia.html
+- Metro Hubs: Atlanta, Alpharetta & Savannah
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 170. North Carolina Wealth Advisors (NC)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-north-carolina.html
+- Metro Hubs: Charlotte, Raleigh & Durham
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 171. Virginia Wealth Advisors (VA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-virginia.html
+- Metro Hubs: Arlington, Reston & Richmond
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 172. Arizona Wealth Advisors (AZ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-arizona.html
+- Metro Hubs: Phoenix, Scottsdale & Tempe
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 173. Tennessee Wealth Advisors (TN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-tennessee.html
+- Metro Hubs: Nashville, Memphis & Franklin
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 174. Pennsylvania Wealth Advisors (PA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-pennsylvania.html
+- Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 175. Ohio Wealth Advisors (OH)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-ohio.html
+- Metro Hubs: Columbus, Cincinnati & Cleveland
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 176. New Jersey Wealth Advisors (NJ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-new-jersey.html
+- Metro Hubs: Jersey City, Newark & Princeton
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 177. Michigan Wealth Advisors (MI)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-michigan.html
+- Metro Hubs: Detroit, Ann Arbor & Grand Rapids
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 178. Utah Wealth Advisors (UT)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-utah.html
+- Metro Hubs: Salt Lake City, Lehi & Provo
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 179. Minnesota Wealth Advisors (MN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-minnesota.html
+- Metro Hubs: Minneapolis, St. Paul & Bloomington
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 180. Oregon Wealth Advisors (OR)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/wealth-advisors-oregon.html
+- Metro Hubs: Portland, Beaverton & Eugene
+- Target Buyer Roles: Managing Director / Principal RIA
+- Source Pipeline: Public Website Crawl
+- Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 181. Texas Logistics Companies (TX)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-texas.html
+- Metro Hubs: Austin, Dallas & Houston
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 182. California Logistics Companies (CA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-california.html
+- Metro Hubs: San Francisco, Los Angeles & San Diego
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 183. New York Logistics Companies (NY)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-new-york.html
+- Metro Hubs: New York City, Brooklyn & Albany
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 184. Florida Logistics Companies (FL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-florida.html
+- Metro Hubs: Miami, Tampa & Orlando
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 185. Illinois Logistics Companies (IL)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-illinois.html
+- Metro Hubs: Chicago, Naperville & Evanston
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 186. Washington Logistics Companies (WA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-washington.html
+- Metro Hubs: Seattle, Bellevue & Tacoma
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 187. Massachusetts Logistics Companies (MA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-massachusetts.html
+- Metro Hubs: Boston, Cambridge & Waltham
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 188. Colorado Logistics Companies (CO)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-colorado.html
+- Metro Hubs: Denver, Boulder & Colorado Springs
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 189. Georgia Logistics Companies (GA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-georgia.html
+- Metro Hubs: Atlanta, Alpharetta & Savannah
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 190. North Carolina Logistics Companies (NC)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-north-carolina.html
+- Metro Hubs: Charlotte, Raleigh & Durham
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 191. Virginia Logistics Companies (VA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-virginia.html
+- Metro Hubs: Arlington, Reston & Richmond
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 192. Arizona Logistics Companies (AZ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-arizona.html
+- Metro Hubs: Phoenix, Scottsdale & Tempe
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 193. Tennessee Logistics Companies (TN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-tennessee.html
+- Metro Hubs: Nashville, Memphis & Franklin
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 194. Pennsylvania Logistics Companies (PA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-pennsylvania.html
+- Metro Hubs: Philadelphia, Pittsburgh & King of Prussia
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 195. Ohio Logistics Companies (OH)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-ohio.html
+- Metro Hubs: Columbus, Cincinnati & Cleveland
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 196. New Jersey Logistics Companies (NJ)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-new-jersey.html
+- Metro Hubs: Jersey City, Newark & Princeton
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 197. Michigan Logistics Companies (MI)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-michigan.html
+- Metro Hubs: Detroit, Ann Arbor & Grand Rapids
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 198. Utah Logistics Companies (UT)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-utah.html
+- Metro Hubs: Salt Lake City, Lehi & Provo
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 199. Minnesota Logistics Companies (MN)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-minnesota.html
+- Metro Hubs: Minneapolis, St. Paul & Bloomington
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 200. Oregon Logistics Companies (OR)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-directory/logistics-companies-oregon.html
+- Metro Hubs: Portland, Beaverton & Eugene
+- Target Buyer Roles: VP Operations / Freight Director
+- Source Pipeline: OpenStreetMap + Web
+- Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+
+## 4. Complete 50 US B2B Niche Lead Catalog
+- [ashby ai startup hiring leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ashby-ai-startup-hiring-leads.html)
+- [ashby saas hiring leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ashby-saas-hiring-leads.html)
+- [austin b2b saas leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/austin-b2b-saas-leads.html)
+- [b2b content marketing agency leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-content-marketing-agency-leads-us.html)
+- [b2b marketing agency leads california](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-california.html)
+- [b2b marketing agency leads florida](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-florida.html)
+- [b2b marketing agency leads illinois](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-illinois.html)
+- [b2b marketing agency leads new york](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-new-york.html)
+- [b2b marketing agency leads texas](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-texas.html)
+- [b2b podcast newsletter sponsor leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-podcast-newsletter-sponsor-leads.html)
+- [boston biotech software leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/boston-biotech-software-leads.html)
+- [ecommerce marketing agency leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ecommerce-marketing-agency-leads-us.html)
+- [executive recruiting agency leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/executive-recruiting-agency-leads-us.html)
+- [finance accounting recruiting leads ny](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/finance-accounting-recruiting-leads-ny.html)
+- [healthcare staffing agency leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/healthcare-staffing-agency-leads-us.html)
+- [local chiropractor clinic leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-chiropractor-clinic-leads-us.html)
+- [local hvac contractor leads florida](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-hvac-contractor-leads-florida.html)
+- [local hvac contractor leads texas](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-hvac-contractor-leads-texas.html)
+- [local law firm attorney leads california](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-law-firm-attorney-leads-california.html)
+- [local medical dental leads california](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-california.html)
+- [local medical dental leads florida](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-florida.html)
+- [local medical dental leads new york](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-new-york.html)
+- [local medical dental leads texas](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-texas.html)
+- [local medspa aesthetic leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medspa-aesthetic-leads-us.html)
+- [local roofing contractor leads texas](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-roofing-contractor-leads-texas.html)
+- [new york fintech hiring leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/new-york-fintech-hiring-leads.html)
+- [ppc performance agency leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ppc-performance-agency-leads-us.html)
+- [san francisco saas founder leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/san-francisco-saas-founder-leads.html)
+- [seattle cloud saas leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/seattle-cloud-saas-leads.html)
+- [seo agency leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/seo-agency-leads-us.html)
+- [shopify apparel fashion leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-apparel-fashion-leads-us.html)
+- [shopify beauty skincare leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-beauty-skincare-leads-us.html)
+- [shopify ecommerce leads california](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-california.html)
+- [shopify ecommerce leads florida](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-florida.html)
+- [shopify ecommerce leads new york](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-new-york.html)
+- [shopify ecommerce leads texas](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-texas.html)
+- [shopify home goods leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-home-goods-leads-us.html)
+- [shopify pet brands leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-pet-brands-leads-us.html)
+- [shopify plus dtc brand leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-plus-dtc-brand-leads.html)
+- [shopify supplements wellness leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-supplements-wellness-leads-us.html)
+- [substack creator sponsors us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-creator-sponsors-us.html)
+- [substack finance newsletter leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-finance-newsletter-leads-us.html)
+- [substack marketing creator leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-marketing-creator-leads-us.html)
+- [substack tech newsletter leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-tech-newsletter-leads-us.html)
+- [tech staffing agency leads california](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/tech-staffing-agency-leads-california.html)
+- [tech staffing agency leads texas](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/tech-staffing-agency-leads-texas.html)
+- [us b2b devtools company leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/us-b2b-devtools-company-leads.html)
+- [us hrtech enterprise saas leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/us-hrtech-enterprise-saas-leads.html)
+- [us saas sdr hiring leads](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/us-saas-sdr-hiring-leads.html)
+- [web design development agency leads us](https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/web-design-development-agency-leads-us.html)
