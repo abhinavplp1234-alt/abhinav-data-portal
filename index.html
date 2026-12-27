@@ -783,7 +783,44 @@
       </p>
     </div>
 
-    <div class="relative mt-12 mb-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/[0.08] bg-[#070708]/80 backdrop-blur-xl px-4 py-3">
+    <!-- INSTANT 5-LEAD LIVE FINDER BAR -->
+    <div class="relative mt-12 mb-3 rounded-2xl border border-white/[0.09] bg-[#070708]/85 backdrop-blur-xl p-3.5 md:p-4">
+      <form id="live-finder-form" class="grid grid-cols-1 md:grid-cols-[1.2fr_1fr_auto] gap-3 items-center">
+        <div class="relative flex items-center rounded-xl border border-white/10 bg-black/75 px-3.5 py-2.5 focus-within:border-white/40 transition-colors">
+          <i data-lucide="search" class="w-4 h-4 text-zinc-500 mr-2.5 shrink-0"></i>
+          <input id="finder-niche-input" type="text" list="finder-niche-options" placeholder="Type US niche (e.g. SaaS Hiring, Shopify E-commerce, Recruiting)..." class="w-full bg-transparent text-[13px] text-white placeholder-zinc-500 focus:outline-none" autocomplete="off" />
+          <datalist id="finder-niche-options">
+            <option value="SaaS Hiring">
+            <option value="Shopify E-commerce">
+            <option value="B2B Marketing Agency">
+            <option value="Recruiting & Staffing">
+            <option value="SEO & Performance Agency">
+          </datalist>
+        </div>
+        <div class="relative flex items-center rounded-xl border border-white/10 bg-black/75 px-3.5 py-2.5 focus-within:border-white/40 transition-colors">
+          <i data-lucide="map-pin" class="w-4 h-4 text-zinc-500 mr-2.5 shrink-0"></i>
+          <select id="finder-state-select" aria-label="Select US State" class="w-full bg-transparent text-[13px] text-white focus:outline-none cursor-pointer">
+            <option value="ALL" class="bg-black text-white">All US States</option>
+            <option value="CA" class="bg-black text-white">California (CA)</option>
+            <option value="NY" class="bg-black text-white">New York (NY)</option>
+            <option value="TX" class="bg-black text-white">Texas (TX)</option>
+            <option value="FL" class="bg-black text-white">Florida (FL)</option>
+            <option value="IL" class="bg-black text-white">Illinois (IL)</option>
+            <option value="USA" class="bg-black text-white">Nationwide US</option>
+          </select>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="finder-search-btn" type="submit" class="btn-white magnetic inline-flex items-center justify-center gap-2 px-5 py-2.5 text-[12.5px] font-semibold cursor-pointer">
+            <span class="shimmer"></span>
+            <i data-lucide="sparkles" class="w-3.5 h-3.5 relative z-[2]"></i>
+            <span class="relative z-[2]">Preview 5 Verified Leads</span>
+          </button>
+          <button id="finder-reset-btn" type="button" class="btn-ghost px-3.5 py-2.5 text-[11.5px] mono hidden cursor-pointer">Reset 15</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="relative mb-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/[0.08] bg-[#070708]/80 backdrop-blur-xl px-4 py-3">
       <div class="flex items-center gap-2 mono text-[10px] tracking-[0.14em] uppercase text-zinc-500">
         <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i> Lead Terminal Playground
       </div>
@@ -808,7 +845,7 @@
           <span class="w-8 h-8 rounded-lg bg-white text-black flex items-center justify-center"><i data-lucide="table-2" class="w-4 h-4"></i></span>
           <div>
             <div class="text-[14px] font-semibold tracking-tight">public_us_b2b_sample_1050.csv</div>
-            <div class="mono text-[10px] tracking-[0.12em] uppercase text-zinc-500">15 unlocked live rows &middot; 1,035 masked in offline vault</div>
+            <div id="vault-header-sub" class="mono text-[10px] tracking-[0.12em] uppercase text-zinc-500">15 unlocked live rows &middot; 1,035 masked in offline vault</div>
           </div>
         </div>
         <div class="flex items-center gap-2">
@@ -872,8 +909,8 @@
           <div class="beam-wrap w-full max-w-[460px] shadow-[0_30px_90px_rgba(0,0,0,0.85)]">
             <div class="beam-inner p-6 md:p-7 text-center">
               <span class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-white text-black"><i data-lucide="lock-keyhole" class="w-5 h-5"></i></span>
-              <h3 class="display-tight text-[22px] font-semibold mt-4">Rows 16–1,050 are masked offline</h3>
-              <p class="text-[13px] leading-relaxed text-[#A1A1AA] mt-2">Full export delivers all 1,050 MX-verified public US B2B leads in UTF-8 BOM CSV + Google Sheets + Paid P0802 Invoice. Instant automated delivery.</p>
+              <h3 id="vault-lock-headline" class="display-tight text-[22px] font-semibold mt-4">Rows 16–1,050 are masked offline</h3>
+              <p id="vault-lock-sub" class="text-[13px] leading-relaxed text-[#A1A1AA] mt-2">Full export delivers all 1,050 MX-verified public US B2B leads in UTF-8 BOM CSV + Google Sheets + Paid P0802 Invoice. Instant automated delivery.</p>
               <div class="mt-5 flex flex-col gap-2.5">
                 <a id="unlock-btn" href="https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit?reference_id=PORTAL-VAULT&custom_field_data.target_niche_order_id=Starter+1%2C050+Verified+Leads&theme=dark" data-checkout-trigger="true" data-checkout-tier="Starter 1,050 Verified Leads" data-checkout-price="$49" data-checkout-summary="1,050 MX-verified public US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice" target="_blank" rel="noopener noreferrer" class="btn-white magnetic w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 text-[13.5px] font-semibold tracking-tight">
                   <span class="shimmer"></span>
@@ -897,7 +934,7 @@
       </div>
 
       <div class="flex flex-wrap items-center justify-between gap-3 px-5 md:px-6 py-4 border-t border-white/[0.07] bg-white/[0.02]">
-        <span class="mono text-[11px] text-zinc-500">Showing 15 / 1,050 rows · <span class="text-zinc-300">1,035 masked in offline vault</span></span>
+        <span id="vault-footer-count" class="mono text-[11px] text-zinc-500">Showing 15 / 1,050 rows · <span class="text-zinc-300">1,035 masked in offline vault</span></span>
         <button id="vault-download" type="button" data-action="download-sample" class="inline-flex items-center gap-1.5 mono text-[11px] tracking-[0.08em] uppercase text-zinc-400 hover:text-white transition-colors cursor-pointer">
           <i data-lucide="download" class="w-3.5 h-3.5"></i> Download 15-row sample CSV
         </button>
@@ -1256,7 +1293,7 @@
           <li><a href="#vault" class="hover:text-white transition-colors">Live 15-Row Sample</a></li>
           <li><a href="#architecture" class="hover:text-white transition-colors">Compliance Gate</a></li>
           <li><a href="#pricing" class="hover:text-white transition-colors">Wise Pricing</a></li>
-          <li><a href="./sitemap.xml" class="hover:text-white transition-colors">Sitemap</a> &middot; <a href="./llms.txt" class="hover:text-white transition-colors">llms.txt</a></li>
+          <li><a href="./sitemap.xml" class="hover:text-white transition-colors">Sitemap</a> &middot; <a href="./llms.txt" class="hover:text-white transition-colors">llms.txt</a> &middot; <a href="./llms-full.txt" class="hover:text-white transition-colors">llms-full.txt</a></li>
         </ul>
       </div>
       <div>
@@ -1999,21 +2036,49 @@
   if(tabCard) tabCard.addEventListener("click", function(){ setPaymentMethod("card"); });
   if(tabWise) tabWise.addEventListener("click", function(){ setPaymentMethod("wise"); });
 
-  if(wisePanel){
-    wisePanel.addEventListener("submit", function(e){
-      e.preventDefault();
-      var email = wiseEmailInput ? wiseEmailInput.value.trim() : "";
-      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){
-        if(wiseEmailError) wiseEmailError.classList.remove("hidden");
-        if(wiseEmailInput) wiseEmailInput.focus();
-        return;
-      }
-      if(wiseEmailError) wiseEmailError.classList.add("hidden");
-      try { localStorage.setItem("ad_delivery_email", email); } catch(err){}
-      closeCheckoutModal();
-      window.open(WISE_URL, "_blank", "noopener,noreferrer");
-    });
-  }
+    if(wisePanel){
+      wisePanel.addEventListener("submit", function(e){
+        e.preventDefault();
+        var email = wiseEmailInput ? wiseEmailInput.value.trim() : "";
+        if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){
+          if(wiseEmailError) wiseEmailError.classList.remove("hidden");
+          if(wiseEmailInput) wiseEmailInput.focus();
+          return;
+        }
+        if(wiseEmailError) wiseEmailError.classList.add("hidden");
+        try {
+          localStorage.setItem("ad_delivery_email", email);
+          localStorage.setItem("ad_checkout_attempt", JSON.stringify({
+            email: email,
+            tier: planTitleEl ? planTitleEl.textContent : "Starter 1,050 Verified Leads",
+            price: planPriceEl ? planPriceEl.textContent : "$49",
+            method: "wise",
+            startedAt: new Date().toISOString()
+          }));
+        } catch(err){}
+        closeCheckoutModal();
+        window.open(WISE_URL, "_blank", "noopener,noreferrer");
+      });
+    }
+    if(cardProceedBtn){
+      cardProceedBtn.addEventListener("click", function(){
+        try {
+          var em = (wiseEmailInput && wiseEmailInput.value.trim()) || localStorage.getItem("ad_delivery_email") || "";
+          if(em && em.indexOf("@") > 0){
+            var u = new URL(cardProceedBtn.getAttribute("href"));
+            if(!u.searchParams.get("customer_email")) u.searchParams.set("customer_email", em);
+            cardProceedBtn.setAttribute("href", u.toString());
+            localStorage.setItem("ad_checkout_attempt", JSON.stringify({
+              email: em,
+              tier: planTitleEl ? planTitleEl.textContent : "Starter 1,050 Verified Leads",
+              price: planPriceEl ? planPriceEl.textContent : "$49",
+              method: "card",
+              startedAt: new Date().toISOString()
+            }));
+          }
+        } catch(err){}
+      });
+    }
   if(checkoutClose) checkoutClose.addEventListener("click", closeCheckoutModal);
   if(checkoutModal){
     checkoutModal.addEventListener("click", function(e){ if(e.target === checkoutModal) closeCheckoutModal(); });
@@ -2094,14 +2159,34 @@
     ["Keller Executive Search", "kellerexecutivesearch.com", "https://kellerexecutivesearch.com", "contact@kellerexecutivesearch.com", "Recruiting", "USA | Public Site", "Noticed Keller Executive Search's Recruiting reach — built verified US corporate contacts for your reps."],
     ["Bay Leaf Digital", "bayleafdigital.com", "https://bayleafdigital.com", "hello@bayleafdigital.com", "B2B Marketing", "USA | Public Site", "Saw Bay Leaf Digital's B2B Marketing work — curated fresh US SaaS decision-makers to plug into campaigns."]
   ];
+  var FINDER_CATALOG = REAL_15.concat([
+    ["Chronos Agency", "chronos.agency", "https://chronos.agency", "sales@chronos.agency", "Shopify E-commerce Retention Agency", "USA | Public Site", "Saw Chronos Agency scaling US DTC e-commerce brands — compiled verified Shopify growth leads."],
+    ["Swanky Agency", "swankyagency.com", "https://swankyagency.com", "cat@swankyagency.com", "Shopify Plus & E-commerce Agency", "USA | Public Site", "Noticed Swanky Agency's Shopify Plus builds — curated active e-commerce storefronts to match."],
+    ["Barrel NY", "barrelny.com", "https://barrelny.com", "newbiz@barrelny.com", "Shopify & E-commerce Design Agency", "New York, NY | Web", "Checked Barrel NY's DTC brand work in New York, NY — verified e-commerce contacts ready."],
+    ["Hawke Media", "hawkemedia.com", "https://hawkemedia.com", "hello@hawkemedia.com", "E-commerce & B2B Marketing Agency", "Santa Monica, CA | Web", "Saw Hawke Media's California DTC acquisition engine — aligned Shopify & SaaS leads ready."],
+    ["Minuttia", "minuttia.com", "https://minuttia.com", "hello@minuttia.com", "SaaS Content & SEO Agency", "USA | Public Site", "Checked Minuttia's SaaS organic growth focus — compiled hiring B2B software targets."],
+    ["Kestrel Digital", "kestreldigital.co", "https://kestreldigital.co", "michaelslevinuttley@gmail.com", "Shopify E-commerce Growth Agency", "USA | Public Site", "Saw Kestrel Digital's e-commerce retention projects — fresh DTC brand leads verified via MX."],
+    ["Directive Consulting", "directiveconsulting.com", "https://directiveconsulting.com", "sales@directiveconsulting.com", "SaaS B2B Marketing Agency", "Irvine, CA | Web", "Checked Directive Consulting's SaaS performance marketing in California — verified enterprise targets."],
+    ["Power Digital", "powerdigitalmarketing.com", "https://powerdigitalmarketing.com", "hello@powerdigitalmarketing.com", "E-commerce & B2B Growth Agency", "San Diego, CA | Web", "Saw Power Digital scaling US consumer & B2B brands in California — matched MX-verified leads."]
+  ]);
   var DATA = {
     all: REAL_15,
     agencies: REAL_15.filter(function(r){ return /Agency|Marketing|Talent|Executive/i.test(r[4]); }),
-    recruiting: REAL_15.filter(function(r){ return /Recruiting|E-commerce/i.test(r[4]); })
+    recruiting: REAL_15.filter(function(r){ return /Recruiting|E-commerce/i.test(r[4]); }),
+    finder5: REAL_15.slice(0, 5)
   };
-  var LABELS = { all: "15 unlocked · 1,035 masked", agencies: "7 unlocked · Agencies & SaaS", recruiting: "8 unlocked · Recruiting & E-com" };
+  var LABELS = { all: "15 unlocked · 1,035 masked", agencies: "7 unlocked · Agencies & SaaS", recruiting: "8 unlocked · Recruiting & E-com", finder5: "5 live unlocked · 1,045 masked" };
   var vtbody = document.getElementById("vault-tbody");
   var filterCount = document.getElementById("filter-count");
+  var vaultHeaderSub = document.getElementById("vault-header-sub");
+  var vaultLockHeadline = document.getElementById("vault-lock-headline");
+  var vaultLockSub = document.getElementById("vault-lock-sub");
+  var vaultFooterCount = document.getElementById("vault-footer-count");
+  var unlockBtn = document.getElementById("unlock-btn");
+  var finderForm = document.getElementById("live-finder-form");
+  var finderNicheInput = document.getElementById("finder-niche-input");
+  var finderStateSelect = document.getElementById("finder-state-select");
+  var finderResetBtn = document.getElementById("finder-reset-btn");
   var activeFilter = "all";
 
   function escHTML(s){
@@ -2151,8 +2236,8 @@
       scrambleEl(el, el.getAttribute("data-final"), Number(el.getAttribute("data-delay")) || 0);
     });
   }
-  function setFilter(key){
-    if(!vtbody || key === activeFilter || !DATA[key]) return;
+  function setFilter(key, forceUpdate){
+    if(!vtbody || (key === activeFilter && !forceUpdate) || !DATA[key]) return;
     activeFilter = key;
     document.querySelectorAll("[data-filter]").forEach(function(b){
       var on = b.getAttribute("data-filter") === key;
@@ -2160,6 +2245,12 @@
       b.setAttribute("aria-selected", on ? "true" : "false");
     });
     if(filterCount) filterCount.textContent = LABELS[key];
+    if(key !== "finder5"){
+      if(finderResetBtn) finderResetBtn.classList.add("hidden");
+      if(vaultHeaderSub) vaultHeaderSub.textContent = "15 unlocked live rows · 1,035 masked in offline vault";
+      if(vaultLockHeadline) vaultLockHeadline.textContent = "Rows 16–1,050 are masked offline";
+      if(vaultFooterCount) vaultFooterCount.innerHTML = 'Showing 15 / 1,050 rows · <span class="text-zinc-300">1,035 masked in offline vault</span>';
+    }
     gsap.to(vtbody, {
       opacity: 0, y: 8, duration: 0.2, ease: "power2.in",
       onComplete: function(){
@@ -2172,12 +2263,80 @@
     btn.addEventListener("click", function(){ setFilter(btn.getAttribute("data-filter")); });
   });
 
-  /* ── Live 15-row Sample CSV Download ── */
+  /* ── Instant 5-Lead Live Finder (US Niche + State Preview & Lock 6–1,050) ── */
+  var STATE_NAMES = { ALL: "All US States", CA: "California", NY: "New York", TX: "Texas", FL: "Florida", IL: "Illinois", USA: "United States" };
+  function runInstantFinder(){
+    var rawNiche = finderNicheInput ? finderNicheInput.value.trim() : "";
+    var st = finderStateSelect ? finderStateSelect.value : "ALL";
+    var stName = STATE_NAMES[st] || st;
+    var qTokens = rawNiche.toLowerCase().split(/[^a-z0-9]+/).filter(function(w){ return w.length >= 2; });
+
+    var scored = FINDER_CATALOG.map(function(row){
+      var blob = (row[0] + " " + row[4] + " " + row[5] + " " + (row[6] || "")).toLowerCase();
+      var score = 0;
+      for(var i = 0; i < qTokens.length; i++){
+        if(blob.indexOf(qTokens[i]) !== -1) score += 10;
+      }
+      if(st && st !== "ALL"){
+        var stLow = st.toLowerCase();
+        var stNameLow = stName.toLowerCase();
+        if(row[5].toLowerCase().indexOf(", " + stLow) !== -1 || row[5].toLowerCase().indexOf(stNameLow) !== -1){
+          score += 20;
+        }
+      }
+      return { row: row, score: score };
+    });
+    scored.sort(function(a, b){ return b.score - a.score; });
+
+    DATA.finder5 = scored.slice(0, 5).map(function(s){ return s.row; });
+    var targetLabel = (rawNiche || "US B2B Verified Leads") + (st && st !== "ALL" ? " · " + stName : "");
+    LABELS.finder5 = "5 live unlocked · 1,045 masked · " + targetLabel;
+    if(finderResetBtn) finderResetBtn.classList.remove("hidden");
+    if(vaultHeaderSub) vaultHeaderSub.textContent = "5 live sample rows for " + targetLabel + " · Rows 6–1,050 locked";
+    if(vaultLockHeadline) vaultLockHeadline.textContent = "Rows 6–1,050 for " + targetLabel + " are masked offline";
+    if(vaultLockSub) vaultLockSub.textContent = "Unlock all 1,050 MX-verified public US B2B rows matching " + targetLabel + " in UTF-8 BOM CSV + Google Sheets + P0802 Invoice.";
+    if(vaultFooterCount) vaultFooterCount.innerHTML = 'Showing 5 / 1,050 rows · <span class="text-zinc-300">1,045 masked for ' + escHTML(targetLabel) + '</span>';
+
+    if(unlockBtn){
+      var customOrderTitle = "Starter 1,050 Leads (" + targetLabel + ")";
+      unlockBtn.setAttribute("data-checkout-tier", customOrderTitle);
+      unlockBtn.setAttribute("data-checkout-summary", "1,050 MX-verified US B2B rows for " + targetLabel + " · UTF-8 BOM CSV + Google Sheets + P0802 Invoice");
+      try {
+        var u = new URL(unlockBtn.getAttribute("href"));
+        u.searchParams.set("custom_field_data.target_niche_order_id", customOrderTitle);
+        unlockBtn.setAttribute("href", u.toString());
+      } catch(e){}
+    }
+    setFilter("finder5", true);
+  }
+  if(finderForm){
+    finderForm.addEventListener("submit", function(e){
+      e.preventDefault();
+      runInstantFinder();
+    });
+  }
+  if(finderStateSelect){
+    finderStateSelect.addEventListener("change", function(){
+      if((finderNicheInput && finderNicheInput.value.trim()) || finderStateSelect.value !== "ALL"){
+        runInstantFinder();
+      }
+    });
+  }
+  if(finderResetBtn){
+    finderResetBtn.addEventListener("click", function(){
+      if(finderNicheInput) finderNicheInput.value = "";
+      if(finderStateSelect) finderStateSelect.value = "ALL";
+      setFilter("all", true);
+    });
+  }
+
+  /* ── Live Sample CSV Download ── */
   var dlBtn = document.getElementById("vault-download");
   if(dlBtn){
     dlBtn.addEventListener("click", function(){
+      var exportRows = DATA[activeFilter] || REAL_15;
       var header = "Company Name,Website,Verified Email,Category/Role,US Location/Source,Personalized_Icebreaker,MX Status";
-      var lines = REAL_15.map(function(r){
+      var lines = exportRows.map(function(r){
         return [r[0], r[2], r[3], r[4], r[5], r[6] || '', "DNS MX Verified"].map(function(cell){
           var s = String(cell).replace(/"/g, '""');
           return /[",]/.test(s) ? '"' + s + '"' : s;

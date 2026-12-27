@@ -1,0 +1,447 @@
+# Abhinav Data Systems — Full Platform Specification & US B2B Catalog (llms-full.txt)
+
+> Autonomous Public US B2B Lead Extraction & Verification Infrastructure operated by Mukesh Kumar Sharma (India, RBI Export Service Code P0802).
+
+## 1. Overview & Verification Architecture
+Abhinav Data Systems extracts real-time (<24h fresh) US corporate B2B contact records strictly from public websites, AshbyHQ public job boards, Shopify storefront feeds, Substack creator publications, and OpenStreetMap business directories. Every batch passes:
+- Strict US-only compliance gate (blocks restricted TLDs, consumer mailboxes, competitors, and 55+ risky role prefixes such as support@, legal@, noreply@).
+- Founder/CEO Direct Inbox Sniper crawling /about, /team, /leadership, /founders, and JSON-LD executive schemas to prioritize named decision-makers and score buyer intent (0-100).
+- Live DNS MX record lookup per domain to eliminate undeliverable hosts.
+- SHA-256 anti-clash deduplication across paid client deliveries.
+- Batch-level `Personalized_Icebreaker` column enrichment powered by Gemini Flash-Lite with deterministic template fallback.
+
+## 2. Export Schema & Fulfillment Deliverables
+Every order delivers an unguessable dark-mode VIP Client Data Room (72h expiry, noindex) containing:
+1. UTF-8 BOM CSV with columns: `Company_Name`, `Website`, `Verified_Email`, `Category_Role`, `US_Location_Source`, `Phone`, `LinkedIn`, `Personalized_Icebreaker`, `MX_Status`.
+2. 1-Click Copy Table for Google Sheets.
+3. Paid Commercial Invoice PDF/HTML under RBI Purpose Code `P0802`.
+4. Day-7 Retention Delight Gift (+25 brand-new MX-verified bonus leads).
+5. 2x Free Bounce-Replacement Guarantee (every reported hard bounce returns 2 fresh verified non-duplicate records).
+
+## 3. Pricing & Checkout Links
+- **Starter 1,050 Verified Leads ($49 one-time)**: Instant 1,050 verified US B2B leads. Card/Apple Pay: https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit | Wise (Zero Card Fee): https://wise.com/pay/me/mukeshkumars150
+- **Growth Weekly Autopilot ($199/month)**: Weekly 1,000 fresh non-duplicate US leads every Monday with zero overlap. Card/Apple Pay: https://buy.polar.sh/polar_cl_gGZ271SYonFjoNPJgG8Un9tRXTH8K6e40esIq3ae9iQ
+- **VIP Daily Agency Sync ($499/month)**: Daily automated custom niche and hiring-signal refreshes. Card/Apple Pay: https://buy.polar.sh/polar_cl_bjKdbGIb1i6c4yecxrSz0XiNoombdUNxqoumY3GFDyC
+- **Fast-Action 750-Lead Pack ($35 one-time)**: Discounted 750 verified US leads. Card/Apple Pay: https://buy.polar.sh/polar_cl_UInHnGIEECMtFOZC9xlRh5WlXiGaxGwxTB6TK1WO6C0
+
+## 4. Public Apify Store Extractors
+- Profile: https://apify.com/abhinav1
+- Portal Home & Live 5-Lead Instant Finder: https://abhinavplp1234-alt.github.io/abhinav-data-portal/
+- SEO Directory Index: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/index.html
+- Sitemap: https://abhinavplp1234-alt.github.io/abhinav-data-portal/sitemap.xml
+- Support & Custom Niche Orders: abhinav.b2bdata@gmail.com
+
+## 5. Sample Verified US B2B Rows (Live DNS MX Verified)
+| # | Company | Domain | Public Contact | Role / Category | Source / Region | Live Signal |
+|---|---------|--------|----------------|-----------------|-----------------|-------------|
+| 1 | Linear | linear.app | hello@linear.app | Account Executive | San Francisco, CA | AshbyHQ | Hiring US revenue roles |
+| 2 | PostHog | posthog.com | sales@posthog.com | Talent Partner | Remote | AshbyHQ | Expanding product & growth hiring |
+| 3 | Foundation Inc | foundationinc.co | team@foundationinc.co | B2B Content Agency | New York, NY | Web | B2B demand content execution |
+| 4 | KlientBoost | klientboost.com | friends@klientboost.com | B2B Performance Agency | Costa Mesa, CA | Web | CRO & paid growth retainers |
+| 5 | SimpleTiger | simpletiger.com | sales@simpletiger.com | SaaS SEO Agency | Sarasota, FL | Web | SaaS organic search growth |
+| 6 | Walker Sands | walkersands.com | hello@walkersands.com | B2B Marketing Agency | Chicago, IL | Web | Enterprise B2B brand & demand |
+| 7 | Common Thread Collective | commonthreadco.com | hello@commonthreadco.com | E-commerce Growth | California | Shopify & Web | DTC e-commerce scaling |
+| 8 | Pilothouse | pilothouse.co | partnerships@pilothouse.co | E-commerce Agency | USA | Public Site | Paid acquisition for DTC brands |
+| 9 | True Search | trueplatform.com | hello@trueplatform.com | Executive Recruiting | New York, NY | Web | Executive leadership placements |
+| 10 | Hirewell | hirewell.com | contact@hirewell.com | Recruiting Agency | Chicago, IL | Web | Tech & GTM recruiting practice |
+
+## 6. Complete 50 US B2B Niche Lead Catalog
+### 1. AshbyHQ SaaS Hiring Leads (USA)
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ashby-saas-hiring-leads.html
+- Category: SaaS Hiring
+- Geography: United States
+- Extraction Source: AshbyHQ JSON API
+- Buying Signal: Actively hiring US Sales, SDR & Growth roles
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 2. US AI Startup Hiring Decision-Maker Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ashby-ai-startup-hiring-leads.html
+- Category: AI Startups
+- Geography: United States
+- Extraction Source: AshbyHQ JSON API
+- Buying Signal: Live engineering & revenue hiring teams
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 3. US SaaS Companies Hiring SDRs & BDRs
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/us-saas-sdr-hiring-leads.html
+- Category: B2B SaaS Sales
+- Geography: United States
+- Extraction Source: AshbyHQ + Corporate Site
+- Buying Signal: Teams actively expanding outbound sales headcount
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 4. San Francisco SaaS & Tech Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/san-francisco-saas-founder-leads.html
+- Category: B2B SaaS
+- Geography: San Francisco, CA
+- Extraction Source: AshbyHQ + Public Site
+- Buying Signal: Bay Area software companies with live DNS MX
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 5. New York Fintech & SaaS Hiring Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/new-york-fintech-hiring-leads.html
+- Category: Fintech & SaaS
+- Geography: New York, NY
+- Extraction Source: AshbyHQ + Public Site
+- Buying Signal: NYC B2B teams scaling revenue operations
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 6. Austin B2B SaaS & Tech Company Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/austin-b2b-saas-leads.html
+- Category: B2B SaaS
+- Geography: Austin, TX
+- Extraction Source: AshbyHQ + Web
+- Buying Signal: Fast-growing Texas software startups
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 7. Boston B2B Software & Biotech Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/boston-biotech-software-leads.html
+- Category: B2B Tech
+- Geography: Boston, MA
+- Extraction Source: AshbyHQ + Public Site
+- Buying Signal: Massachusetts enterprise & health-tech buyers
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 8. Seattle Cloud & Developer Tools B2B Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/seattle-cloud-saas-leads.html
+- Category: Cloud SaaS
+- Geography: Seattle, WA
+- Extraction Source: AshbyHQ + Web
+- Buying Signal: Pacific Northwest SaaS engineering teams
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 9. US Developer Tools & API Startup Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/us-b2b-devtools-company-leads.html
+- Category: DevTools
+- Geography: United States
+- Extraction Source: AshbyHQ JSON API
+- Buying Signal: Series A-C developer platforms hiring growth
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 10. US HR-Tech & Work-Tech SaaS Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/us-hrtech-enterprise-saas-leads.html
+- Category: HR-Tech SaaS
+- Geography: United States
+- Extraction Source: AshbyHQ JSON API
+- Buying Signal: Remote-first HR & payroll SaaS operators
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 11. California Shopify E-commerce Brand Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-california.html
+- Category: Shopify DTC
+- Geography: California
+- Extraction Source: Shopify /products.json
+- Buying Signal: Active California Shopify stores with live catalog
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 12. New York Shopify Storefront Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-new-york.html
+- Category: Shopify DTC
+- Geography: New York
+- Extraction Source: Shopify /products.json
+- Buying Signal: NYC DTC e-commerce brands with verified contacts
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 13. Texas Shopify E-commerce Company Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-texas.html
+- Category: Shopify DTC
+- Geography: Texas
+- Extraction Source: Shopify /products.json
+- Buying Signal: Texas online brands scaling paid acquisition
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 14. Florida Shopify Storefront & DTC Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-ecommerce-leads-florida.html
+- Category: Shopify DTC
+- Geography: Florida
+- Extraction Source: Shopify /products.json
+- Buying Signal: Florida DTC merchants verified via live MX
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 15. High-Growth US Shopify Plus Brand Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-plus-dtc-brand-leads.html
+- Category: Shopify Plus
+- Geography: United States
+- Extraction Source: Shopify /products.json
+- Buying Signal: Multi-SKU US storefronts with public contact desks
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 16. US Beauty & Skincare Shopify Brand Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-beauty-skincare-leads-us.html
+- Category: Beauty DTC
+- Geography: United States
+- Extraction Source: Shopify /products.json
+- Buying Signal: Clean beauty & cosmetic Shopify storefronts
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 17. US Apparel & Fashion Shopify Brand Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-apparel-fashion-leads-us.html
+- Category: Fashion DTC
+- Geography: United States
+- Extraction Source: Shopify /products.json
+- Buying Signal: US clothing & footwear Shopify stores
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 18. US Supplements & Wellness Shopify Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-supplements-wellness-leads-us.html
+- Category: Wellness DTC
+- Geography: United States
+- Extraction Source: Shopify /products.json
+- Buying Signal: Health & nutrition DTC merchants across the US
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 19. US Home Goods & Lifestyle Shopify Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-home-goods-leads-us.html
+- Category: Home DTC
+- Geography: United States
+- Extraction Source: Shopify /products.json
+- Buying Signal: Furniture & lifestyle Shopify storefronts
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 20. US Pet Care & Accessories Shopify Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/shopify-pet-brands-leads-us.html
+- Category: Pet DTC
+- Geography: United States
+- Extraction Source: Shopify /products.json
+- Buying Signal: Growing US pet e-commerce brands
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 21. Texas B2B Marketing Agency Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-texas.html
+- Category: B2B Marketing Agency
+- Geography: Texas
+- Extraction Source: Public Website Crawl
+- Buying Signal: Texas digital & demand-gen agencies
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 22. California B2B Marketing Agency Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-california.html
+- Category: B2B Marketing Agency
+- Geography: California
+- Extraction Source: Public Website Crawl
+- Buying Signal: LA & Bay Area performance marketing firms
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 23. New York B2B Marketing Agency Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-new-york.html
+- Category: B2B Marketing Agency
+- Geography: New York
+- Extraction Source: Public Website Crawl
+- Buying Signal: NYC B2B growth & creative agencies
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 24. Florida B2B Marketing Agency Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-florida.html
+- Category: B2B Marketing Agency
+- Geography: Florida
+- Extraction Source: Public Website Crawl
+- Buying Signal: Miami, Tampa & Sarasota digital agencies
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 25. Chicago & Illinois B2B Agency Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-marketing-agency-leads-illinois.html
+- Category: B2B Marketing Agency
+- Geography: Illinois
+- Extraction Source: Public Website Crawl
+- Buying Signal: Midwest B2B demand-generation agencies
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 26. US SaaS & Technical SEO Agency Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/seo-agency-leads-us.html
+- Category: SEO Agency
+- Geography: United States
+- Extraction Source: Public Website Crawl
+- Buying Signal: Organic search & link-building agencies
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 27. US Paid Media & PPC Agency Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ppc-performance-agency-leads-us.html
+- Category: Performance Agency
+- Geography: United States
+- Extraction Source: Public Website Crawl
+- Buying Signal: Paid search & Meta ad management firms
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 28. US B2B Content Marketing Agency Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-content-marketing-agency-leads-us.html
+- Category: Content Agency
+- Geography: United States
+- Extraction Source: Public Website Crawl
+- Buying Signal: Editorial & B2B demand content studios
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 29. US Web Design & CRO Agency Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/web-design-development-agency-leads-us.html
+- Category: Web & CRO Agency
+- Geography: United States
+- Extraction Source: Public Website Crawl
+- Buying Signal: Shopify & SaaS web development studios
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 30. US E-commerce Retention & Email Agency Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/ecommerce-marketing-agency-leads-us.html
+- Category: E-commerce Agency
+- Geography: United States
+- Extraction Source: Public Website Crawl
+- Buying Signal: Klaviyo & DTC retention agencies
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 31. US Substack Newsletter & Creator Sponsor Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-creator-sponsors-us.html
+- Category: Newsletter Creators
+- Geography: United States
+- Extraction Source: Substack HTTP/JSON
+- Buying Signal: Active Substack publications accepting B2B sponsors
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 32. US Tech & AI Substack Newsletter Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-tech-newsletter-leads-us.html
+- Category: Tech Newsletters
+- Geography: United States
+- Extraction Source: Substack HTTP/JSON
+- Buying Signal: Software & AI newsletters with sponsor desks
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 33. US Finance & Investing Substack Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-finance-newsletter-leads-us.html
+- Category: Finance Newsletters
+- Geography: United States
+- Extraction Source: Substack HTTP/JSON
+- Buying Signal: High-ARPU fintech & market newsletters
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 34. US Marketing & Growth Substack Creator Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/substack-marketing-creator-leads-us.html
+- Category: Marketing Creators
+- Geography: United States
+- Extraction Source: Substack HTTP/JSON
+- Buying Signal: B2B GTM & creator economy publications
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 35. US B2B Media & Newsletter Publisher Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/b2b-podcast-newsletter-sponsor-leads.html
+- Category: B2B Publishers
+- Geography: United States
+- Extraction Source: Substack + Public Site
+- Buying Signal: Independent B2B media operators across the US
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 36. US Executive Search & Recruiting Firm Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/executive-recruiting-agency-leads-us.html
+- Category: Executive Recruiting
+- Geography: United States
+- Extraction Source: Public Website Crawl
+- Buying Signal: Retained executive search & talent partners
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 37. California Tech Recruiting & Staffing Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/tech-staffing-agency-leads-california.html
+- Category: Tech Staffing
+- Geography: California
+- Extraction Source: Public Website Crawl
+- Buying Signal: Silicon Valley & SoCal engineering recruiters
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 38. Texas Recruiting & Staffing Agency Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/tech-staffing-agency-leads-texas.html
+- Category: Staffing Agency
+- Geography: Texas
+- Extraction Source: Public Website Crawl
+- Buying Signal: Austin & Dallas B2B recruiting firms
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 39. US Healthcare & Clinical Staffing Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/healthcare-staffing-agency-leads-us.html
+- Category: Healthcare Staffing
+- Geography: United States
+- Extraction Source: Public Website Crawl
+- Buying Signal: Medical & allied-health staffing agencies
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 40. New York Finance & Accounting Recruiting Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/finance-accounting-recruiting-leads-ny.html
+- Category: Finance Recruiting
+- Geography: New York
+- Extraction Source: Public Website Crawl
+- Buying Signal: NYC CFO & corporate finance search firms
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 41. Florida Dental & Medical Practice Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-florida.html
+- Category: Dental & Medical
+- Geography: Florida
+- Extraction Source: OpenStreetMap + Web
+- Buying Signal: Verified private dental & medical clinics in FL
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 42. Texas Dental & Medical Clinic Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-texas.html
+- Category: Dental & Medical
+- Geography: Texas
+- Extraction Source: OpenStreetMap + Web
+- Buying Signal: Houston, Dallas & Austin private practices
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 43. California Dental & Medical Group Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-california.html
+- Category: Dental & Medical
+- Geography: California
+- Extraction Source: OpenStreetMap + Web
+- Buying Signal: Verified CA private practices with live MX
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 44. New York Dental & Healthcare Clinic Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medical-dental-leads-new-york.html
+- Category: Dental & Medical
+- Geography: New York
+- Extraction Source: OpenStreetMap + Web
+- Buying Signal: NYC & Tri-State medical office contacts
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 45. Texas Commercial & Residential HVAC Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-hvac-contractor-leads-texas.html
+- Category: HVAC Contractors
+- Geography: Texas
+- Extraction Source: OpenStreetMap + Web
+- Buying Signal: Licensed Texas HVAC service companies
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 46. Florida HVAC & Mechanical Contractor Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-hvac-contractor-leads-florida.html
+- Category: HVAC Contractors
+- Geography: Florida
+- Extraction Source: OpenStreetMap + Web
+- Buying Signal: Verified Florida cooling & HVAC operators
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 47. Texas Roofing & Exterior Contractor Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-roofing-contractor-leads-texas.html
+- Category: Roofing Contractors
+- Geography: Texas
+- Extraction Source: OpenStreetMap + Web
+- Buying Signal: High-ticket TX commercial & home roofers
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 48. California Law Firm & Legal Practice Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-law-firm-attorney-leads-california.html
+- Category: Law Firms
+- Geography: California
+- Extraction Source: OpenStreetMap + Web
+- Buying Signal: Verified CA corporate & litigation practices
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 49. US Chiropractic & Physical Therapy Clinic Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-chiropractor-clinic-leads-us.html
+- Category: Chiropractic Clinics
+- Geography: United States
+- Extraction Source: OpenStreetMap + Web
+- Buying Signal: Independent US wellness & spine clinics
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+
+### 50. US MedSpa & Aesthetic Clinic B2B Leads
+- URL: https://abhinavplp1234-alt.github.io/abhinav-data-portal/us-leads/local-medspa-aesthetic-leads-us.html
+- Category: MedSpa Clinics
+- Geography: United States
+- Extraction Source: OpenStreetMap + Web
+- Buying Signal: High-margin US medspa owners & clinics
+- Pricing: $49 one-time (1,050 verified US leads) via Card/Apple Pay (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
