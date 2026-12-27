@@ -778,7 +778,7 @@
               <input id="checkout-country-select" type="hidden" value="US" />
               <div data-combo-trigger="true" class="relative flex items-center rounded-lg border border-white/15 bg-white/[0.04] px-3 py-2 focus-within:border-white/50 transition-colors">
                 <i data-lucide="globe" class="w-3.5 h-3.5 text-zinc-400 mr-2 shrink-0"></i>
-                <input id="checkout-country-input" type="text" role="combobox" aria-label="Billing Country or Region" aria-expanded="false" aria-autocomplete="list" aria-controls="checkout-country-listbox" autocomplete="off" spellcheck="false" value="United States (America)" placeholder="Type country (e.g. India, USA, UK)..." class="w-full bg-transparent text-[13px] text-white placeholder-zinc-500 focus:outline-none pr-6" />
+                <input id="checkout-country-input" type="text" role="combobox" aria-label="Billing Country or Region" aria-expanded="false" aria-autocomplete="list" aria-controls="checkout-country-listbox" autocomplete="off" spellcheck="false" value="United States" placeholder="Type country (e.g. United States, India, UK)..." class="w-full bg-transparent text-[13px] text-white placeholder-zinc-500 focus:outline-none pr-6" />
                 <button id="checkout-country-toggle" type="button" tabindex="-1" aria-label="Toggle billing country list" class="absolute right-1.5 text-zinc-400 hover:text-white p-1 cursor-pointer">
                   <i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
                 </button>
@@ -861,30 +861,38 @@
           </button>
         </div>
 
-        <p class="mt-3 text-xs leading-relaxed text-zinc-400">Blocked by a corporate firewall or missing the attachment? Enter your purchase email below to re-trigger your VIP Data Room &amp; UTF-8 BOM CSV immediately.</p>
+        <p class="mt-3 text-xs leading-relaxed text-zinc-400">Typo in your checkout email or blocked by a corporate firewall? Enter your Polar Order ID or Wise Payer Name plus your NEW correct delivery email to verify payment &amp; unlock your VIP Data Room instantly on screen.</p>
 
         <form id="resend-form" class="mt-4 space-y-3" novalidate>
+          <input id="resend-claim-token" type="hidden" value="" />
           <div>
-            <label for="resend-email-input" class="block mono text-[10px] tracking-[0.14em] uppercase text-zinc-400 mb-1.5">Purchase Email</label>
-            <input id="resend-email-input" type="email" required autocomplete="email" value="sales@chronos.agency" placeholder="you@company.com" class="w-full rounded-lg border border-white/15 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-white/50" />
+            <label for="resend-order-input" class="block mono text-[10px] tracking-[0.14em] uppercase text-zinc-400 mb-1.5">Polar Order ID or Wise Payer Name</label>
+            <input id="resend-order-input" type="text" value="AD-A0E2" placeholder="e.g. #AD-9001, ord_..., or Wise Payer Name" class="w-full rounded-lg border border-white/15 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-white/50" />
           </div>
           <div>
-            <label for="resend-order-input" class="block mono text-[10px] tracking-[0.14em] uppercase text-zinc-400 mb-1.5">Order / Polar Receipt ID (Optional)</label>
-            <input id="resend-order-input" type="text" value="AD-A0E2" placeholder="e.g. #AD-9001 or Polar Receipt ID" class="w-full rounded-lg border border-white/15 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-white/50" />
+            <label for="resend-email-input" class="block mono text-[10px] tracking-[0.14em] uppercase text-zinc-400 mb-1.5">NEW / Correct Delivery Email</label>
+            <input id="resend-email-input" type="email" required autocomplete="email" value="" placeholder="you@company.com" class="w-full rounded-lg border border-white/15 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-white/50" />
           </div>
-          <p id="resend-error" class="hidden mono text-[11px] text-zinc-300">Please enter the valid email address used at checkout.</p>
+          <p id="resend-error" class="hidden mono text-[11px] text-zinc-300">Please enter a valid NEW delivery email address.</p>
           <button id="resend-submit-btn" type="submit" class="btn-white w-full inline-flex items-center justify-center gap-2 px-5 py-3 text-[13px] font-semibold tracking-tight cursor-pointer">
             <span class="shimmer"></span>
-            <span class="relative z-[2]">Re-Send Pack &amp; VIP Data Room &rarr;</span>
+            <span class="relative z-[2]">Verify Order &amp; Unlock VIP Data Room &rarr;</span>
           </button>
         </form>
 
         <div id="resend-status" class="hidden mt-4 rounded-xl border border-white/15 bg-white/[0.04] p-4 space-y-3">
+          <div id="resend-claim-badge" class="hidden inline-flex items-center gap-1.5 rounded-full border border-emerald-400/40 bg-emerald-500/15 px-2.5 py-0.5 mono text-[10px] font-semibold text-emerald-300">PAYMENT VERIFIED</div>
           <p id="resend-status-text" class="text-xs leading-relaxed text-zinc-200"></p>
-          <div class="flex flex-wrap items-center gap-3">
-            <a id="resend-mailto-link" href="mailto:abhinav.b2bdata@gmail.com?subject=RESEND%20ORDER%20AD-A0E2" class="btn-white inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold">
+          <div id="claim-dataroom-wrap" class="hidden space-y-2 pt-1">
+            <a id="claim-dataroom-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-white w-full inline-flex items-center justify-center gap-2 px-5 py-3 text-xs font-semibold">
               <span class="shimmer"></span>
-              <span class="relative z-[2]">Open Pre-Filled Instant Re-Send Email &rarr;</span>
+              <span class="relative z-[2]">Open Unlocked VIP Client Data Room &rarr;</span>
+            </a>
+            <p id="claim-dataroom-meta" class="mono text-[10.5px] text-zinc-400 text-center"></p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <a id="resend-mailto-link" href="mailto:abhinav.b2bdata@gmail.com?subject=RESEND%20ORDER%20AD-A0E2" class="btn-ghost inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold">
+              <span>Open Pre-Filled Instant Re-Send Email &rarr;</span>
             </a>
             <a href="https://polar.sh/purchases" target="_blank" rel="noopener noreferrer" class="mono text-[11px] text-zinc-400 hover:text-white underline decoration-white/25 underline-offset-4">Polar Receipt Portal</a>
           </div>
@@ -1271,7 +1279,7 @@
       };
 
 
-      var CHECKOUT_COUNTRIES = [{"value":"US","code":"US","label":"United States (America)","aliases":"america usa us united states of america north america u.s.a u.s","priority":10,"hint":"US Cards, Apple Pay, Google Pay & USD ACH/Wise supported"},{"value":"IN","code":"IN","label":"India","aliases":"in bharat ind inr india jaipur mumbai delhi bengaluru bangalore","priority":10,"hint":"India Intl Cards supported • Wise INR / USD (Zero Card Fee)"},{"value":"GB","code":"GB","label":"United Kingdom (UK)","aliases":"uk gb great britain britain england scotland wales gbp london","priority":9,"hint":"UK Cards, Apple Pay & GBP Faster Payments via Wise supported"},{"value":"CA","code":"CA","label":"Canada","aliases":"ca cad canada toronto vancouver montreal","priority":9,"hint":"Canada Cards, Apple Pay & CAD/USD Wise transfer supported"},{"value":"AU","code":"AU","label":"Australia","aliases":"au aud australia sydney melbourne","priority":9,"hint":"Australia Cards, Apple Pay & AUD/USD PayID/Wise supported"},{"value":"DE","code":"DE","label":"Germany","aliases":"de deutschland germany eur berlin munich eu europe","priority":8,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"SG","code":"SG","label":"Singapore","aliases":"sg sgd singapore apac","priority":8,"hint":"Singapore Cards, Apple Pay & SGD/USD FAST via Wise supported"},{"value":"AE","code":"UAE","label":"United Arab Emirates (UAE)","aliases":"ae uae arab emirates dubai abu dhabi middle east","priority":8,"hint":"UAE Cards, Apple Pay & AED/USD Wise transfer supported"},{"value":"FR","code":"FR","label":"France","aliases":"fr france paris eur eu europe","priority":7,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"NL","code":"NL","label":"Netherlands","aliases":"nl netherlands holland amsterdam eur eu europe","priority":7,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"IE","code":"IE","label":"Ireland","aliases":"ie ireland dublin eur eu europe","priority":7,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"CH","code":"CH","label":"Switzerland","aliases":"ch switzerland schweiz zurich geneva chf","priority":7,"hint":"Swiss Cards, Apple Pay & CHF/EUR Wise supported"},{"value":"ES","code":"ES","label":"Spain","aliases":"es spain espana madrid barcelona eur eu","priority":6,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"IT","code":"IT","label":"Italy","aliases":"it italy italia milan rome eur eu","priority":6,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"SE","code":"SE","label":"Sweden","aliases":"se sweden stockholm sek nordic eu","priority":6,"hint":"EU Cards, Apple Pay & SEK/EUR Wise supported"},{"value":"NO","code":"NO","label":"Norway","aliases":"no norway oslo nok nordic","priority":6,"hint":"Nordic Cards, Apple Pay & NOK/USD Wise supported"},{"value":"DK","code":"DK","label":"Denmark","aliases":"dk denmark copenhagen dkk nordic eu","priority":6,"hint":"EU Cards, Apple Pay & DKK/EUR Wise supported"},{"value":"FI","code":"FI","label":"Finland","aliases":"fi finland helsinki eur nordic eu","priority":5,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"BE","code":"BE","label":"Belgium","aliases":"be belgium brussels eur eu","priority":5,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"AT","code":"AT","label":"Austria","aliases":"at austria osterreich vienna eur eu","priority":5,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"PT","code":"PT","label":"Portugal","aliases":"pt portugal lisbon eur eu","priority":5,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"PL","code":"PL","label":"Poland","aliases":"pl poland warsaw pln eur eu","priority":5,"hint":"EU Cards, Apple Pay & PLN/EUR Wise supported"},{"value":"IL","code":"IL","label":"Israel","aliases":"il israel tel aviv ils","priority":6,"hint":"Intl Cards, Apple Pay & Wise USD transfer supported"},{"value":"NZ","code":"NZ","label":"New Zealand","aliases":"nz new zealand auckland nzd","priority":6,"hint":"NZ Cards, Apple Pay & NZD/USD Wise supported"},{"value":"JP","code":"JP","label":"Japan","aliases":"jp japan tokyo jpy apac","priority":6,"hint":"Japan Cards, Apple Pay & JPY/USD Wise supported"},{"value":"KR","code":"KR","label":"South Korea","aliases":"kr south korea seoul krw apac","priority":5,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"HK","code":"HK","label":"Hong Kong","aliases":"hk hong kong hkd apac","priority":5,"hint":"Intl Cards & HKD/USD Wise supported"},{"value":"TW","code":"TW","label":"Taiwan","aliases":"tw taiwan taipei twd apac","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"MY","code":"MY","label":"Malaysia","aliases":"my malaysia kuala lumpur myr apac","priority":5,"hint":"Intl Cards & MYR/USD Wise supported"},{"value":"ID","code":"ID","label":"Indonesia","aliases":"id indonesia jakarta idr apac","priority":5,"hint":"Intl Cards & IDR/USD Wise supported"},{"value":"PH","code":"PH","label":"Philippines","aliases":"ph philippines manila php apac","priority":5,"hint":"Intl Cards & PHP/USD Wise supported"},{"value":"TH","code":"TH","label":"Thailand","aliases":"th thailand bangkok thb apac","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"VN","code":"VN","label":"Vietnam","aliases":"vn vietnam hanoi ho chi minh vnd apac","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"BR","code":"BR","label":"Brazil","aliases":"br brazil brasil sao paulo brl latam","priority":5,"hint":"Intl Cards & BRL/USD Wise transfer supported"},{"value":"MX","code":"MX","label":"Mexico","aliases":"mx mexico ciudad mexico mxn latam","priority":5,"hint":"Intl Cards & MXN/USD Wise transfer supported"},{"value":"AR","code":"AR","label":"Argentina","aliases":"ar argentina buenos aires ars latam","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"CL","code":"CL","label":"Chile","aliases":"cl chile santiago clp latam","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"CO","code":"CO","label":"Colombia","aliases":"co colombia bogota cop latam","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"SA","code":"SA","label":"Saudi Arabia","aliases":"sa saudi arabia ksa riyadh sar middle east","priority":5,"hint":"Intl Cards, Apple Pay & Wise USD supported"},{"value":"QA","code":"QA","label":"Qatar","aliases":"qa qatar doha qar middle east","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"KW","code":"KW","label":"Kuwait","aliases":"kw kuwait kwd middle east","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"ZA","code":"ZA","label":"South Africa","aliases":"za south africa cape town johannesburg zar africa","priority":5,"hint":"Intl Cards & ZAR/USD Wise supported"},{"value":"NG","code":"NG","label":"Nigeria","aliases":"ng nigeria lagos ngn africa","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"KE","code":"KE","label":"Kenya","aliases":"ke kenya nairobi kes africa","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"EG","code":"EG","label":"Egypt","aliases":"eg egypt cairo egp mena","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"TR","code":"TR","label":"Turkey","aliases":"tr turkey turkiye istanbul try","priority":4,"hint":"Intl Cards & TRY/USD Wise supported"},{"value":"CZ","code":"CZ","label":"Czechia (Czech Republic)","aliases":"cz czechia czech republic prague czk eu","priority":4,"hint":"EU Cards & CZK/EUR Wise supported"},{"value":"RO","code":"RO","label":"Romania","aliases":"ro romania bucharest ron eu","priority":4,"hint":"EU Cards & RON/EUR Wise supported"},{"value":"HU","code":"HU","label":"Hungary","aliases":"hu hungary budapest huf eu","priority":4,"hint":"EU Cards & HUF/EUR Wise supported"},{"value":"GR","code":"GR","label":"Greece","aliases":"gr greece athens eur eu","priority":4,"hint":"EU Cards & EUR SEPA via Wise supported"},{"value":"EE","code":"EE","label":"Estonia","aliases":"ee estonia tallinn eur eu baltic","priority":4,"hint":"EU Cards & EUR SEPA via Wise supported"},{"value":"LT","code":"LT","label":"Lithuania","aliases":"lt lithuania vilnius eur eu baltic","priority":4,"hint":"EU Cards & EUR SEPA via Wise supported"},{"value":"LV","code":"LV","label":"Latvia","aliases":"lv latvia riga eur eu baltic","priority":4,"hint":"EU Cards & EUR SEPA via Wise supported"},{"value":"UA","code":"UA","label":"Ukraine","aliases":"ua ukraine kyiv uah europe","priority":4,"hint":"Intl Cards & UAH/USD Wise supported"},{"value":"PK","code":"PK","label":"Pakistan","aliases":"pk pakistan lahore karachi pkr","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"BD","code":"BD","label":"Bangladesh","aliases":"bd bangladesh dhaka bdt","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"LK","code":"LK","label":"Sri Lanka","aliases":"lk sri lanka colombo lkr","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"OTHER","code":"GLB","label":"Other Country / Global","aliases":"other global international rest of world worldwide","priority":1,"hint":"Intl Cards, Apple Pay & Wise USD transfer supported"}];
+      var CHECKOUT_COUNTRIES = [{"value":"US","code":"US","label":"United States","aliases":"america usa us united states of america united states north america u.s.a u.s","priority":10,"hint":"US Cards, Apple Pay, Google Pay & USD ACH/Wise supported"},{"value":"IN","code":"IN","label":"India","aliases":"in bharat ind inr india jaipur mumbai delhi bengaluru bangalore","priority":10,"hint":"India Intl Cards supported • Wise INR / USD (Zero Card Fee)"},{"value":"GB","code":"GB","label":"United Kingdom (UK)","aliases":"uk gb great britain britain england scotland wales gbp london","priority":9,"hint":"UK Cards, Apple Pay & GBP Faster Payments via Wise supported"},{"value":"CA","code":"CA","label":"Canada","aliases":"ca cad canada toronto vancouver montreal","priority":9,"hint":"Canada Cards, Apple Pay & CAD/USD Wise transfer supported"},{"value":"AU","code":"AU","label":"Australia","aliases":"au aud australia sydney melbourne","priority":9,"hint":"Australia Cards, Apple Pay & AUD/USD PayID/Wise supported"},{"value":"DE","code":"DE","label":"Germany","aliases":"de deutschland germany eur berlin munich eu europe","priority":8,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"SG","code":"SG","label":"Singapore","aliases":"sg sgd singapore apac","priority":8,"hint":"Singapore Cards, Apple Pay & SGD/USD FAST via Wise supported"},{"value":"AE","code":"UAE","label":"United Arab Emirates (UAE)","aliases":"ae uae arab emirates dubai abu dhabi middle east","priority":8,"hint":"UAE Cards, Apple Pay & AED/USD Wise transfer supported"},{"value":"FR","code":"FR","label":"France","aliases":"fr france paris eur eu europe","priority":7,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"NL","code":"NL","label":"Netherlands","aliases":"nl netherlands holland amsterdam eur eu europe","priority":7,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"IE","code":"IE","label":"Ireland","aliases":"ie ireland dublin eur eu europe","priority":7,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"CH","code":"CH","label":"Switzerland","aliases":"ch switzerland schweiz zurich geneva chf","priority":7,"hint":"Swiss Cards, Apple Pay & CHF/EUR Wise supported"},{"value":"ES","code":"ES","label":"Spain","aliases":"es spain espana madrid barcelona eur eu","priority":6,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"IT","code":"IT","label":"Italy","aliases":"it italy italia milan rome eur eu","priority":6,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"SE","code":"SE","label":"Sweden","aliases":"se sweden stockholm sek nordic eu","priority":6,"hint":"EU Cards, Apple Pay & SEK/EUR Wise supported"},{"value":"NO","code":"NO","label":"Norway","aliases":"no norway oslo nok nordic","priority":6,"hint":"Nordic Cards, Apple Pay & NOK/USD Wise supported"},{"value":"DK","code":"DK","label":"Denmark","aliases":"dk denmark copenhagen dkk nordic eu","priority":6,"hint":"EU Cards, Apple Pay & DKK/EUR Wise supported"},{"value":"FI","code":"FI","label":"Finland","aliases":"fi finland helsinki eur nordic eu","priority":5,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"BE","code":"BE","label":"Belgium","aliases":"be belgium brussels eur eu","priority":5,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"AT","code":"AT","label":"Austria","aliases":"at austria osterreich vienna eur eu","priority":5,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"PT","code":"PT","label":"Portugal","aliases":"pt portugal lisbon eur eu","priority":5,"hint":"EU Cards, Apple Pay & EUR SEPA via Wise supported"},{"value":"PL","code":"PL","label":"Poland","aliases":"pl poland warsaw pln eur eu","priority":5,"hint":"EU Cards, Apple Pay & PLN/EUR Wise supported"},{"value":"IL","code":"IL","label":"Israel","aliases":"il israel tel aviv ils","priority":6,"hint":"Intl Cards, Apple Pay & Wise USD transfer supported"},{"value":"NZ","code":"NZ","label":"New Zealand","aliases":"nz new zealand auckland nzd","priority":6,"hint":"NZ Cards, Apple Pay & NZD/USD Wise supported"},{"value":"JP","code":"JP","label":"Japan","aliases":"jp japan tokyo jpy apac","priority":6,"hint":"Japan Cards, Apple Pay & JPY/USD Wise supported"},{"value":"KR","code":"KR","label":"South Korea","aliases":"kr south korea seoul krw apac","priority":5,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"HK","code":"HK","label":"Hong Kong","aliases":"hk hong kong hkd apac","priority":5,"hint":"Intl Cards & HKD/USD Wise supported"},{"value":"TW","code":"TW","label":"Taiwan","aliases":"tw taiwan taipei twd apac","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"MY","code":"MY","label":"Malaysia","aliases":"my malaysia kuala lumpur myr apac","priority":5,"hint":"Intl Cards & MYR/USD Wise supported"},{"value":"ID","code":"ID","label":"Indonesia","aliases":"id indonesia jakarta idr apac","priority":5,"hint":"Intl Cards & IDR/USD Wise supported"},{"value":"PH","code":"PH","label":"Philippines","aliases":"ph philippines manila php apac","priority":5,"hint":"Intl Cards & PHP/USD Wise supported"},{"value":"TH","code":"TH","label":"Thailand","aliases":"th thailand bangkok thb apac","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"VN","code":"VN","label":"Vietnam","aliases":"vn vietnam hanoi ho chi minh vnd apac","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"BR","code":"BR","label":"Brazil","aliases":"br brazil brasil sao paulo brl latam","priority":5,"hint":"Intl Cards & BRL/USD Wise transfer supported"},{"value":"MX","code":"MX","label":"Mexico","aliases":"mx mexico ciudad mexico mxn latam","priority":5,"hint":"Intl Cards & MXN/USD Wise transfer supported"},{"value":"AR","code":"AR","label":"Argentina","aliases":"ar argentina buenos aires ars latam","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"CL","code":"CL","label":"Chile","aliases":"cl chile santiago clp latam","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"CO","code":"CO","label":"Colombia","aliases":"co colombia bogota cop latam","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"SA","code":"SA","label":"Saudi Arabia","aliases":"sa saudi arabia ksa riyadh sar middle east","priority":5,"hint":"Intl Cards, Apple Pay & Wise USD supported"},{"value":"QA","code":"QA","label":"Qatar","aliases":"qa qatar doha qar middle east","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"KW","code":"KW","label":"Kuwait","aliases":"kw kuwait kwd middle east","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"ZA","code":"ZA","label":"South Africa","aliases":"za south africa cape town johannesburg zar africa","priority":5,"hint":"Intl Cards & ZAR/USD Wise supported"},{"value":"NG","code":"NG","label":"Nigeria","aliases":"ng nigeria lagos ngn africa","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"KE","code":"KE","label":"Kenya","aliases":"ke kenya nairobi kes africa","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"EG","code":"EG","label":"Egypt","aliases":"eg egypt cairo egp mena","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"TR","code":"TR","label":"Turkey","aliases":"tr turkey turkiye istanbul try","priority":4,"hint":"Intl Cards & TRY/USD Wise supported"},{"value":"CZ","code":"CZ","label":"Czechia (Czech Republic)","aliases":"cz czechia czech republic prague czk eu","priority":4,"hint":"EU Cards & CZK/EUR Wise supported"},{"value":"RO","code":"RO","label":"Romania","aliases":"ro romania bucharest ron eu","priority":4,"hint":"EU Cards & RON/EUR Wise supported"},{"value":"HU","code":"HU","label":"Hungary","aliases":"hu hungary budapest huf eu","priority":4,"hint":"EU Cards & HUF/EUR Wise supported"},{"value":"GR","code":"GR","label":"Greece","aliases":"gr greece athens eur eu","priority":4,"hint":"EU Cards & EUR SEPA via Wise supported"},{"value":"EE","code":"EE","label":"Estonia","aliases":"ee estonia tallinn eur eu baltic","priority":4,"hint":"EU Cards & EUR SEPA via Wise supported"},{"value":"LT","code":"LT","label":"Lithuania","aliases":"lt lithuania vilnius eur eu baltic","priority":4,"hint":"EU Cards & EUR SEPA via Wise supported"},{"value":"LV","code":"LV","label":"Latvia","aliases":"lv latvia riga eur eu baltic","priority":4,"hint":"EU Cards & EUR SEPA via Wise supported"},{"value":"UA","code":"UA","label":"Ukraine","aliases":"ua ukraine kyiv uah europe","priority":4,"hint":"Intl Cards & UAH/USD Wise supported"},{"value":"PK","code":"PK","label":"Pakistan","aliases":"pk pakistan lahore karachi pkr","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"BD","code":"BD","label":"Bangladesh","aliases":"bd bangladesh dhaka bdt","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"LK","code":"LK","label":"Sri Lanka","aliases":"lk sri lanka colombo lkr","priority":4,"hint":"Intl Cards & Wise USD transfer supported"},{"value":"OTHER","code":"GLB","label":"Other Country / Global","aliases":"other global international rest of world worldwide","priority":1,"hint":"Intl Cards, Apple Pay & Wise USD transfer supported"}];
       var checkoutCountryHintEl = document.getElementById('checkout-country-hint');
       function updateCheckoutCountryHint(countryItem) {
         if (!checkoutCountryHintEl) return;
@@ -1298,15 +1306,11 @@
         fixedPortal: true,
         emptyMessage: 'No country match — try India, USA, America, UK, Canada',
         onSelect: function (item) {
-          try { localStorage.setItem('ad_buyer_country', item.value); } catch (err) {}
           updateCheckoutCountryHint(item);
         }
       }) : null;
       if (checkoutCountryCombo) {
-        try {
-          var savedCountry = localStorage.getItem('ad_buyer_country');
-          if (savedCountry) checkoutCountryCombo.setValue(savedCountry, false);
-        } catch (err) {}
+        checkoutCountryCombo.setValue('US', false);
         updateCheckoutCountryHint(checkoutCountryCombo.getSelectedItem());
       }
       window.__updateCheckoutCountryHint = function () {
@@ -1468,11 +1472,30 @@
       if (resendOk) resendOk.addEventListener('click', closeResendModal);
       if (resendModal) resendModal.addEventListener('click', function (e) { if (e.target === resendModal) closeResendModal(); });
       if (resendForm) {
-        resendForm.addEventListener('submit', function (e) {
+        var resendClaimTokenInput = document.getElementById('resend-claim-token');
+        var resendClaimBadge = document.getElementById('resend-claim-badge');
+        var claimDataRoomWrap = document.getElementById('claim-dataroom-wrap');
+        var claimDataRoomLink = document.getElementById('claim-dataroom-link');
+        var claimDataRoomMeta = document.getElementById('claim-dataroom-meta');
+        var resendSubmitBtn = document.getElementById('resend-submit-btn');
+
+        try {
+          var qs = new URLSearchParams(window.location.search);
+          var urlClaim = qs.get('claim') || '';
+          var urlTok = qs.get('token') || '';
+          if (urlClaim && resendOrderInput) {
+            resendOrderInput.value = urlClaim;
+            if (resendClaimTokenInput && urlTok) resendClaimTokenInput.value = urlTok;
+            openResendModal();
+          }
+        } catch (err) {}
+
+        resendForm.addEventListener('submit', async function (e) {
           e.preventDefault();
           var em = resendEmailInput ? resendEmailInput.value.trim() : '';
           var ord = resendOrderInput ? resendOrderInput.value.trim() : '';
-          if (!/^[^s@]+@[^s@]+.[^s@]{2,}$/.test(em)) {
+          var tok = resendClaimTokenInput ? resendClaimTokenInput.value.trim() : '';
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)) {
             if (resendError) resendError.classList.remove('hidden');
             if (resendEmailInput) resendEmailInput.focus();
             return;
@@ -1486,20 +1509,53 @@
               requestedAt: new Date().toISOString()
             }));
           } catch (err) {}
+
+          if (claimDataRoomWrap) claimDataRoomWrap.classList.add('hidden');
+          if (resendClaimBadge) resendClaimBadge.classList.add('hidden');
+          if (resendSubmitBtn) resendSubmitBtn.disabled = true;
+
+          var claimResult = null;
           if (window.fetch) {
-            fetch('/api/resend-delivery', {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({ email: em, orderId: ord || '' })
-            }).catch(function () {});
+            var endpoints = ['/api/order-claim', 'https://adsleads.vercel.app/api/order-claim', '/api/resend-delivery'];
+            for (var epIdx = 0; epIdx < endpoints.length; epIdx++) {
+              try {
+                var resp = await fetch(endpoints[epIdx], {
+                  method: 'POST',
+                  headers: { 'Content-Type': 'application/json' },
+                  body: JSON.stringify({ orderOrPayer: ord, newEmail: em, email: em, orderId: ord || '', claimToken: tok })
+                });
+                var ct = (resp.headers && resp.headers.get && resp.headers.get('content-type')) || '';
+                if (ct.indexOf('application/json') !== -1) {
+                  claimResult = await resp.json();
+                  break;
+                }
+              } catch (err) {}
+            }
           }
+          if (resendSubmitBtn) resendSubmitBtn.disabled = false;
+
+          var resolvedEmail = (claimResult && claimResult.deliveryEmail) || em;
+          var resolvedOrder = (claimResult && claimResult.orderId) || ord || 'AD-A0E2';
           if (resendMailtoLink) {
-            var subj = 'RESEND ORDER ' + (ord || 'AD-A0E2') + ' - Instant Re-Delivery';
-            var bodyText = 'Hi Abhinav Data Systems,\n\nPlease re-send my VIP Data Room link and UTF-8 BOM CSV pack immediately.\nPurchase Email: ' + em + '\nOrder / Polar Receipt ID: ' + (ord || 'AD-A0E2') + '\n';
+            var subj = 'CLAIM ORDER ' + resolvedOrder + ' - Instant Delivery (' + resolvedEmail + ')';
+            var bodyText = 'Hi Abhinav Data Systems,\n\nPlease re-send / update delivery for Order ' + resolvedOrder + ' to my correct inbox.\nOrder / Wise Payer: ' + (ord || resolvedOrder) + '\nCorrect Delivery Email: ' + resolvedEmail + '\n';
             resendMailtoLink.setAttribute('href', 'mailto:abhinav.b2bdata@gmail.com?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(bodyText));
           }
-          if (resendStatusText) {
-            resendStatusText.textContent = 'Re-delivery request logged for ' + em + (ord ? ' (Order ' + ord + ')' : '') + '. Our 24/7 Watchdog automatically retries undelivered orders, and you can also click below to fire a priority instant-resend email now.';
+
+          if (claimResult && claimResult.verified) {
+            if (resendClaimBadge) resendClaimBadge.classList.remove('hidden');
+            if (resendStatusText) resendStatusText.textContent = claimResult.message || ('Payment verified for Order #' + resolvedOrder + '. Delivery email set to ' + resolvedEmail + '.');
+            if (claimResult.dataRoomUrl && claimDataRoomWrap && claimDataRoomLink) {
+              claimDataRoomLink.setAttribute('href', claimResult.dataRoomUrl);
+              if (claimDataRoomMeta) claimDataRoomMeta.textContent = (claimResult.tierLabel || 'Starter 1,050 Verified Leads') + ' • Order #' + resolvedOrder + ' • ' + resolvedEmail;
+              claimDataRoomWrap.classList.remove('hidden');
+            }
+          } else {
+            if (resendStatusText) {
+              resendStatusText.textContent = (claimResult && claimResult.error)
+                ? claimResult.error
+                : 'Claim & re-delivery logged for ' + resolvedEmail + (ord ? ' (Order / Payer: ' + ord + ')' : '') + '. Our Watchdog verifies Polar/Wise orders continuously, or click below to send a priority claim email now.';
+            }
           }
           if (resendStatus) resendStatus.classList.remove('hidden');
         });

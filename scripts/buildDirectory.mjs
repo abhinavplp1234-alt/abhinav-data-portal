@@ -752,7 +752,7 @@ function renderDirectoryHubHtml(allEntries) {
     </a>`).join('\n');
 
   const stateComboItems = [
-    { value: '', code: 'ALL', label: 'All 20 US States (Nationwide America)', aliases: 'all usa america nationwide united states', priority: 10 },
+    { value: '', code: 'US', label: 'United States — All 20 States', aliases: 'united states of america united states all usa america nationwide', priority: 10 },
     ...US_STATES_20.map((s, idx) => ({
       value: s.slug,
       code: s.code,
@@ -831,7 +831,7 @@ ${COMBOBOX_CSS}
       <div id="filter-state-combobox" class="ads-combo relative">
         <input id="filter-state" type="hidden" value="" />
         <div data-combo-trigger="true" class="relative flex items-center rounded-xl border border-white/15 bg-black px-3.5 py-2.5 focus-within:border-white/40 transition-colors">
-          <input id="filter-state-input" type="text" role="combobox" aria-label="Filter by US State" aria-expanded="false" aria-autocomplete="list" aria-controls="filter-state-listbox" autocomplete="off" spellcheck="false" value="All 20 US States (Nationwide America)" placeholder="Type state (e.g. Texas, CA, NY)..." class="w-full bg-transparent text-sm text-white placeholder-zinc-500 focus:outline-none pr-6" />
+          <input id="filter-state-input" type="text" role="combobox" aria-label="Filter by US State" aria-expanded="false" aria-autocomplete="list" aria-controls="filter-state-listbox" autocomplete="off" spellcheck="false" value="United States — All 20 States" placeholder="Type state (e.g. Texas, CA, NY)..." class="w-full bg-transparent text-sm text-white placeholder-zinc-500 focus:outline-none pr-6" />
           <button id="filter-state-toggle" type="button" tabindex="-1" aria-label="Toggle US states" class="absolute right-2.5 text-zinc-400 hover:text-white p-1 cursor-pointer">
             <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
           </button>
