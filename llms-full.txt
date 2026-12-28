@@ -11,7 +11,7 @@
 - [Instant Browser CSV Lead Cleaner & Deduplicator](https://adsleads.vercel.app/tools/csv-lead-cleaner.html): Deduplicate email/domain lists, filter role-based/non-US addresses, and export Excel-ready UTF-8 BOM CSV locally in your browser.
 - [Cold Email Spam-Word & CAN-SPAM Compliance Grader](https://adsleads.vercel.app/tools/can-spam-checker.html): Grade your cold outreach subject and copy from 0–100 against spam triggers, word count, and CAN-SPAM requirements.
 - Sitemap: https://adsleads.vercel.app/sitemap.xml
-- Apify Profile (5 Live Actors): https://apify.com/abhinav1
+- Official Website: https://adsleads.vercel.app/
 
 ## 2. Export Deliverables & 3-Layer Zero-Fail Guarantee
 Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h expiry, noindex) containing UTF-8 BOM CSV with `Personalized_Icebreaker`, 1-click Google Sheets copy, Paid P0802 Commercial Invoice, Day-7 +25 bonus leads gift, and our 2x Free Bounce-Replacement Guarantee backed by automatic 7-day retry watchdog coverage.

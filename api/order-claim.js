@@ -208,7 +208,7 @@ async function verifyAgainstPolarApi({ orderOrPayer = '', newEmail = '' }) {
 
 function setCorsHeaders(req, res) {
   const origin = String(req.headers?.origin || '');
-  const allowedOrigin = /^https:\/\/([a-z0-9-]+\.vercel\.app|abhinavplp1234-alt\.github\.io)$/i.test(origin)
+  const allowedOrigin = /^https:\/\/([a-z0-9-]+\.vercel\.app)$/i.test(origin)
     ? origin
     : 'https://adsleads.vercel.app';
   res.setHeader('Access-Control-Allow-Origin', allowedOrigin);

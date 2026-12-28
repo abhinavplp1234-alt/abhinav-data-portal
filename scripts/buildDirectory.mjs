@@ -982,7 +982,7 @@ ${toolsLines}
 - [Growth Weekly Autopilot ($199/month)](${growthUrl})
 - [VIP Daily Agency Sync ($499/month)](${vipUrl})
 - [Wise Zero-Fee Transfer](${wiseUrl})
-- [Apify Store (abhinav1)](https://apify.com/abhinav1)
+- [Abhinav Data Systems Portal](${PORTAL_BASE_URL}/)
 
 ## Compliance & Guarantees
 - Scope: 100% Public US Corporate B2B Data only (CAN-SPAM compliant, robots.txt respected).
@@ -1017,7 +1017,7 @@ ${usLeadsLines}
 - 50 Niche Packs Hub: ${PORTAL_BASE_URL}/us-leads/index.html
 ${toolsLines}
 - Sitemap: ${PORTAL_BASE_URL}/sitemap.xml
-- Apify Profile (5 Live Actors): https://apify.com/abhinav1
+- Official Website: ${PORTAL_BASE_URL}/
 
 ## 2. Export Deliverables & 3-Layer Zero-Fail Guarantee
 Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h expiry, noindex) containing UTF-8 BOM CSV with \`Personalized_Icebreaker\`, 1-click Google Sheets copy, Paid P0802 Commercial Invoice, Day-7 +25 bonus leads gift, and our 2x Free Bounce-Replacement Guarantee backed by automatic 7-day retry watchdog coverage.

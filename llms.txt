@@ -15,7 +15,7 @@ Abhinav Data Systems delivers live (<24h) DNS MX-verified US B2B datasets across
 - [Growth Weekly Autopilot ($199/month)](https://buy.polar.sh/polar_cl_gGZ271SYonFjoNPJgG8Un9tRXTH8K6e40esIq3ae9iQ)
 - [VIP Daily Agency Sync ($499/month)](https://buy.polar.sh/polar_cl_bjKdbGIb1i6c4yecxrSz0XiNoombdUNxqoumY3GFDyC)
 - [Wise Zero-Fee Transfer](https://wise.com/pay/me/mukeshkumars150)
-- [Apify Store (abhinav1)](https://apify.com/abhinav1)
+- [Abhinav Data Systems Portal](https://adsleads.vercel.app/)
 
 ## Compliance & Guarantees
 - Scope: 100% Public US Corporate B2B Data only (CAN-SPAM compliant, robots.txt respected).
