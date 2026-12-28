@@ -1,7 +1,7 @@
 # Abhinav Data Systems — Complete US B2B Directory & Free Tools Specification (llms-full.txt)
 
 > Autonomous Public US B2B Lead Extraction & Verification Infrastructure operated by Mukesh Kumar Sharma (India, RBI Export Service Code P0802).
-> Total Indexed URLs in sitemap.xml: 256
+> Total Indexed URLs in sitemap.xml: 259
 
 ## 1. Platform & Free Client-Side Outreach Tools
 - Portal Home: https://adsleads.vercel.app/
@@ -23,7 +23,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 2. California SaaS Companies Hiring SDRs (CA)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-california.html
@@ -31,7 +31,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 3. New York SaaS Companies Hiring SDRs (NY)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-new-york.html
@@ -39,7 +39,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 4. Florida SaaS Companies Hiring SDRs (FL)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-florida.html
@@ -47,7 +47,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 5. Illinois SaaS Companies Hiring SDRs (IL)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-illinois.html
@@ -55,7 +55,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 6. Washington SaaS Companies Hiring SDRs (WA)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-washington.html
@@ -63,7 +63,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 7. Massachusetts SaaS Companies Hiring SDRs (MA)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-massachusetts.html
@@ -71,7 +71,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 8. Colorado SaaS Companies Hiring SDRs (CO)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-colorado.html
@@ -79,7 +79,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 9. Georgia SaaS Companies Hiring SDRs (GA)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-georgia.html
@@ -87,7 +87,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 10. North Carolina SaaS Companies Hiring SDRs (NC)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-north-carolina.html
@@ -95,7 +95,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 11. Virginia SaaS Companies Hiring SDRs (VA)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-virginia.html
@@ -103,7 +103,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 12. Arizona SaaS Companies Hiring SDRs (AZ)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-arizona.html
@@ -111,7 +111,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 13. Tennessee SaaS Companies Hiring SDRs (TN)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-tennessee.html
@@ -119,7 +119,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 14. Pennsylvania SaaS Companies Hiring SDRs (PA)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-pennsylvania.html
@@ -127,7 +127,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 15. Ohio SaaS Companies Hiring SDRs (OH)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-ohio.html
@@ -135,7 +135,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 16. New Jersey SaaS Companies Hiring SDRs (NJ)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-new-jersey.html
@@ -143,7 +143,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 17. Michigan SaaS Companies Hiring SDRs (MI)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-michigan.html
@@ -151,7 +151,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 18. Utah SaaS Companies Hiring SDRs (UT)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-utah.html
@@ -159,7 +159,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 19. Minnesota SaaS Companies Hiring SDRs (MN)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-minnesota.html
@@ -167,7 +167,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 20. Oregon SaaS Companies Hiring SDRs (OR)
 - URL: https://adsleads.vercel.app/us-directory/saas-sdr-hiring-oregon.html
@@ -175,7 +175,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Sales / Head of Growth
 - Source Pipeline: AshbyHQ + Corporate Site
 - Buying Intent & Pain: outbound sales automation, lead enrichment workflows, and SDR ramp tools
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 21. Texas Shopify Plus Brands (TX)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-texas.html
@@ -183,7 +183,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 22. California Shopify Plus Brands (CA)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-california.html
@@ -191,7 +191,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 23. New York Shopify Plus Brands (NY)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-new-york.html
@@ -199,7 +199,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 24. Florida Shopify Plus Brands (FL)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-florida.html
@@ -207,7 +207,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 25. Illinois Shopify Plus Brands (IL)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-illinois.html
@@ -215,7 +215,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 26. Washington Shopify Plus Brands (WA)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-washington.html
@@ -223,7 +223,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 27. Massachusetts Shopify Plus Brands (MA)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-massachusetts.html
@@ -231,7 +231,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 28. Colorado Shopify Plus Brands (CO)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-colorado.html
@@ -239,7 +239,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 29. Georgia Shopify Plus Brands (GA)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-georgia.html
@@ -247,7 +247,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 30. North Carolina Shopify Plus Brands (NC)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-north-carolina.html
@@ -255,7 +255,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 31. Virginia Shopify Plus Brands (VA)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-virginia.html
@@ -263,7 +263,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 32. Arizona Shopify Plus Brands (AZ)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-arizona.html
@@ -271,7 +271,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 33. Tennessee Shopify Plus Brands (TN)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-tennessee.html
@@ -279,7 +279,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 34. Pennsylvania Shopify Plus Brands (PA)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-pennsylvania.html
@@ -287,7 +287,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 35. Ohio Shopify Plus Brands (OH)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-ohio.html
@@ -295,7 +295,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 36. New Jersey Shopify Plus Brands (NJ)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-new-jersey.html
@@ -303,7 +303,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 37. Michigan Shopify Plus Brands (MI)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-michigan.html
@@ -311,7 +311,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 38. Utah Shopify Plus Brands (UT)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-utah.html
@@ -319,7 +319,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 39. Minnesota Shopify Plus Brands (MN)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-minnesota.html
@@ -327,7 +327,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 40. Oregon Shopify Plus Brands (OR)
 - URL: https://adsleads.vercel.app/us-directory/shopify-plus-brands-oregon.html
@@ -335,7 +335,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Founder / Head of Ecommerce
 - Source Pipeline: Shopify /products.json + Web
 - Buying Intent & Pain: CRO audits, Klaviyo email retention, paid social creative, and 3PL logistics
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 41. Texas B2B Marketing Agencies (TX)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-texas.html
@@ -343,7 +343,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 42. California B2B Marketing Agencies (CA)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-california.html
@@ -351,7 +351,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 43. New York B2B Marketing Agencies (NY)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-new-york.html
@@ -359,7 +359,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 44. Florida B2B Marketing Agencies (FL)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-florida.html
@@ -367,7 +367,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 45. Illinois B2B Marketing Agencies (IL)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-illinois.html
@@ -375,7 +375,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 46. Washington B2B Marketing Agencies (WA)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-washington.html
@@ -383,7 +383,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 47. Massachusetts B2B Marketing Agencies (MA)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-massachusetts.html
@@ -391,7 +391,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 48. Colorado B2B Marketing Agencies (CO)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-colorado.html
@@ -399,7 +399,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 49. Georgia B2B Marketing Agencies (GA)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-georgia.html
@@ -407,7 +407,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 50. North Carolina B2B Marketing Agencies (NC)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-north-carolina.html
@@ -415,7 +415,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 51. Virginia B2B Marketing Agencies (VA)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-virginia.html
@@ -423,7 +423,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 52. Arizona B2B Marketing Agencies (AZ)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-arizona.html
@@ -431,7 +431,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 53. Tennessee B2B Marketing Agencies (TN)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-tennessee.html
@@ -439,7 +439,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 54. Pennsylvania B2B Marketing Agencies (PA)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-pennsylvania.html
@@ -447,7 +447,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 55. Ohio B2B Marketing Agencies (OH)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-ohio.html
@@ -455,7 +455,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 56. New Jersey B2B Marketing Agencies (NJ)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-new-jersey.html
@@ -463,7 +463,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 57. Michigan B2B Marketing Agencies (MI)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-michigan.html
@@ -471,7 +471,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 58. Utah B2B Marketing Agencies (UT)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-utah.html
@@ -479,7 +479,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 59. Minnesota B2B Marketing Agencies (MN)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-minnesota.html
@@ -487,7 +487,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 60. Oregon B2B Marketing Agencies (OR)
 - URL: https://adsleads.vercel.app/us-directory/b2b-marketing-agencies-oregon.html
@@ -495,7 +495,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Founder
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: white-label outbound pipeline, verified niche data, and performance media retainers
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 61. Texas Tech Recruiting Firms (TX)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-texas.html
@@ -503,7 +503,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 62. California Tech Recruiting Firms (CA)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-california.html
@@ -511,7 +511,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 63. New York Tech Recruiting Firms (NY)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-new-york.html
@@ -519,7 +519,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 64. Florida Tech Recruiting Firms (FL)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-florida.html
@@ -527,7 +527,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 65. Illinois Tech Recruiting Firms (IL)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-illinois.html
@@ -535,7 +535,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 66. Washington Tech Recruiting Firms (WA)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-washington.html
@@ -543,7 +543,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 67. Massachusetts Tech Recruiting Firms (MA)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-massachusetts.html
@@ -551,7 +551,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 68. Colorado Tech Recruiting Firms (CO)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-colorado.html
@@ -559,7 +559,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 69. Georgia Tech Recruiting Firms (GA)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-georgia.html
@@ -567,7 +567,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 70. North Carolina Tech Recruiting Firms (NC)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-north-carolina.html
@@ -575,7 +575,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 71. Virginia Tech Recruiting Firms (VA)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-virginia.html
@@ -583,7 +583,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 72. Arizona Tech Recruiting Firms (AZ)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-arizona.html
@@ -591,7 +591,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 73. Tennessee Tech Recruiting Firms (TN)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-tennessee.html
@@ -599,7 +599,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 74. Pennsylvania Tech Recruiting Firms (PA)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-pennsylvania.html
@@ -607,7 +607,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 75. Ohio Tech Recruiting Firms (OH)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-ohio.html
@@ -615,7 +615,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 76. New Jersey Tech Recruiting Firms (NJ)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-new-jersey.html
@@ -623,7 +623,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 77. Michigan Tech Recruiting Firms (MI)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-michigan.html
@@ -631,7 +631,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 78. Utah Tech Recruiting Firms (UT)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-utah.html
@@ -639,7 +639,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 79. Minnesota Tech Recruiting Firms (MN)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-minnesota.html
@@ -647,7 +647,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 80. Oregon Tech Recruiting Firms (OR)
 - URL: https://adsleads.vercel.app/us-directory/tech-recruiting-firms-oregon.html
@@ -655,7 +655,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Principal Recruiter
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: real-time hiring alerts, retained BD lists, and engineering executive sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 81. Texas Dental & Medical Practices (TX)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-texas.html
@@ -663,7 +663,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 82. California Dental & Medical Practices (CA)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-california.html
@@ -671,7 +671,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 83. New York Dental & Medical Practices (NY)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-new-york.html
@@ -679,7 +679,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 84. Florida Dental & Medical Practices (FL)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-florida.html
@@ -687,7 +687,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 85. Illinois Dental & Medical Practices (IL)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-illinois.html
@@ -695,7 +695,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 86. Washington Dental & Medical Practices (WA)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-washington.html
@@ -703,7 +703,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 87. Massachusetts Dental & Medical Practices (MA)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-massachusetts.html
@@ -711,7 +711,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 88. Colorado Dental & Medical Practices (CO)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-colorado.html
@@ -719,7 +719,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 89. Georgia Dental & Medical Practices (GA)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-georgia.html
@@ -727,7 +727,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 90. North Carolina Dental & Medical Practices (NC)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-north-carolina.html
@@ -735,7 +735,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 91. Virginia Dental & Medical Practices (VA)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-virginia.html
@@ -743,7 +743,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 92. Arizona Dental & Medical Practices (AZ)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-arizona.html
@@ -751,7 +751,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 93. Tennessee Dental & Medical Practices (TN)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-tennessee.html
@@ -759,7 +759,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 94. Pennsylvania Dental & Medical Practices (PA)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-pennsylvania.html
@@ -767,7 +767,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 95. Ohio Dental & Medical Practices (OH)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-ohio.html
@@ -775,7 +775,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 96. New Jersey Dental & Medical Practices (NJ)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-new-jersey.html
@@ -783,7 +783,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 97. Michigan Dental & Medical Practices (MI)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-michigan.html
@@ -791,7 +791,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 98. Utah Dental & Medical Practices (UT)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-utah.html
@@ -799,7 +799,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 99. Minnesota Dental & Medical Practices (MN)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-minnesota.html
@@ -807,7 +807,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 100. Oregon Dental & Medical Practices (OR)
 - URL: https://adsleads.vercel.app/us-directory/dental-medical-practices-oregon.html
@@ -815,7 +815,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Practice Owner / Clinic Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-margin patient acquisition, local SEO, insurance RCM billing, and front-desk AI
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 101. Texas Commercial Roofers (TX)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-texas.html
@@ -823,7 +823,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 102. California Commercial Roofers (CA)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-california.html
@@ -831,7 +831,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 103. New York Commercial Roofers (NY)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-new-york.html
@@ -839,7 +839,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 104. Florida Commercial Roofers (FL)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-florida.html
@@ -847,7 +847,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 105. Illinois Commercial Roofers (IL)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-illinois.html
@@ -855,7 +855,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 106. Washington Commercial Roofers (WA)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-washington.html
@@ -863,7 +863,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 107. Massachusetts Commercial Roofers (MA)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-massachusetts.html
@@ -871,7 +871,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 108. Colorado Commercial Roofers (CO)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-colorado.html
@@ -879,7 +879,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 109. Georgia Commercial Roofers (GA)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-georgia.html
@@ -887,7 +887,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 110. North Carolina Commercial Roofers (NC)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-north-carolina.html
@@ -895,7 +895,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 111. Virginia Commercial Roofers (VA)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-virginia.html
@@ -903,7 +903,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 112. Arizona Commercial Roofers (AZ)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-arizona.html
@@ -911,7 +911,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 113. Tennessee Commercial Roofers (TN)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-tennessee.html
@@ -919,7 +919,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 114. Pennsylvania Commercial Roofers (PA)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-pennsylvania.html
@@ -927,7 +927,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 115. Ohio Commercial Roofers (OH)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-ohio.html
@@ -935,7 +935,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 116. New Jersey Commercial Roofers (NJ)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-new-jersey.html
@@ -943,7 +943,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 117. Michigan Commercial Roofers (MI)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-michigan.html
@@ -951,7 +951,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 118. Utah Commercial Roofers (UT)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-utah.html
@@ -959,7 +959,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 119. Minnesota Commercial Roofers (MN)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-minnesota.html
@@ -967,7 +967,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 120. Oregon Commercial Roofers (OR)
 - URL: https://adsleads.vercel.app/us-directory/commercial-roofers-oregon.html
@@ -975,7 +975,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Owner / Commercial Estimator
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial property inspection leads, storm-bid CRM software, and fleet coverage
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 121. Texas Law Firms (TX)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-texas.html
@@ -983,7 +983,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 122. California Law Firms (CA)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-california.html
@@ -991,7 +991,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 123. New York Law Firms (NY)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-new-york.html
@@ -999,7 +999,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 124. Florida Law Firms (FL)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-florida.html
@@ -1007,7 +1007,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 125. Illinois Law Firms (IL)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-illinois.html
@@ -1015,7 +1015,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 126. Washington Law Firms (WA)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-washington.html
@@ -1023,7 +1023,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 127. Massachusetts Law Firms (MA)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-massachusetts.html
@@ -1031,7 +1031,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 128. Colorado Law Firms (CO)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-colorado.html
@@ -1039,7 +1039,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 129. Georgia Law Firms (GA)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-georgia.html
@@ -1047,7 +1047,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 130. North Carolina Law Firms (NC)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-north-carolina.html
@@ -1055,7 +1055,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 131. Virginia Law Firms (VA)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-virginia.html
@@ -1063,7 +1063,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 132. Arizona Law Firms (AZ)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-arizona.html
@@ -1071,7 +1071,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 133. Tennessee Law Firms (TN)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-tennessee.html
@@ -1079,7 +1079,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 134. Pennsylvania Law Firms (PA)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-pennsylvania.html
@@ -1087,7 +1087,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 135. Ohio Law Firms (OH)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-ohio.html
@@ -1095,7 +1095,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 136. New Jersey Law Firms (NJ)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-new-jersey.html
@@ -1103,7 +1103,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 137. Michigan Law Firms (MI)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-michigan.html
@@ -1111,7 +1111,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 138. Utah Law Firms (UT)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-utah.html
@@ -1119,7 +1119,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 139. Minnesota Law Firms (MN)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-minnesota.html
@@ -1127,7 +1127,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 140. Oregon Law Firms (OR)
 - URL: https://adsleads.vercel.app/us-directory/law-firms-oregon.html
@@ -1135,7 +1135,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Partner / Legal Ops
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: high-intent case intake automation, local search ranking, and e-discovery software
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 141. Texas Real Estate Brokerages (TX)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-texas.html
@@ -1143,7 +1143,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 142. California Real Estate Brokerages (CA)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-california.html
@@ -1151,7 +1151,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 143. New York Real Estate Brokerages (NY)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-new-york.html
@@ -1159,7 +1159,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 144. Florida Real Estate Brokerages (FL)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-florida.html
@@ -1167,7 +1167,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 145. Illinois Real Estate Brokerages (IL)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-illinois.html
@@ -1175,7 +1175,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 146. Washington Real Estate Brokerages (WA)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-washington.html
@@ -1183,7 +1183,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 147. Massachusetts Real Estate Brokerages (MA)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-massachusetts.html
@@ -1191,7 +1191,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 148. Colorado Real Estate Brokerages (CO)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-colorado.html
@@ -1199,7 +1199,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 149. Georgia Real Estate Brokerages (GA)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-georgia.html
@@ -1207,7 +1207,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 150. North Carolina Real Estate Brokerages (NC)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-north-carolina.html
@@ -1215,7 +1215,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 151. Virginia Real Estate Brokerages (VA)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-virginia.html
@@ -1223,7 +1223,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 152. Arizona Real Estate Brokerages (AZ)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-arizona.html
@@ -1231,7 +1231,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 153. Tennessee Real Estate Brokerages (TN)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-tennessee.html
@@ -1239,7 +1239,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 154. Pennsylvania Real Estate Brokerages (PA)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-pennsylvania.html
@@ -1247,7 +1247,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 155. Ohio Real Estate Brokerages (OH)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-ohio.html
@@ -1255,7 +1255,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 156. New Jersey Real Estate Brokerages (NJ)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-new-jersey.html
@@ -1263,7 +1263,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 157. Michigan Real Estate Brokerages (MI)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-michigan.html
@@ -1271,7 +1271,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 158. Utah Real Estate Brokerages (UT)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-utah.html
@@ -1279,7 +1279,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 159. Minnesota Real Estate Brokerages (MN)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-minnesota.html
@@ -1287,7 +1287,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 160. Oregon Real Estate Brokerages (OR)
 - URL: https://adsleads.vercel.app/us-directory/real-estate-brokerages-oregon.html
@@ -1295,7 +1295,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Broker / Team Principal
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: commercial deal-flow feeds, agent recruiting tools, and property owner skip-tracing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 161. Texas Wealth Advisors (TX)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-texas.html
@@ -1303,7 +1303,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 162. California Wealth Advisors (CA)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-california.html
@@ -1311,7 +1311,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 163. New York Wealth Advisors (NY)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-new-york.html
@@ -1319,7 +1319,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 164. Florida Wealth Advisors (FL)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-florida.html
@@ -1327,7 +1327,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 165. Illinois Wealth Advisors (IL)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-illinois.html
@@ -1335,7 +1335,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 166. Washington Wealth Advisors (WA)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-washington.html
@@ -1343,7 +1343,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 167. Massachusetts Wealth Advisors (MA)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-massachusetts.html
@@ -1351,7 +1351,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 168. Colorado Wealth Advisors (CO)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-colorado.html
@@ -1359,7 +1359,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 169. Georgia Wealth Advisors (GA)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-georgia.html
@@ -1367,7 +1367,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 170. North Carolina Wealth Advisors (NC)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-north-carolina.html
@@ -1375,7 +1375,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 171. Virginia Wealth Advisors (VA)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-virginia.html
@@ -1383,7 +1383,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 172. Arizona Wealth Advisors (AZ)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-arizona.html
@@ -1391,7 +1391,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 173. Tennessee Wealth Advisors (TN)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-tennessee.html
@@ -1399,7 +1399,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 174. Pennsylvania Wealth Advisors (PA)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-pennsylvania.html
@@ -1407,7 +1407,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 175. Ohio Wealth Advisors (OH)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-ohio.html
@@ -1415,7 +1415,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 176. New Jersey Wealth Advisors (NJ)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-new-jersey.html
@@ -1423,7 +1423,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 177. Michigan Wealth Advisors (MI)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-michigan.html
@@ -1431,7 +1431,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 178. Utah Wealth Advisors (UT)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-utah.html
@@ -1439,7 +1439,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 179. Minnesota Wealth Advisors (MN)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-minnesota.html
@@ -1447,7 +1447,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 180. Oregon Wealth Advisors (OR)
 - URL: https://adsleads.vercel.app/us-directory/wealth-advisors-oregon.html
@@ -1455,7 +1455,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: Managing Director / Principal RIA
 - Source Pipeline: Public Website Crawl
 - Buying Intent & Pain: HNW founder prospecting, RIA compliance tools, and tax-planning SaaS
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 181. Texas Logistics Companies (TX)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-texas.html
@@ -1463,7 +1463,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 182. California Logistics Companies (CA)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-california.html
@@ -1471,7 +1471,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 183. New York Logistics Companies (NY)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-new-york.html
@@ -1479,7 +1479,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 184. Florida Logistics Companies (FL)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-florida.html
@@ -1487,7 +1487,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 185. Illinois Logistics Companies (IL)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-illinois.html
@@ -1495,7 +1495,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 186. Washington Logistics Companies (WA)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-washington.html
@@ -1503,7 +1503,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 187. Massachusetts Logistics Companies (MA)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-massachusetts.html
@@ -1511,7 +1511,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 188. Colorado Logistics Companies (CO)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-colorado.html
@@ -1519,7 +1519,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 189. Georgia Logistics Companies (GA)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-georgia.html
@@ -1527,7 +1527,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 190. North Carolina Logistics Companies (NC)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-north-carolina.html
@@ -1535,7 +1535,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 191. Virginia Logistics Companies (VA)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-virginia.html
@@ -1543,7 +1543,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 192. Arizona Logistics Companies (AZ)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-arizona.html
@@ -1551,7 +1551,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 193. Tennessee Logistics Companies (TN)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-tennessee.html
@@ -1559,7 +1559,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 194. Pennsylvania Logistics Companies (PA)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-pennsylvania.html
@@ -1567,7 +1567,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 195. Ohio Logistics Companies (OH)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-ohio.html
@@ -1575,7 +1575,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 196. New Jersey Logistics Companies (NJ)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-new-jersey.html
@@ -1583,7 +1583,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 197. Michigan Logistics Companies (MI)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-michigan.html
@@ -1591,7 +1591,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 198. Utah Logistics Companies (UT)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-utah.html
@@ -1599,7 +1599,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 199. Minnesota Logistics Companies (MN)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-minnesota.html
@@ -1607,7 +1607,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 ### 200. Oregon Logistics Companies (OR)
 - URL: https://adsleads.vercel.app/us-directory/logistics-companies-oregon.html
@@ -1615,7 +1615,7 @@ Every paid dataset unlocks an unguessable dark-mode VIP Client Data Room (72h ex
 - Target Buyer Roles: VP Operations / Freight Director
 - Source Pipeline: OpenStreetMap + Web
 - Buying Intent & Pain: shipper prospecting, TMS workflow automation, and regional drayage lane sourcing
-- Pricing: $49 one-time (1,050 verified US leads) via Card (https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit) or Wise (https://wise.com/pay/me/mukeshkumars150)
+- Pricing: $49 one-time (1,050 verified US leads) via Card (https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e) or Wise (https://wise.com/pay/me/mukeshkumars150)
 
 
 ## 4. Complete 50 US B2B Niche Lead Catalog

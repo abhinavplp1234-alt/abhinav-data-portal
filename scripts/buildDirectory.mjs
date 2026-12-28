@@ -226,23 +226,23 @@ function loadBusinessConfigReadOnly() {
   return {
     wisePaymentLink: 'https://wise.com/pay/me/mukeshkumars150',
     contactEmail: 'abhinav.b2bdata@gmail.com',
-    polar: {
-      customFieldSlug: 'target_niche_order_id',
+    dodo: {
       checkoutLinks: {
-        starter_1050: 'https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit',
-        growth_weekly: 'https://buy.polar.sh/polar_cl_gGZ271SYonFjoNPJgG8Un9tRXTH8K6e40esIq3ae9iQ',
-        vip_daily: 'https://buy.polar.sh/polar_cl_bjKdbGIb1i6c4yecxrSz0XiNoombdUNxqoumY3GFDyC',
-        budget_coupon: 'https://buy.polar.sh/polar_cl_UInHnGIEECMtFOZC9xlRh5WlXiGaxGwxTB6TK1WO6C0'
+        starter_49: 'https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e',
+        growth_custom_149: 'https://checkout.dodopayments.com/buy/pdt_0Nv4BAwiAs9i5m7o8AKDp',
+        autopilot_199: 'https://checkout.dodopayments.com/buy/pdt_0Nv4BAz0Cz8nr1krETJwr'
       }
     }
   };
 }
 
-function buildPolarCheckoutUrl(baseUrl, { referenceId, targetNicheOrOrder, customFieldSlug = 'target_niche_order_id' }) {
+function buildDodoCheckoutUrl(baseUrl, { orderId, referenceId, targetNicheOrOrder, redirectUrl = PORTAL_BASE_URL }) {
   const url = new URL(baseUrl);
-  if (referenceId) url.searchParams.set('reference_id', referenceId);
-  if (targetNicheOrOrder) url.searchParams.set(`custom_field_data.${customFieldSlug}`, targetNicheOrOrder);
-  url.searchParams.set('theme', 'dark');
+  url.searchParams.set('quantity', '1');
+  if (redirectUrl) url.searchParams.set('redirect_url', redirectUrl);
+  if (orderId || referenceId) url.searchParams.set('metadata_order_id', orderId || referenceId);
+  if (referenceId) url.searchParams.set('metadata_reference_id', referenceId);
+  if (targetNicheOrOrder) url.searchParams.set('metadata_target_niche', targetNicheOrOrder);
   return url.toString();
 }
 
@@ -331,22 +331,21 @@ function buildDirectoryEntries() {
 function renderDirectoryPageHtml(entry, allEntries, pool, config) {
   const { state, industry, slug, title, index } = entry;
   const canonicalUrl = `${PORTAL_BASE_URL}/us-directory/${slug}.html`;
-  const customFieldSlug = config.polar?.customFieldSlug || 'target_niche_order_id';
-  const starterBase = config.polar?.checkoutLinks?.starter_1050 || 'https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit';
-  const growthBase = config.polar?.checkoutLinks?.growth_weekly || 'https://buy.polar.sh/polar_cl_gGZ271SYonFjoNPJgG8Un9tRXTH8K6e40esIq3ae9iQ';
+  const starterBase = config.dodo?.checkoutLinks?.starter_49 || 'https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e';
+  const autopilotBase = config.dodo?.checkoutLinks?.autopilot_199 || 'https://checkout.dodopayments.com/buy/pdt_0Nv4BAz0Cz8nr1krETJwr';
   const rawWiseUrl = config.wisePaymentLink || 'https://wise.com/pay/me/mukeshkumars150';
   const contactEmail = escapeHtml(config.contactEmail || 'abhinav.b2bdata@gmail.com');
 
   const refCode = `DIR-${state.code}-${industry.slug.replace(/[^a-z0-9]/gi, '').slice(0, 6).toUpperCase()}`;
-  const polarStarterUrl = buildPolarCheckoutUrl(starterBase, {
+  const dodoStarterUrl = buildDodoCheckoutUrl(starterBase, {
+    orderId: refCode,
     referenceId: refCode,
-    targetNicheOrOrder: title,
-    customFieldSlug
+    targetNicheOrOrder: title
   });
-  const polarGrowthUrl = buildPolarCheckoutUrl(growthBase, {
+  const dodoAutopilotUrl = buildDodoCheckoutUrl(autopilotBase, {
+    orderId: `${refCode}-WK`,
     referenceId: `${refCode}-WK`,
-    targetNicheOrOrder: `Growth Weekly - ${title}`,
-    customFieldSlug
+    targetNicheOrOrder: `Autopilot Weekly - ${title}`
   });
 
   const samples = selectSamplesForStateNiche(pool, state, industry, index);
@@ -425,7 +424,7 @@ function renderDirectoryPageHtml(entry, allEntries, pool, config) {
 
   const safeTitle = escapeHtml(title);
   const safeMetaDesc = escapeHtml(
-    `Download 1,050 DNS MX-verified ${title} across ${state.hubCities} (${state.code}). Extracted fresh (<24h) via ${industry.source} for teams pitching ${industry.buyerPain}. Instant $49 Polar Card or Wise checkout.`
+    `Download 1,050 DNS MX-verified ${title} across ${state.hubCities} (${state.code}). Extracted fresh (<24h) via ${industry.source} for teams pitching ${industry.buyerPain}. Instant $49 Dodo Card or Wise checkout.`
   );
 
   return `<!DOCTYPE html>
@@ -544,8 +543,8 @@ ${COMBOBOX_CSS}
       </div>
       <div class="px-5 py-4 border-t border-white/10 bg-white/[0.02] flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <span class="text-xs text-zinc-400">Running continuous outreach in ${escapeHtml(state.name)}? Automate 1,000 fresh non-duplicate ${escapeHtml(industry.shortName)} leads every Monday.</span>
-        <a href="${escapeHtml(polarGrowthUrl)}" target="_blank" rel="noopener noreferrer" class="btn-ghost px-4 py-2 text-xs font-medium inline-flex items-center gap-1.5">
-          <span>Growth Weekly ($199/mo)</span>
+        <a href="${escapeHtml(dodoAutopilotUrl)}" target="_blank" rel="noopener noreferrer" class="btn-ghost px-4 py-2 text-xs font-medium inline-flex items-center gap-1.5">
+          <span>Autopilot Weekly ($199/mo)</span>
           <i data-lucide="arrow-up-right" class="h-3.5 w-3.5"></i>
         </a>
       </div>
@@ -619,7 +618,10 @@ ${COMBOBOX_CSS}
         <a href="../tools/b2b-roi-calculator.html" class="hover:text-white">ROI Calculator</a>
         <a href="../tools/csv-lead-cleaner.html" class="hover:text-white">CSV Cleaner</a>
         <a href="../tools/can-spam-checker.html" class="hover:text-white">CAN-SPAM Checker</a>
-        <button type="button" data-open-terms="true" class="text-zinc-300 hover:text-white underline cursor-pointer">Terms &amp; Refund Policy</button>
+        <a href="../terms.html" class="hover:text-white">Terms</a>
+        <a href="../privacy.html" class="hover:text-white">Privacy</a>
+        <a href="../refunds.html" class="hover:text-white">Refund Policy</a>
+        <button type="button" data-open-terms="true" class="text-zinc-300 hover:text-white underline cursor-pointer">Legal Summary</button>
         <a href="../sitemap.xml" class="hover:text-white">sitemap.xml</a>
         <a href="../llms.txt" class="hover:text-white">llms.txt</a>
       </span>
@@ -640,8 +642,8 @@ ${COMBOBOX_CSS}
         <div class="flex flex-col gap-3">
           <span class="mono text-[10px] uppercase tracking-[0.14em] text-zinc-500">01 &middot; Select Method</span>
           <button id="tab-card" type="button" class="text-left rounded-xl border border-white/40 bg-white/[0.08] p-4 cursor-pointer">
-            <div class="flex items-center justify-between"><span class="text-sm font-semibold text-white">Credit Card / Apple Pay</span><span class="mono text-[10px] px-2 py-0.5 rounded-full bg-white text-black font-semibold">Instant</span></div>
-            <p class="text-xs text-zinc-400 mt-1">Encrypted Polar.sh checkout with automatic VIP Data Room delivery.</p>
+            <div class="flex items-center justify-between"><span class="text-sm font-semibold text-white">Credit Card / Apple Pay (Dodo)</span><span class="mono text-[10px] px-2 py-0.5 rounded-full bg-white text-black font-semibold">Instant</span></div>
+            <p class="text-xs text-zinc-400 mt-1">Encrypted Dodo Payments checkout with automatic VIP Data Room delivery.</p>
           </button>
           <button id="tab-wise" type="button" class="text-left rounded-xl border border-white/10 bg-white/[0.02] p-4 cursor-pointer">
             <div class="flex items-center justify-between"><span class="text-sm font-semibold text-zinc-200">Wise / Bank Transfer</span><span class="mono text-[10px] px-2 py-0.5 rounded-full border border-white/20 text-zinc-300">0% Fee</span></div>
@@ -656,7 +658,7 @@ ${COMBOBOX_CSS}
           </div>
 ${buildCheckoutCountryBlockHtml()}
           <div id="panel-card" class="space-y-2.5 pt-3 border-t border-white/[0.08]">
-            <a href="${escapeHtml(polarStarterUrl)}" target="_blank" rel="noopener noreferrer" class="btn-white w-full inline-flex items-center justify-center gap-2 py-3 text-xs font-semibold">Continue to Secure Card Checkout &rarr;</a>
+            <a href="${escapeHtml(dodoStarterUrl)}" target="_blank" rel="noopener noreferrer" class="btn-white w-full inline-flex items-center justify-center gap-2 py-3 text-xs font-semibold">Continue to Dodo Card Checkout &rarr;</a>
           </div>
           <form id="panel-wise" class="hidden space-y-2.5 pt-3 border-t border-white/[0.08]" novalidate>
             <label for="wise-email-input" class="block mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">Your Delivery Email</label>
@@ -807,7 +809,7 @@ ${COMBOBOX_CSS}
     <header class="mb-8">
       <span class="mono text-[11px] uppercase tracking-[0.14em] text-zinc-400">20 US States &times; 10 High-Ticket Industries = 200 Live Datasets</span>
       <h1 class="text-3xl sm:text-5xl font-bold tracking-tight mt-2">200 US State &times; B2B Industry Directory</h1>
-      <p class="text-sm text-zinc-400 max-w-3xl mt-3 leading-relaxed">Filter by US state or B2B niche to preview 5 verified corporate records and unlock 1,050 fresh DNS MX-verified contacts with Personalized_Icebreaker openers via 1-click Polar Card or zero-fee Wise.</p>
+      <p class="text-sm text-zinc-400 max-w-3xl mt-3 leading-relaxed">Filter by US state or B2B niche to preview 5 verified corporate records and unlock 1,050 fresh DNS MX-verified contacts with Personalized_Icebreaker openers via 1-click Dodo Card or zero-fee Wise.</p>
     </header>
 
     <!-- Free Interactive Tools Strip -->
@@ -926,13 +928,16 @@ export function buildAllPortalManifests({ entries, config }) {
   const usLeadsFiles = listHtmlFilesInSubdir('us-leads');
   const usDirFiles = listHtmlFilesInSubdir('us-directory');
   const toolsFiles = listHtmlFilesInSubdir('tools');
-  const starterUrl = config.polar?.checkoutLinks?.starter_1050 || 'https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit';
-  const growthUrl = config.polar?.checkoutLinks?.growth_weekly || 'https://buy.polar.sh/polar_cl_gGZ271SYonFjoNPJgG8Un9tRXTH8K6e40esIq3ae9iQ';
-  const vipUrl = config.polar?.checkoutLinks?.vip_daily || 'https://buy.polar.sh/polar_cl_bjKdbGIb1i6c4yecxrSz0XiNoombdUNxqoumY3GFDyC';
+  const starterUrl = config.dodo?.checkoutLinks?.starter_49 || 'https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e';
+  const growthUrl = config.dodo?.checkoutLinks?.growth_custom_149 || 'https://checkout.dodopayments.com/buy/pdt_0Nv4BAwiAs9i5m7o8AKDp';
+  const autopilotUrl = config.dodo?.checkoutLinks?.autopilot_199 || 'https://checkout.dodopayments.com/buy/pdt_0Nv4BAz0Cz8nr1krETJwr';
   const wiseUrl = config.wisePaymentLink || 'https://wise.com/pay/me/mukeshkumars150';
 
   const sitemapUrls = [
     { loc: `${PORTAL_BASE_URL}/`, priority: '1.0', changefreq: 'weekly' },
+    { loc: `${PORTAL_BASE_URL}/terms.html`, priority: '0.6', changefreq: 'monthly' },
+    { loc: `${PORTAL_BASE_URL}/privacy.html`, priority: '0.6', changefreq: 'monthly' },
+    { loc: `${PORTAL_BASE_URL}/refunds.html`, priority: '0.6', changefreq: 'monthly' },
     { loc: `${PORTAL_BASE_URL}/us-directory/index.html`, priority: '0.9', changefreq: 'weekly' },
     { loc: `${PORTAL_BASE_URL}/us-leads/index.html`, priority: '0.9', changefreq: 'weekly' },
     ...toolsFiles.map((f) => ({ loc: `${PORTAL_BASE_URL}/tools/${f}`, priority: '0.9', changefreq: 'monthly' })),
@@ -978,11 +983,13 @@ Abhinav Data Systems delivers live (<24h) DNS MX-verified US B2B datasets across
 - [200 US State × Industry Directory](${PORTAL_BASE_URL}/us-directory/index.html): 20 top US states × 10 high-ticket B2B industries.
 - [50 US B2B Niche Lead Directories](${PORTAL_BASE_URL}/us-leads/index.html): 50 high-intent US B2B datasets.
 ${toolsLines}
-- [Starter 1,050 Verified Leads ($49 one-time)](${starterUrl})
-- [Growth Weekly Autopilot ($199/month)](${growthUrl})
-- [VIP Daily Agency Sync ($499/month)](${vipUrl})
+- [Starter Verified B2B Lead Pack ($49 one-time)](${starterUrl})
+- [Growth Custom Scrape & Verified Pack ($149 one-time)](${growthUrl})
+- [Autopilot Weekly Fresh Leads ($199/month)](${autopilotUrl})
 - [Wise Zero-Fee Transfer](${wiseUrl})
-- [Abhinav Data Systems Portal](${PORTAL_BASE_URL}/)
+- [Terms of Service](${PORTAL_BASE_URL}/terms.html)
+- [Privacy Policy](${PORTAL_BASE_URL}/privacy.html)
+- [Refund & Replacement Policy](${PORTAL_BASE_URL}/refunds.html)
 
 ## Compliance & Guarantees
 - Scope: 100% Public US Corporate B2B Data only (CAN-SPAM compliant, robots.txt respected).

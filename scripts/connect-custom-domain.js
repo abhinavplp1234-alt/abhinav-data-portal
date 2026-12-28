@@ -79,7 +79,7 @@ function updateCloserFiles(closerDir, { domain, newBaseUrl, newContactEmail }) {
 
   const targetRelativeFiles = [
     'src/previewBuilder.js',
-    'src/polarSetup.js',
+    'src/dodoSetup.js',
     'src/fulfillment.js',
     'src/deliveryWatchdog.js',
     'src/outreach.js',

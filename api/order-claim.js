@@ -77,7 +77,7 @@ function sanitizeAndAutoFixCheckoutEmail(rawEmail = '') {
 function resolveClaimSecret() {
   const explicit = String(process.env.ORDER_CLAIM_SECRET || '').trim();
   if (explicit) return explicit;
-  const fallback = String(process.env.POLAR_ACCESS_TOKEN || 'abhinav-data-systems-claim-vault-key').trim();
+  const fallback = String(process.env.DODO_PAYMENTS_API_KEY || 'abhinav-data-systems-claim-vault-key').trim();
   return crypto.createHash('sha256').update(fallback).digest('hex');
 }
 
@@ -149,15 +149,15 @@ function lookupEncryptedClaimVault(candidates = [], explicitVaultPath = '') {
   return null;
 }
 
-async function verifyAgainstPolarApi({ orderOrPayer = '', newEmail = '' }) {
-  const token = String(process.env.POLAR_ACCESS_TOKEN || '').trim();
+async function verifyAgainstDodoApi({ orderOrPayer = '', newEmail = '' }) {
+  const token = String(process.env.DODO_PAYMENTS_API_KEY || '').trim().replace(/^[<\s"']+|[>\s"']+$/g, '');
   if (!token) return null;
 
   const queryNorm = normalizeKey(orderOrPayer);
   const emailFixed = sanitizeAndAutoFixCheckoutEmail(newEmail).fixedEmail;
   const emailQueryFixed = queryNorm.includes('@') ? sanitizeAndAutoFixCheckoutEmail(queryNorm).fixedEmail : '';
 
-  const res = await fetch('https://api.polar.sh/v1/orders/?limit=100', {
+  const res = await fetch('https://live.dodopayments.com/payments?page_size=100', {
     headers: {
       Authorization: `Bearer ${token}`,
       Accept: 'application/json'
@@ -167,18 +167,17 @@ async function verifyAgainstPolarApi({ orderOrPayer = '', newEmail = '' }) {
   const data = await res.json();
   const items = Array.isArray(data?.items) ? data.items : [];
 
-  for (const ord of items) {
-    const isPaid = ord?.paid === true || String(ord?.status || '').toLowerCase() === 'paid';
-    if (!isPaid) continue;
+  for (const pay of items) {
+    const isSucceeded = String(pay?.status || '').toLowerCase() === 'succeeded';
+    if (!isSucceeded) continue;
 
-    const polarId = String(ord.id || '').trim();
-    const refId = String(ord.metadata?.reference_id || '').trim();
-    const derivedPlId = polarId ? `PL-${polarId.replace(/[^a-zA-Z0-9]/g, '').slice(0, 6).toUpperCase()}` : '';
-    const checkoutId = String(ord.checkout_id || '').trim();
-    const custName = String(ord.customer?.name || ord.billing_name || '').trim();
-    const custEmail = sanitizeAndAutoFixCheckoutEmail(ord.customer?.email || '').fixedEmail;
+    const dodoId = String(pay.payment_id || pay.id || '').trim();
+    const refId = String(pay.metadata?.order_id || pay.metadata?.reference_id || '').trim();
+    const derivedDdId = dodoId ? `DD-${dodoId.replace(/[^a-zA-Z0-9]/g, '').slice(-6).toUpperCase()}` : '';
+    const custName = String(pay.customer?.name || '').trim();
+    const custEmail = sanitizeAndAutoFixCheckoutEmail(pay.customer?.email || '').fixedEmail;
 
-    const idMatches = [polarId, refId, derivedPlId, checkoutId]
+    const idMatches = [dodoId, refId, derivedDdId]
       .map(normalizeKey)
       .filter(Boolean);
 
@@ -188,17 +187,21 @@ async function verifyAgainstPolarApi({ orderOrPayer = '', newEmail = '' }) {
       || (custEmail && !queryNorm && emailFixed && custEmail === emailFixed);
 
     if (exactIdMatch || payerNameMatch || emailMatch) {
-      const canonicalOrderId = refId || derivedPlId || polarId;
-      const netUsd = Number((Number(ord.net_amount ?? ord.subtotal_amount ?? ord.total_amount ?? 4900) / 100).toFixed(2));
+      const canonicalOrderId = refId || derivedDdId || dodoId;
+      const netUsd = Number((Number(pay.total_amount ?? pay.settlement_amount ?? 4900) / 100).toFixed(2));
+      const leadCount = netUsd >= 199 ? 4000 : (netUsd >= 149 ? 3000 : 1050);
+      const tierLabel = netUsd >= 199
+        ? 'Autopilot Weekly Fresh Leads'
+        : (netUsd >= 149 ? 'Growth Custom Scrape & Verified Pack' : 'Starter Verified B2B Lead Pack');
       return {
         orderId: canonicalOrderId,
-        polarOrderId: polarId,
-        provider: 'polar_api',
+        dodoPaymentId: dodoId,
+        provider: 'dodo_api',
         clientName: custName || 'Valued Client',
-        tierLabel: ord.product?.name || 'Starter 1,050 Verified Leads',
-        leadCount: netUsd <= 36 ? 750 : 1050,
+        tierLabel,
+        leadCount,
         amountUsd: netUsd,
-        currency: String(ord.currency || 'USD').toUpperCase(),
+        currency: String(pay.currency || 'USD').toUpperCase(),
         originalCustomerEmail: custEmail
       };
     }
@@ -262,22 +265,22 @@ module.exports = async function handler(req, res) {
 
   const lookupCandidates = [rawOrderOrPayer, fixedEmail].filter(Boolean);
   let vaultMatch = lookupEncryptedClaimVault(lookupCandidates);
-  let polarMatch = null;
+  let dodoMatch = null;
   let verifiedBy = vaultMatch ? 'encrypted_claim_vault' : '';
 
   if (!vaultMatch) {
     try {
-      polarMatch = await verifyAgainstPolarApi({ orderOrPayer: rawOrderOrPayer, newEmail: fixedEmail });
+      dodoMatch = await verifyAgainstDodoApi({ orderOrPayer: rawOrderOrPayer, newEmail: fixedEmail });
     } catch {
-      polarMatch = null;
+      dodoMatch = null;
     }
-    if (polarMatch) {
-      verifiedBy = 'polar_api';
+    if (dodoMatch) {
+      verifiedBy = 'dodo_api';
       vaultMatch = lookupEncryptedClaimVault([
-        polarMatch.orderId,
-        polarMatch.polarOrderId,
-        polarMatch.clientName,
-        polarMatch.originalCustomerEmail
+        dodoMatch.orderId,
+        dodoMatch.dodoPaymentId,
+        dodoMatch.clientName,
+        dodoMatch.originalCustomerEmail
       ]);
     }
   }
@@ -286,7 +289,7 @@ module.exports = async function handler(req, res) {
     ? verifyClaimToken(rawOrderOrPayer, claimToken)
     : false;
 
-  if (!vaultMatch && !polarMatch && !tokenValid) {
+  if (!vaultMatch && !dodoMatch && !tokenValid) {
     res.statusCode = 404;
     res.setHeader('Content-Type', 'application/json');
     res.end(JSON.stringify({
@@ -294,12 +297,12 @@ module.exports = async function handler(req, res) {
       verified: false,
       deliveryEmail: fixedEmail,
       emailAutoCorrected: emailCheck.emailAutoCorrected,
-      error: 'No verified paid order matched that Polar Order ID or Wise Payer Name. Check #AD-XXXX or Wise payer spelling, or use pre-filled support re-send below.'
+      error: 'No verified paid order matched that Dodo Payment ID or Wise Payer Name. Check #AD-XXXX or Wise payer spelling, or use pre-filled support re-send below.'
     }));
     return;
   }
 
-  const canonicalOrderId = String(vaultMatch?.orderId || polarMatch?.orderId || rawOrderOrPayer).replace(/^#/, '').trim();
+  const canonicalOrderId = String(vaultMatch?.orderId || dodoMatch?.orderId || rawOrderOrPayer).replace(/^#/, '').trim();
   const dataRoomUrl = vaultMatch?.dataRoomUrl || null;
   const freshToken = generateClaimToken(canonicalOrderId);
 
@@ -311,11 +314,11 @@ module.exports = async function handler(req, res) {
     status: dataRoomUrl ? 'CLAIMED_UNLOCKED' : 'PAYMENT_VERIFIED_QUEUED',
     verifiedBy: verifiedBy || (tokenValid ? 'signed_claim_token' : 'verified'),
     orderId: canonicalOrderId,
-    polarOrderId: polarMatch?.polarOrderId || null,
-    provider: vaultMatch?.provider || polarMatch?.provider || 'polar_api',
-    clientName: polarMatch?.clientName || 'Verified Buyer',
-    tierLabel: vaultMatch?.tierLabel || polarMatch?.tierLabel || 'Starter 1,050 Verified Leads',
-    leadCount: Number(vaultMatch?.leadCount || polarMatch?.leadCount || 1050),
+    dodoPaymentId: dodoMatch?.dodoPaymentId || null,
+    provider: vaultMatch?.provider || dodoMatch?.provider || 'dodo_api',
+    clientName: dodoMatch?.clientName || 'Verified Buyer',
+    tierLabel: vaultMatch?.tierLabel || dodoMatch?.tierLabel || 'Starter Verified B2B Lead Pack',
+    leadCount: Number(vaultMatch?.leadCount || dodoMatch?.leadCount || 1050),
     deliveryEmail: fixedEmail,
     emailAutoCorrected: emailCheck.emailAutoCorrected,
     originalInputEmail: emailCheck.originalEmail,

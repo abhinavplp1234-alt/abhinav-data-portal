@@ -67,8 +67,8 @@
       </div>
       <div class="flex flex-wrap gap-2">
         <button type="button" data-preset="starter" class="btn-ghost px-4 py-2 text-xs font-medium cursor-pointer">Preset: 1,050 Pack ($49)</button>
-        <button type="button" data-preset="growth" class="btn-ghost px-4 py-2 text-xs font-medium cursor-pointer">Preset: Weekly Autopilot ($199/mo)</button>
-        <button type="button" data-preset="vip" class="btn-ghost px-4 py-2 text-xs font-medium cursor-pointer">Preset: Daily Agency (15,000)</button>
+        <button type="button" data-preset="growth" class="btn-ghost px-4 py-2 text-xs font-medium cursor-pointer">Preset: Growth Custom ($149)</button>
+        <button type="button" data-preset="autopilot" class="btn-ghost px-4 py-2 text-xs font-medium cursor-pointer">Preset: Weekly Autopilot ($199/mo)</button>
       </div>
     </div>
 
@@ -204,6 +204,9 @@
         <a href="./can-spam-checker.html" class="hover:text-white">CAN-SPAM Checker</a>
         <a href="../us-directory/index.html" class="hover:text-white">200 Directories</a>
         <a href="../us-leads/index.html" class="hover:text-white">50 Niche Packs</a>
+        <a href="../terms.html" class="hover:text-white">Terms</a>
+        <a href="../privacy.html" class="hover:text-white">Privacy</a>
+        <a href="../refunds.html" class="hover:text-white">Refund Policy</a>
       </span>
     </footer>
   </main>
@@ -214,15 +217,15 @@
       <div class="flex items-start justify-between pb-4 border-b border-white/[0.08]">
         <div>
           <span class="mono text-[10px] uppercase tracking-[0.14em] text-zinc-400">Abhinav Data Systems &middot; Instant Unlock</span>
-          <h3 class="text-xl font-semibold text-white mt-1">Choose Payment Method ($49 Starter / $199 Weekly)</h3>
+          <h3 class="text-xl font-semibold text-white mt-1">Choose Payment Method ($49 Starter / $149 Custom / $199 Weekly)</h3>
         </div>
         <button id="checkout-close" type="button" class="text-zinc-400 hover:text-white cursor-pointer"><i data-lucide="x" class="h-4 w-4"></i></button>
       </div>
       <div class="mt-5 grid md:grid-cols-2 gap-4">
         <div class="space-y-3">
           <button id="tab-card" type="button" class="w-full text-left rounded-xl border border-white/40 bg-white/[0.08] p-4 cursor-pointer">
-            <div class="flex justify-between"><span class="text-sm font-semibold text-white">Credit Card / Apple Pay</span><span class="mono text-[10px] px-2 py-0.5 rounded-full bg-white text-black font-semibold">Instant</span></div>
-            <p class="text-xs text-zinc-400 mt-1">Polar.sh instant checkout with automatic CSV delivery.</p>
+            <div class="flex justify-between"><span class="text-sm font-semibold text-white">Credit Card / Apple Pay (Dodo)</span><span class="mono text-[10px] px-2 py-0.5 rounded-full bg-white text-black font-semibold">Instant</span></div>
+            <p class="text-xs text-zinc-400 mt-1">Dodo Payments instant checkout with automatic CSV delivery.</p>
           </button>
           <button id="tab-wise" type="button" class="w-full text-left rounded-xl border border-white/10 bg-white/[0.02] p-4 cursor-pointer">
             <div class="flex justify-between"><span class="text-sm font-semibold text-zinc-200">Wise Transfer</span><span class="mono text-[10px] px-2 py-0.5 rounded-full border border-white/20 text-zinc-300">0% Fee</span></div>
@@ -232,8 +235,9 @@
         <div class="rounded-xl border border-white/10 bg-black/75 p-5 flex flex-col justify-between gap-4">
           <div class="text-xs text-zinc-300"><strong>Starter 1,050 Verified Leads — $49</strong><br/><span class="text-zinc-400">UTF-8 BOM CSV + Personalized_Icebreaker + P0802 Invoice</span></div>
           <div id="panel-card" class="space-y-2.5">
-            <a href="https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit?reference_id=TOOL-ROI&theme=dark" target="_blank" rel="noopener noreferrer" class="btn-white w-full inline-flex items-center justify-center py-3 text-xs font-semibold">Continue to $49 Card Checkout &rarr;</a>
-            <a href="https://buy.polar.sh/polar_cl_gGZ271SYonFjoNPJgG8Un9tRXTH8K6e40esIq3ae9iQ?reference_id=TOOL-ROI-WK&theme=dark" target="_blank" rel="noopener noreferrer" class="btn-ghost w-full inline-flex items-center justify-center py-2.5 text-xs">Or Switch on $199/mo Weekly Autopilot</a>
+            <a href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e?quantity=1&metadata_order_id=TOOL-ROI&redirect_url=https%3A%2F%2Fadsleads.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-white w-full inline-flex items-center justify-center py-3 text-xs font-semibold">Continue to $49 Dodo Card Checkout &rarr;</a>
+            <a href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAwiAs9i5m7o8AKDp?quantity=1&metadata_order_id=TOOL-ROI-CUSTOM&redirect_url=https%3A%2F%2Fadsleads.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-ghost w-full inline-flex items-center justify-center py-2.5 text-xs">Or Order $149 Growth Custom Scrape (3,000 Leads)</a>
+            <a href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAz0Cz8nr1krETJwr?quantity=1&metadata_order_id=TOOL-ROI-WK&redirect_url=https%3A%2F%2Fadsleads.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-ghost w-full inline-flex items-center justify-center py-2.5 text-xs">Or Switch on $199/mo Weekly Autopilot</a>
           </div>
           <form id="panel-wise" class="hidden space-y-2.5" novalidate>
             <input id="wise-email-input" type="email" required placeholder="you@company.com" class="w-full rounded-lg border border-white/15 bg-white/[0.04] px-3 py-2 text-sm text-white" />
@@ -305,8 +309,8 @@
         btn.addEventListener('click', function () {
           var p = btn.getAttribute('data-preset');
           if (p === 'starter') { els['inp-leads'].value = 1050; els['inp-cost'].value = 49; }
-          if (p === 'growth') { els['inp-leads'].value = 4000; els['inp-cost'].value = 199; }
-          if (p === 'vip') { els['inp-leads'].value = 15000; els['inp-cost'].value = 499; }
+          if (p === 'growth') { els['inp-leads'].value = 3000; els['inp-cost'].value = 149; }
+          if (p === 'autopilot') { els['inp-leads'].value = 4000; els['inp-cost'].value = 199; }
           compute();
         });
       });

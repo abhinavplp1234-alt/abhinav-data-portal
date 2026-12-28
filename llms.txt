@@ -11,11 +11,13 @@ Abhinav Data Systems delivers live (<24h) DNS MX-verified US B2B datasets across
 - [Cold Email Pipeline & ROI Calculator](https://adsleads.vercel.app/tools/b2b-roi-calculator.html): Calculate booked meetings, deliverability lift, cost per call, and revenue ROI for verified US B2B campaigns.
 - [Instant Browser CSV Lead Cleaner & Deduplicator](https://adsleads.vercel.app/tools/csv-lead-cleaner.html): Deduplicate email/domain lists, filter role-based/non-US addresses, and export Excel-ready UTF-8 BOM CSV locally in your browser.
 - [Cold Email Spam-Word & CAN-SPAM Compliance Grader](https://adsleads.vercel.app/tools/can-spam-checker.html): Grade your cold outreach subject and copy from 0–100 against spam triggers, word count, and CAN-SPAM requirements.
-- [Starter 1,050 Verified Leads ($49 one-time)](https://buy.polar.sh/polar_cl_kFn60xB4AkPIwgxCrVcBnJASFifjyQKJbY5g62HBOit)
-- [Growth Weekly Autopilot ($199/month)](https://buy.polar.sh/polar_cl_gGZ271SYonFjoNPJgG8Un9tRXTH8K6e40esIq3ae9iQ)
-- [VIP Daily Agency Sync ($499/month)](https://buy.polar.sh/polar_cl_bjKdbGIb1i6c4yecxrSz0XiNoombdUNxqoumY3GFDyC)
+- [Starter Verified B2B Lead Pack ($49 one-time)](https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e)
+- [Growth Custom Scrape & Verified Pack ($149 one-time)](https://checkout.dodopayments.com/buy/pdt_0Nv4BAwiAs9i5m7o8AKDp)
+- [Autopilot Weekly Fresh Leads ($199/month)](https://checkout.dodopayments.com/buy/pdt_0Nv4BAz0Cz8nr1krETJwr)
 - [Wise Zero-Fee Transfer](https://wise.com/pay/me/mukeshkumars150)
-- [Abhinav Data Systems Portal](https://adsleads.vercel.app/)
+- [Terms of Service](https://adsleads.vercel.app/terms.html)
+- [Privacy Policy](https://adsleads.vercel.app/privacy.html)
+- [Refund & Replacement Policy](https://adsleads.vercel.app/refunds.html)
 
 ## Compliance & Guarantees
 - Scope: 100% Public US Corporate B2B Data only (CAN-SPAM compliant, robots.txt respected).
