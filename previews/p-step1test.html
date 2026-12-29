@@ -13,9 +13,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
   <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
   <style>
     :root{
@@ -25,9 +22,7 @@
       --zinc: #A1A1AA;
     }
     *{ -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-    html{ background:#000; }
-    html.lenis, html.lenis body{ height:auto; }
-    .lenis.lenis-smooth{ scroll-behavior:auto !important; }
+    html{ background:#000; scroll-behavior: smooth; }
     body{
       font-family:'Inter', system-ui, -apple-system, sans-serif;
       background:#000; color:#fff;
@@ -92,8 +87,7 @@
     .btn-white:hover .shimmer{ transform: translateX(120%); }
     .btn-ghost{
       border:1px solid var(--hairline-strong); border-radius:999px; color:#fff;
-      background: rgba(255,255,255,0.03); backdrop-filter: blur(12px);
-      transition: all .3s ease; will-change: transform;
+      background: rgba(16,16,20,0.92); transition: all .3s ease; will-change: transform;
     }
     .btn-ghost:hover{ border-color: rgba(255,255,255,.35); background: rgba(255,255,255,0.07); }
     .spot-card{
@@ -123,8 +117,8 @@
       will-change: transform;
     }
     .beam-inner{ position:relative; border-radius:19px; background:#070708; }
-    .vault-blur{ filter: blur(9px) saturate(0.6) brightness(0.72); transform: scale(1.015); user-select:none; pointer-events:none; }
-    .frost{ background: linear-gradient(180deg, rgba(7,7,8,0.52), rgba(7,7,8,0.88)); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+    .vault-blur{ opacity:0.42; transform: translateZ(0); user-select:none; pointer-events:none; }
+    .frost{ background: linear-gradient(180deg, rgba(7,7,8,0.62), rgba(7,7,8,0.92)); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transform: translateZ(0); }
     .vault-stage{ perspective: 1500px; }
     .vault-frame-3d{
       transform-style: preserve-3d;
@@ -154,13 +148,11 @@
     .ads-combo-opt[aria-selected="true"] .ads-combo-check{ opacity:1; }
     .ads-combo-check{ opacity:0; color:#ffffff; flex-shrink:0; }
 
-    #vault-scanner{ will-change:transform; }
-    #cursor-ring{
-      position:fixed; left:0; top:0; width:26px; height:26px; border-radius:999px;
-      border:1.5px solid #fff; mix-blend-mode:difference; pointer-events:none;
-      z-index:9999; opacity:0; will-change:transform;
-    }
-    .has-cursor, .has-cursor *{ cursor:none !important; }
+    .hero-beam{ background: radial-gradient(ellipse 62% 72% at 50% 0%, rgba(255,255,255,0.095), rgba(255,255,255,0.025) 45%, transparent 72%); }
+    .below-fold{ content-visibility:auto; contain-intrinsic-size:auto 640px; }
+    .gpu-reveal{ opacity:0; transform:translate3d(0,16px,0); transition: opacity .42s cubic-bezier(.22,1,.36,1), transform .42s cubic-bezier(.22,1,.36,1); }
+    .gpu-reveal.is-in{ opacity:1; transform:translate3d(0,0,0); }
+    
     @media (prefers-reduced-motion: reduce){
       .beam-wrap::before{ animation:none !important; }
     }
@@ -168,18 +160,18 @@
 </head>
 <body class="bg-black text-white antialiased">
   <div id="top-progress" aria-hidden="true"><div id="top-progress-bar"></div></div>
-  <canvas id="hero-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-75" aria-hidden="true"></canvas>
+  <div class="fixed inset-0 hero-beam pointer-events-none z-0" aria-hidden="true"></div>
   <div class="fixed inset-0 grid-bg pointer-events-none z-0" aria-hidden="true"></div>
 
   <!-- 24-Hour Rival Territory Lock Banner (Top Flow Banner - Zero Overlap on Mobile Scroll) -->
-  <div id="rival-territory-lock-banner" class="relative z-[55] border-b border-amber-400/25 bg-[#090806]/95 backdrop-blur-xl px-4 py-2.5 text-center text-[11.5px] sm:text-xs text-amber-100">
+  <div id="rival-territory-lock-banner" class="relative z-[55] border-b border-amber-400/25 bg-[#090806]/95 px-4 py-2.5 text-center text-[11.5px] sm:text-xs text-amber-100">
     <span>&#128274; 1-Buyer Territory Lock for <strong class="text-white">SimpleTiger</strong>: Reserved exclusively for <strong id="countdownRival" class="mono text-amber-300 tabular-nums">24:00:00</strong>. If unclaimed, this pack auto-transfers to another competing US B2B Growth &amp; Outbound Agencies agency so fresh signals aren't wasted.</span>
   </div>
 
   <!-- Sticky Monochrome Header -->
   <header class="sticky top-0 z-50">
     <div class="mx-auto max-w-[1200px] px-5 md:px-8 pt-4">
-      <div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/[0.08] bg-black/70 px-4 md:px-5 py-2.5 backdrop-blur-xl">
+      <div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/[0.08] bg-black/70 px-4 md:px-5 py-2.5">
         <a href="https://adsleads.vercel.app/" class="flex items-center gap-3 text-sm font-semibold tracking-tight text-white">
           <span class="grid h-7 w-7 place-items-center rounded-lg bg-white text-black">
             <i data-lucide="database" class="h-4 w-4"></i>
@@ -198,7 +190,7 @@
   <main class="relative z-10 mx-auto max-w-[1200px] px-5 md:px-8 pt-12 pb-24 md:pb-16">
     <!-- Hero -->
     <div class="mb-10">
-      <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1.5 backdrop-blur-md">
+      <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1.5">
         <span class="live-dot"></span>
         <span class="badge-mono text-zinc-300">Private Client Preview &middot; 100% Public US B2B Data &bull; CAN-SPAM Compliant</span>
       </div>
@@ -275,13 +267,9 @@
 
     <!-- 3D Floating Anti-Theft Vault Table -->
     <div class="vault-stage mb-10">
-      <div id="vault-3d-frame" class="vault-frame-3d relative overflow-hidden rounded-[20px] border border-white/[0.12] bg-[#070708]/95 backdrop-blur-2xl">
+      <div id="vault-3d-frame" class="vault-frame-3d relative overflow-hidden rounded-[20px] border border-white/[0.12] bg-[#070708]/95">
         <div class="specular-line absolute top-0 inset-x-0 z-10"></div>
-        <div id="vault-scanner" class="pointer-events-none absolute left-0 right-0 top-0 z-[6] opacity-0" style="height:1px;transform:translate3d(0,0,0)">
-          <div class="absolute inset-x-0 -top-7 h-14" style="background:linear-gradient(180deg,transparent,rgba(255,255,255,0.08),transparent)"></div>
-          <div class="absolute inset-x-0 -top-px h-px" style="background:linear-gradient(90deg,transparent,rgba(255,255,255,0.95) 25%,#FFFFFF 50%,rgba(255,255,255,0.95) 75%,transparent);box-shadow:0 0 14px rgba(255,255,255,0.7)"></div>
-          <div class="absolute right-5 top-3 mono text-[10px] tracking-[0.14em] uppercase text-zinc-300 whitespace-nowrap px-2.5 py-1 rounded-full border border-white/15 bg-black/70">ROW VERIFIED // LIVE DNS MX <span id="scanner-row" class="text-white">&middot; R01</span></div>
-        </div>
+        
 
         <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/[0.08] bg-white/[0.02] px-5 py-3.5">
           <div class="flex items-center gap-2 mono text-[11px] text-zinc-400">
@@ -474,7 +462,7 @@
     </div>
 
     <!-- $19 Fast-Start Instant Test Tripwire Banner -->
-    <div id="tripwire-19-banner" class="mb-5 glass pricing-pop rounded-2xl p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+    <div id="tripwire-19-banner" class="below-fold gpu-reveal mb-5 glass pricing-pop rounded-2xl p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
       <div>
         <div class="inline-flex items-center gap-2">
           <span class="mono rounded-full border border-emerald-400/50 bg-emerald-500/20 px-2.5 py-0.5 text-[10px] font-semibold text-emerald-200">FAST-START MICRO PACK</span>
@@ -495,8 +483,8 @@
     </div>
 
     <!-- 4-Tier Anchored Dodo Payments + Wise Checkout Bento ($499 Anchor -> $199 -> $149 -> $49 Best Value) -->
-    <div class="bento-grid mb-12 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4 items-stretch">
-      <div class="bento-card spot-card glass flex flex-col justify-between rounded-2xl border border-amber-400/35 bg-amber-500/[0.03] p-6">
+    <div class="bento-grid below-fold mb-12 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4 items-stretch">
+      <div class="bento-card gpu-reveal spot-card glass flex flex-col justify-between rounded-2xl border border-amber-400/35 bg-amber-500/[0.03] p-6">
         <div>
           <div class="flex items-center justify-between">
             <span class="mono text-[10.5px] uppercase tracking-wider text-amber-200">VIP Daily Agency Sync</span>
@@ -520,7 +508,7 @@
         </div>
       </div>
 
-      <div class="bento-card spot-card glass flex flex-col justify-between rounded-2xl p-6">
+      <div class="bento-card gpu-reveal spot-card glass flex flex-col justify-between rounded-2xl p-6">
         <div>
           <div class="mono text-[10.5px] uppercase tracking-wider text-zinc-400">Autopilot Weekly Fresh Leads</div>
           <div class="mt-4 flex items-baseline gap-1">
@@ -545,7 +533,7 @@
         </div>
       </div>
 
-      <div class="bento-card spot-card glass flex flex-col justify-between rounded-2xl p-6">
+      <div class="bento-card gpu-reveal spot-card glass flex flex-col justify-between rounded-2xl p-6">
         <div>
           <div class="flex items-center justify-between">
             <span class="mono text-[10.5px] uppercase tracking-wider text-zinc-300">Growth Custom Scrape Pack</span>
@@ -573,7 +561,7 @@
         </div>
       </div>
 
-      <div class="bento-card spot-card glass pricing-pop flex flex-col justify-between rounded-2xl border border-white/40 p-6">
+      <div class="bento-card gpu-reveal spot-card glass pricing-pop flex flex-col justify-between rounded-2xl border border-white/40 p-6">
         <div>
           <div class="flex items-center justify-between">
             <span class="mono text-[10.5px] uppercase tracking-wider text-white">Starter Verified Pack</span>
@@ -603,7 +591,7 @@
     </div>
 
     <!-- Guided Spotlight Command Drawer (4 Instant-Switch Tabs, Zero Clutter) -->
-    <div id="guided-spotlight" class="mb-10 rounded-2xl border border-white/10 bg-[#070708] p-6">
+    <div id="guided-spotlight" class="below-fold gpu-reveal mb-10 rounded-2xl border border-white/10 bg-[#070708] p-6">
       <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4 mb-5">
         <div class="mono text-[11px] uppercase tracking-[0.14em] text-zinc-400">Guided Spotlight Drawer</div>
         <div class="flex flex-wrap gap-2" role="tablist" aria-label="Deal Room Resources">
@@ -658,7 +646,7 @@
   </main>
 
   <!-- Sticky Mobile Bottom Conversion Bar -->
-  <div class="sticky-mobile-bar md:hidden fixed inset-x-0 bottom-0 z-50 flex items-center justify-between gap-3 border-t border-white/10 bg-black/90 px-4 py-2.5 backdrop-blur-xl">
+  <div class="sticky-mobile-bar md:hidden fixed inset-x-0 bottom-0 z-50 flex items-center justify-between gap-3 border-t border-white/10 bg-black/90 px-4 py-2.5">
     <div class="text-xs text-zinc-400">
       <strong class="block mono text-white">$49 &middot; Order #AD-STEP1</strong>
       <span>Expires in <span id="countdownMobile" class="mono text-zinc-300">24:00:00</span></span>
@@ -671,7 +659,7 @@
   </div>
 
   <!-- 2-Column Pure-Black Checkout Modal (Card / Wise) -->
-  <div id="checkout-modal" class="fixed inset-0 z-[120] hidden items-center justify-center bg-black/85 backdrop-blur-md p-2 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
+  <div id="checkout-modal" class="fixed inset-0 z-[120] hidden items-center justify-center bg-black/85 p-2 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
     <div class="beam-wrap w-full max-w-[780px] shadow-[0_36px_120px_rgba(0,0,0,0.96)]">
       <div class="beam-inner max-h-[88vh] overflow-y-auto p-5 md:p-7 text-left">
         <div class="flex items-start justify-between gap-4 pb-5 border-b border-white/[0.08]">
@@ -795,7 +783,7 @@
                   <i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
                 </button>
               </div>
-              <div id="checkout-country-listbox" role="listbox" aria-label="Billing Country Options" class="ads-combo-menu hidden fixed z-[210] overflow-y-auto rounded-xl border border-white/15 bg-[#09090b]/98 backdrop-blur-2xl p-1 shadow-[0_24px_64px_rgba(0,0,0,0.96)]"></div>
+              <div id="checkout-country-listbox" role="listbox" aria-label="Billing Country Options" class="ads-combo-menu hidden fixed z-[210] overflow-y-auto rounded-xl border border-white/15 bg-[#09090b]/98 p-1 shadow-[0_24px_64px_rgba(0,0,0,0.96)]"></div>
             </div>
             <p id="checkout-country-hint" class="mono text-[10px] text-zinc-500 mt-1.5">US Cards, Apple Pay, Google Pay &amp; USD ACH/Wise supported</p>
           </div>
@@ -840,7 +828,7 @@
   </div>
 
   <!-- Terms & Refund Policy Modal -->
-  <div id="terms-modal" class="fixed inset-0 z-[125] hidden items-center justify-center bg-black/80 backdrop-blur-md p-4" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title">
+  <div id="terms-modal" class="fixed inset-0 z-[125] hidden items-center justify-center bg-black/80 p-4" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title">
     <div class="beam-wrap w-full max-w-[500px] shadow-[0_32px_100px_rgba(0,0,0,0.95)]">
       <div class="beam-inner p-6 text-left">
         <div class="flex items-start justify-between gap-4">
@@ -871,7 +859,7 @@
   </div>
 
   <!-- Order Lookup / Re-Send Delivery Modal (Layer 3 Zero-Fail Guarantee) -->
-  <div id="resend-modal" class="fixed inset-0 z-[126] hidden items-center justify-center bg-black/85 backdrop-blur-md p-4" role="dialog" aria-modal="true" aria-labelledby="resend-modal-title">
+  <div id="resend-modal" class="fixed inset-0 z-[126] hidden items-center justify-center bg-black/85 p-4" role="dialog" aria-modal="true" aria-labelledby="resend-modal-title">
     <div class="beam-wrap w-full max-w-[540px] shadow-[0_32px_100px_rgba(0,0,0,0.95)]">
       <div class="beam-inner p-6 md:p-7 text-left">
         <div class="flex items-start justify-between gap-4">
@@ -930,7 +918,7 @@
   </div>
 
   <!-- Monochrome Exit-Intent Rescue Bar (Max 1x Per Session) -->
-  <div id="exit-intent-rescue-bar" class="hidden fixed inset-x-0 bottom-0 z-[115] border-t border-white/20 bg-[#08080A]/95 backdrop-blur-xl px-4 sm:px-6 py-3.5 shadow-[0_-20px_60px_rgba(0,0,0,0.85)]" role="region" aria-label="Before you leave">
+  <div id="exit-intent-rescue-bar" class="hidden fixed inset-x-0 bottom-0 z-[115] border-t border-white/20 bg-[#08080A]/95 px-4 sm:px-6 py-3.5 shadow-[0_-20px_60px_rgba(0,0,0,0.85)]" role="region" aria-label="Before you leave">
     <div class="max-w-5xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
       <p class="text-xs sm:text-[13px] leading-relaxed text-zinc-200">
         <span class="mono inline-block rounded-full border border-white/20 bg-white/10 px-2 py-0.5 text-[10px] font-semibold text-white mr-2">WAIT</span>
@@ -946,7 +934,7 @@
     </div>
   </div>
 
-  <div id="cursor-ring" aria-hidden="true"></div>
+  
 
   <script>
     (function () {
@@ -1348,9 +1336,7 @@
 
         if (useFixedPortal) {
           window.addEventListener('resize', function () { if (isOpen) positionMenu(); });
-          window.addEventListener('scroll', function (e) {
-            if (isOpen && e.target !== menuEl && !menuEl.contains(e.target)) positionMenu();
-          }, true);
+          
         }
 
         return {
@@ -1962,17 +1948,7 @@
       document.addEventListener('mouseleave', function (e) {
         if (e && e.clientY <= 10) triggerExitRescueBar();
       }, { passive: true });
-      var prevScrollY = window.scrollY || 0;
-      var prevScrollTs = Date.now();
-      window.addEventListener('scroll', function () {
-        var curY = window.scrollY || 0;
-        var nowMs = Date.now();
-        if (curY > 380 && prevScrollY - curY > 120 && nowMs - prevScrollTs < 450) {
-          triggerExitRescueBar();
-        }
-        prevScrollY = curY;
-        prevScrollTs = nowMs;
-      }, { passive: true });
+      
 
       // Guided Spotlight, Pipeline Leak Meter & Micro-Yes Commitment interactive controls
       var spotTabs = document.querySelectorAll('[data-spotlight-tab]');
@@ -2022,136 +1998,22 @@
         gBtn.addEventListener('click', showMicroYesComplete);
       });
 
-      // Cursor Spotlight Glow
-      var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (fine) {
-        document.querySelectorAll('.spot-card').forEach(function (card) {
-          card.addEventListener('pointermove', function (e) {
-            var r = card.getBoundingClientRect();
-            card.style.setProperty('--x', (e.clientX - r.left) + 'px');
-            card.style.setProperty('--y', (e.clientY - r.top) + 'px');
-          }, { passive: true });
-        });
-      }
-
-      // Draggable X-Ray Scanner on Vault Frame
-      var scanner = document.getElementById('vault-scanner');
-      var frameEl = document.getElementById('vault-3d-frame');
-      var scanRow = document.getElementById('scanner-row');
-      var scan = { y: 0, target: 0, active: false, drag: false, locked: false, box: null, lastRow: '' };
-      function cacheFrame() {
-        if (!frameEl) return;
-        var r = frameEl.getBoundingClientRect();
-        scan.box = { t: r.top + window.scrollY, h: r.height };
-      }
-      function applyScan(e) {
-        if (!scan.box) cacheFrame();
-        if (!scan.box) return;
-        var y = e.clientY + window.scrollY - scan.box.t;
-        scan.target = Math.max(0, Math.min(scan.box.h - 2, y));
-        var idx = Math.min(15, Math.max(1, Math.floor((scan.target - 102) / 44) + 1));
-        var label = '· R' + (idx < 10 ? '0' : '') + idx + (scan.locked ? ' · LOCK' : '');
-        if (scanRow && label !== scan.lastRow) { scanRow.textContent = label; scan.lastRow = label; }
-      }
-      if (frameEl && scanner && window.gsap) {
-        frameEl.addEventListener('mouseenter', function (e) { cacheFrame(); scan.active = true; gsap.to(scanner, { opacity: 1, duration: 0.35 }); applyScan(e); });
-        frameEl.addEventListener('mouseleave', function () { scan.active = false; scan.drag = false; gsap.to(scanner, { opacity: 0, duration: 0.35 }); });
-        frameEl.addEventListener('mousemove', function (e) { if (scan.active && (!scan.locked || scan.drag)) applyScan(e); }, { passive: true });
-        gsap.ticker.add(function () {
-          scan.y += (scan.target - scan.y) * 0.16;
-          scanner.style.transform = 'translate3d(0,' + scan.y.toFixed(2) + 'px,0)';
-        });
-      }
-
-      // Volumetric Particle Canvas
-      var canvas = document.getElementById('hero-canvas');
-      if (canvas && !reduce) {
-        var ctx = canvas.getContext('2d');
-        var DPR = Math.min(window.devicePixelRatio || 1, 2);
-        var w = 0, h = 0, stars = [], mx = 0.5, tx = 0.5;
-        function resize() {
-          w = window.innerWidth; h = window.innerHeight;
-          canvas.width = w * DPR; canvas.height = h * DPR;
-          ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
-          stars = Array.from({ length: w < 640 ? 45 : 90 }, function () {
-            return { x: Math.random() * w, y: Math.random() * h, r: Math.random() * 1.4 + 0.35, v: Math.random() * 0.18 + 0.04, a: Math.random() * 0.5 + 0.12 };
-          });
-        }
-        resize();
-        window.addEventListener('resize', resize, { passive: true });
-        window.addEventListener('mousemove', function (e) { tx = e.clientX / window.innerWidth; }, { passive: true });
-        function draw() {
-          mx += (tx - mx) * 0.04;
-          ctx.clearRect(0, 0, w, h);
-          var cx = w * 0.5 + (mx - 0.5) * 50;
-          var grad = ctx.createLinearGradient(0, 0, 0, h * 0.72);
-          grad.addColorStop(0, 'rgba(255,255,255,0.09)');
-          grad.addColorStop(1, 'rgba(255,255,255,0)');
-          ctx.beginPath();
-          ctx.moveTo(cx - 80, 0); ctx.lineTo(cx + 80, 0);
-          ctx.lineTo(cx + Math.min(w * 0.3, 360), h * 0.72);
-          ctx.lineTo(cx - Math.min(w * 0.3, 360), h * 0.72);
-          ctx.closePath(); ctx.fillStyle = grad; ctx.fill();
-          for (var j = 0; j < stars.length; j++) {
-            var s = stars[j];
-            s.y -= s.v;
-            if (s.y < -2) { s.y = h + 2; s.x = Math.random() * w; }
-            ctx.fillStyle = 'rgba(255,255,255,' + s.a + ')';
-            ctx.beginPath();
-            ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-            ctx.fill();
-          }
-          requestAnimationFrame(draw);
-        }
-        requestAnimationFrame(draw);
-      }
-
-      // Lenis + GSAP ScrollTrigger + Cursor Ring + Magnetic Buttons
-      if (window.gsap && window.ScrollTrigger) {
-        gsap.registerPlugin(ScrollTrigger);
-        if (window.Lenis && !reduce) {
-          var lenis = new Lenis({ lerp: 0.09, smoothWheel: true });
-          lenis.on('scroll', ScrollTrigger.update);
-          gsap.ticker.add(function (t) { lenis.raf(t * 1000); });
-          gsap.ticker.lagSmoothing(0);
-        }
-        gsap.to('#top-progress-bar', {
-          scaleX: 1, ease: 'none',
-          scrollTrigger: { trigger: document.body, start: 'top top', end: 'bottom bottom', scrub: true }
-        });
-        gsap.fromTo('#vault-3d-frame',
-          { rotateX: 8, scale: 0.98 },
-          { rotateX: 0, scale: 1, ease: 'none', scrollTrigger: { trigger: '#vault-3d-frame', start: 'top 95%', end: 'top 35%', scrub: 0.7 } }
-        );
-        gsap.fromTo('.bento-card',
-          { y: 20 },
-          { y: 0, duration: 0.6, stagger: 0.06, ease: 'power3.out', scrollTrigger: { trigger: '.bento-grid', start: 'top 90%', once: true } }
-        );
-
-        var ring = document.getElementById('cursor-ring');
-        if (ring && fine && !reduce) {
-          document.documentElement.classList.add('has-cursor');
-          gsap.set(ring, { xPercent: -50, yPercent: -50 });
-          var ringX = gsap.quickTo(ring, 'x', { duration: 0.28, ease: 'power3.out' });
-          var ringY = gsap.quickTo(ring, 'y', { duration: 0.28, ease: 'power3.out' });
-          var snapEl = null, ringShown = false;
-          window.addEventListener('mousemove', function (e) {
-            if (!ringShown) { ringShown = true; gsap.to(ring, { opacity: 1, duration: 0.3 }); }
-            if (!snapEl) { ringX(e.clientX); ringY(e.clientY); }
-          }, { passive: true });
-          document.addEventListener('mouseover', function (e) {
-            var t = e.target.closest ? e.target.closest('a, button, .btn-white, .btn-ghost') : null;
-            if (!t || t === snapEl) return;
-            snapEl = t;
-            var r = t.getBoundingClientRect();
-            gsap.to(ring, { x: r.left + r.width / 2, y: r.top + r.height / 2, width: r.width + 14, height: r.height + 14, borderRadius: 999, duration: 0.4, ease: 'expo.out', overwrite: 'auto' });
-          });
-          document.addEventListener('mouseout', function (e) {
-            if (!snapEl || (e.relatedTarget && snapEl.contains(e.relatedTarget))) return;
-            snapEl = null;
-            gsap.to(ring, { width: 26, height: 26, borderRadius: 999, duration: 0.35, ease: 'expo.out' });
-          });
+      // Lightweight one-time GPU IntersectionObserver reveals (translate3d + opacity)
+      var gpuEls = document.querySelectorAll('.gpu-reveal');
+      if (gpuEls.length) {
+        var rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (rm || typeof IntersectionObserver !== 'function') {
+          gpuEls.forEach(function (el) { el.classList.add('is-in'); });
+        } else {
+          var gIO = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-in');
+                gIO.unobserve(entry.target);
+              }
+            });
+          }, { rootMargin: '0px 0px -40px 0px', threshold: 0.04 });
+          gpuEls.forEach(function (el) { gIO.observe(el); });
         }
       }
     })();

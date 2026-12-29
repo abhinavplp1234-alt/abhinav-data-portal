@@ -14,9 +14,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
 <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 <style>
   :root{
@@ -26,35 +23,23 @@
     --zinc: #A1A1AA;
   }
   *{ -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
-  html{ background:#000; }
-  html.lenis, html.lenis body{ height:auto; }
-  .lenis.lenis-smooth{ scroll-behavior:auto !important; }
+  html{ background:#000; scroll-behavior: smooth; }
   body{
     font-family:'Inter', system-ui, -apple-system, sans-serif;
     background:#000; color:#fff;
     overflow-x:hidden; letter-spacing:-0.01em;
   }
-  @property --angle{ syntax:'<angle>'; initial-value:0deg; inherits:false; }
   @keyframes spin-beam{ to{ transform: rotate(360deg); } }
   @keyframes pulse-dot{ 0%,100%{ opacity:1; transform:scale(1);} 50%{ opacity:.55; transform:scale(.82);} }
   @keyframes marquee{ to{ transform: translateX(-50%);} }
-  @keyframes chipFloat{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-9px);} }
+  @keyframes chipFloat{ 0%,100%{ transform:translate3d(0,0,0);} 50%{ transform:translate3d(0,-7px,0);} }
+  @keyframes scroll-progress-x{ from{ transform:scaleX(0); } to{ transform:scaleX(1); } }
   ::selection{ background:#fff; color:#000; }
   @layer components {
   .mono{ font-family:'JetBrains Mono', monospace; }
   .display-tight{ letter-spacing:-0.045em; }
   .metallic{
     background: linear-gradient(180deg, #FFFFFF 0%, #E4E4E7 38%, #71717A 100%);
-    -webkit-background-clip:text; background-clip:text;
-    -webkit-text-fill-color:transparent; color:transparent;
-  }
-  .metallic:has(.word-inner){
-    background: none;
-    -webkit-background-clip: border-box; background-clip: border-box;
-    -webkit-text-fill-color: initial; color:#fff;
-  }
-  .metallic .word-inner{
-    background: linear-gradient(180deg, #FFFFFF 0%, #E4E4E7 38%, #8A8A94 100%);
     -webkit-background-clip:text; background-clip:text;
     -webkit-text-fill-color:transparent; color:transparent;
   }
@@ -85,6 +70,12 @@
     mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, black 30%, transparent 75%);
     -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, black 30%, transparent 75%);
   }
+  .hero-beam{
+    background: radial-gradient(ellipse 62% 72% at 50% 0%, rgba(255,255,255,0.095), rgba(255,255,255,0.025) 45%, transparent 72%);
+  }
+  .ambient-radial{
+    background: radial-gradient(ellipse at center, rgba(255,255,255,0.055) 0%, transparent 70%);
+  }
   .noise::after{
     content:""; position:absolute; inset:0; pointer-events:none; opacity:0.035;
     background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
@@ -92,10 +83,9 @@
   .btn-white{
     position:relative; overflow:hidden; isolation:isolate;
     background:#fff; color:#000; border-radius:999px;
-    transition: box-shadow .35s cubic-bezier(.22,1,.36,1), transform .35s cubic-bezier(.22,1,.36,1);
-    will-change: transform;
+    transition: transform .28s cubic-bezier(.22,1,.36,1);
   }
-  .btn-white:hover{ box-shadow: 0 0 0 1px rgba(255,255,255,.9), 0 12px 40px rgba(255,255,255,.18), 0 2px 12px rgba(255,255,255,.25); }
+  .btn-white:hover{ transform: translate3d(0,-1px,0); }
   .btn-white .shimmer{
     position:absolute; inset:0; z-index:1; pointer-events:none;
     background: linear-gradient(105deg, transparent 35%, rgba(255,255,255,.85) 50%, transparent 65%);
@@ -106,46 +96,28 @@
   .btn-white:hover .shimmer{ transform: translateX(120%); }
   .btn-ghost{
     border:1px solid var(--hairline-strong); border-radius:999px; color:#fff;
-    background: rgba(255,255,255,0.03); backdrop-filter: blur(12px);
-    transition: all .3s ease; will-change: transform;
+    background: rgba(16,16,20,0.92);
+    transition: border-color .25s ease, background-color .25s ease;
   }
-  .btn-ghost:hover{ border-color: rgba(255,255,255,.35); background: rgba(255,255,255,0.07); }
+  .btn-ghost:hover{ border-color: rgba(255,255,255,.35); background: rgba(28,28,34,0.95); }
   .spot-card{
-    --x: 50%; --y: 50%;
     position:relative; overflow:hidden;
     background:#070708; border:1px solid var(--hairline);
-    transition: border-color .35s ease;
+    transition: border-color .28s ease;
   }
-  .spot-card::before{
-    content:""; position:absolute; inset:0; border-radius:inherit; padding:1px;
-    background: radial-gradient(420px circle at var(--x) var(--y), rgba(255,255,255,0.55), rgba(255,255,255,0.12) 38%, transparent 65%);
-    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-    -webkit-mask-composite: xor; mask-composite: exclude;
-    opacity:0; transition: opacity .35s ease; pointer-events:none; z-index:3;
-  }
-  .spot-card::after{
-    content:""; position:absolute; inset:0; pointer-events:none; z-index:1;
-    background: radial-gradient(520px circle at var(--x) var(--y), rgba(255,255,255,0.07), transparent 55%);
-    opacity:0; transition: opacity .35s ease;
-  }
-  .spot-card:hover::before, .spot-card:hover::after{ opacity:1; }
-  .spot-card.is-active{ border-color: rgba(255,255,255,0.28); }
-  .spot-card.is-active::before{ opacity:1; }
+  .spot-card:hover{ border-color: rgba(255,255,255,0.24); }
   .beam-wrap{ position:relative; border-radius:20px; padding:1.5px; overflow:hidden; background:#0a0a0b; }
   .beam-wrap::before{
     content:""; position:absolute; inset:-60%;
     background: conic-gradient(from 0deg, transparent 0deg, rgba(255,255,255,0.95) 55deg, rgba(255,255,255,0.25) 110deg, transparent 170deg, transparent 360deg);
     animation: spin-beam 3.2s linear infinite;
-    will-change: transform;
   }
   .beam-inner{ position:relative; border-radius:19px; background:#070708; }
-  .vault-blur{ filter: blur(9px) saturate(0.6) brightness(0.72); transform: scale(1.015); user-select:none; pointer-events:none; }
-  .frost{ background: linear-gradient(180deg, rgba(7,7,8,0.52), rgba(7,7,8,0.88)); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .vault-blur{ opacity:0.42; transform: translateZ(0); user-select:none; pointer-events:none; }
+  .frost{ background: linear-gradient(180deg, rgba(7,7,8,0.62), rgba(7,7,8,0.92)); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transform: translateZ(0); }
   .terminal-scene{ perspective:1400px; }
   .terminal-3d{
-    transform: perspective(1400px) rotateX(22deg) scale(0.92);
-    transform-origin: 50% 0%; will-change: transform;
-    box-shadow: 0 40px 120px rgba(0,0,0,0.85), 0 0 0 1px rgba(255,255,255,0.06), 0 0 80px rgba(255,255,255,0.05);
+    box-shadow: 0 36px 96px rgba(0,0,0,0.85), 0 0 0 1px rgba(255,255,255,0.06);
   }
   .terminal-glow{
     position:absolute; inset:-1px; border-radius:20px; pointer-events:none;
@@ -155,10 +127,11 @@
     -webkit-mask-composite: xor; mask-composite: exclude; padding:1px;
   }
   .live-dot{ width:7px; height:7px; border-radius:999px; background:#22C55E; box-shadow:0 0 10px rgba(34,197,94,0.9); animation:pulse-dot 2s ease-in-out infinite; flex-shrink:0; }
-  .word-mask{ display:inline-block; overflow:hidden; vertical-align:bottom; padding-bottom:0.08em; margin-bottom:-0.08em; }
-  .word-inner{ display:inline-block; will-change:transform; }
   .marquee-track{ display:flex; width:max-content; animation: marquee 28s linear infinite; }
   .pricing-pop{ box-shadow: 0 0 0 1px rgba(255,255,255,0.22), 0 24px 80px rgba(255,255,255,0.07), 0 30px 90px rgba(0,0,0,0.8); }
+  .below-fold{ content-visibility:auto; contain-intrinsic-size:auto 760px; }
+  .gpu-reveal{ opacity:0; transform:translate3d(0,18px,0); transition: opacity .45s cubic-bezier(.22,1,.36,1), transform .45s cubic-bezier(.22,1,.36,1); }
+  .gpu-reveal.is-in{ opacity:1; transform:translate3d(0,0,0); }
   .scrollbar-none::-webkit-scrollbar{ display:none; }
   .scrollbar-none{ scrollbar-width:none; }
     .ads-combo-menu::-webkit-scrollbar{ width:6px; }
@@ -177,116 +150,82 @@
     .ads-combo-opt[aria-selected="true"] .ads-combo-check{ opacity:1; }
     .ads-combo-check{ opacity:0; color:#ffffff; flex-shrink:0; }
 
-
-  /* ── CINEMA TRACK ── */
-  #pipeline-pin{ height:100vh; min-height:680px; }
-  #cinema-viewport{ perspective:1400px; }
-  #cinema-track{ will-change:transform; transform-style:preserve-3d; }
+  /* ── CINEMA TRACK (Native Smooth Horizontal Scroll) ── */
+  #pipeline-pin{ position:relative; }
   .cinema-card{
-    width:min(84vw, 600px); flex-shrink:0; position:relative; z-index:10;
-    transform-style:preserve-3d; will-change:transform;
-    box-shadow: 0 30px 80px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.04);
+    width:min(84vw, 520px); flex-shrink:0; position:relative; z-index:10;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.7), 0 0 0 1px rgba(255,255,255,0.04);
   }
-  .cinema-card .parallax-inner{ will-change:transform; position:relative; z-index:2; }
+  .cinema-card .parallax-inner{ position:relative; z-index:2; }
   .cinema-ghost{
     position:absolute; right:12px; bottom:-24px; z-index:0;
     font-size:180px; font-weight:800; line-height:1; letter-spacing:-0.05em;
     color:transparent; -webkit-text-stroke:1px rgba(255,255,255,0.09);
     user-select:none; pointer-events:none;
   }
-  #laser-svg{ position:absolute; top:50%; left:0; transform:translateY(-50%); z-index:0; overflow:visible; pointer-events:none; }
-  .laser-glow-path{ filter: drop-shadow(0 0 6px rgba(255,255,255,0.8)) drop-shadow(0 0 22px rgba(255,255,255,0.35)); }
-  .laser-node{ transition: opacity .3s ease; filter: drop-shadow(0 0 8px rgba(255,255,255,0.9)); }
 
   /* ── PORTAL ── */
-  #portal-pin{ height:100vh; min-height:640px; overflow:hidden; }
+  #portal-pin{ min-height:360px; overflow:hidden; }
   #portal-text{
-    will-change:transform, opacity, filter; transform-origin:50% 50%;
-    line-height:0.88; letter-spacing:-0.045em;
-    font-size:clamp(56px, 12vw, 168px);
+    line-height:0.9; letter-spacing:-0.045em;
+    font-size:clamp(52px, 10vw, 132px);
   }
   #portal-ring{
-    position:absolute; left:50%; top:50%; translate:-50% -50%;
-    width:min(58vw, 460px); height:min(58vw, 460px); border-radius:999px;
-    border:1px solid rgba(255,255,255,0.16);
-    box-shadow: 0 0 0 1px rgba(255,255,255,0.04), 0 0 90px rgba(255,255,255,0.08), inset 0 0 80px rgba(255,255,255,0.04);
-    will-change:transform, opacity; pointer-events:none;
+    position:absolute; left:50%; top:50%; transform:translate3d(-50%,-50%,0);
+    width:min(54vw, 400px); height:min(54vw, 400px); border-radius:999px;
+    border:1px solid rgba(255,255,255,0.14);
+    pointer-events:none;
   }
   #portal-ring2{
-    position:absolute; left:50%; top:50%; translate:-50% -50%;
-    width:min(80vw, 680px); height:min(80vw, 680px); border-radius:999px;
-    border:1px solid rgba(255,255,255,0.07);
-    will-change:transform, opacity; pointer-events:none;
+    position:absolute; left:50%; top:50%; transform:translate3d(-50%,-50%,0);
+    width:min(76vw, 600px); height:min(76vw, 600px); border-radius:999px;
+    border:1px solid rgba(255,255,255,0.06);
+    pointer-events:none;
   }
 
-  /* ── STACK DECK ── */
-  .stack-card{
-    position:sticky; will-change:transform, filter;
-    transform-origin:center top;
-  }
-  .skew-target{ will-change:transform; }
-
-  /* ── SPINE LASER ── */
-  #spine-beam{ position:fixed; top:0; bottom:0; left:50%; width:1px; transform:translateX(-50%); z-index:30; pointer-events:none; }
-  #spine-base{ position:absolute; inset:0; background:linear-gradient(180deg, transparent, rgba(255,255,255,0.10) 20%, rgba(255,255,255,0.10) 80%, transparent); }
-  #spine-progress{ position:absolute; top:0; left:0; width:100%; height:100%; background:linear-gradient(180deg, rgba(255,255,255,0.55), rgba(255,255,255,0.9)); transform:scaleY(0); transform-origin:top; box-shadow:0 0 12px rgba(255,255,255,0.5); }
-  #spine-glow{
-    position:absolute; left:50%; top:0; width:3px; height:150px; transform:translate(-50%, -50%);
-    background:linear-gradient(180deg, transparent, #fff 30%, #fff 70%, transparent);
-    filter:blur(0.5px); box-shadow:0 0 18px rgba(255,255,255,0.9), 0 0 46px rgba(255,255,255,0.4);
-    border-radius:999px; will-change:top, opacity;
-  }
   #top-progress{ position:fixed; top:0; left:0; right:0; height:2px; z-index:60; background:transparent; pointer-events:none; }
-  #top-progress-bar{ height:100%; width:100%; background:linear-gradient(90deg, rgba(255,255,255,0.4), #fff); transform:scaleX(0); transform-origin:left; box-shadow:0 0 12px rgba(255,255,255,0.6); }
-  .laser-divider{ position:relative; height:1px; background:rgba(255,255,255,0.07); overflow:visible; }
+  #top-progress-bar{ height:100%; width:100%; background:linear-gradient(90deg, rgba(255,255,255,0.4), #fff); transform:scaleX(0); transform-origin:left; }
+  @supports (animation-timeline: scroll()){
+    #top-progress-bar{ animation: scroll-progress-x linear both; animation-timeline: scroll(); }
+  }
+  .laser-divider{ position:relative; height:1px; background:rgba(255,255,255,0.07); overflow:hidden; }
   .laser-divider .beam{
-    position:absolute; inset:-1px 0; transform:scaleX(0);
-    background:linear-gradient(90deg, transparent, rgba(255,255,255,0.9) 50%, transparent);
-    box-shadow:0 0 16px rgba(255,255,255,0.5); transform-origin:center;
+    position:absolute; inset:0;
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,0.75) 50%, transparent);
   }
   /* ── Interactive additions ── */
   .filter-tab{
     font-family:'JetBrains Mono', monospace; font-size:11px; letter-spacing:0.12em; text-transform:uppercase;
     color:#A1A1AA; border:1px solid rgba(255,255,255,0.08); background:rgba(255,255,255,0.02);
     padding:9px 14px; border-radius:999px; cursor:pointer;
-    transition: color .35s ease, background-color .35s ease, border-color .35s ease;
+    transition: color .25s ease, background-color .25s ease, border-color .25s ease;
   }
   .filter-tab:hover{ color:#fff; border-color:rgba(255,255,255,0.22); }
   .filter-tab.is-on{ color:#000; background:#fff; border-color:#fff; }
-  #cursor-ring{
-    position:fixed; left:0; top:0; width:26px; height:26px; border-radius:999px;
-    border:1.5px solid #fff; mix-blend-mode:difference; pointer-events:none;
-    z-index:9999; opacity:0; will-change:transform;
-  }
-  .has-cursor, .has-cursor *{ cursor:none !important; }
-  #globe-canvas{ display:block; width:100%; height:100%; touch-action:none; cursor:grab; }
-  #vault-scanner{ will-change:transform; }
-  #hero-globe-canvas{ display:block; width:100%; height:100%; touch-action:none; cursor:grab; }
-  .float-chip{ position:absolute; will-change:transform; animation: chipFloat 7s ease-in-out infinite; }
+  #globe-canvas{ display:block; width:100%; height:100%; touch-action:pan-y; cursor:grab; }
+  #hero-globe-canvas{ display:block; width:100%; height:100%; touch-action:pan-y; cursor:grab; }
+  .float-chip{ position:absolute; animation: chipFloat 7s ease-in-out infinite; }
   .float-chip-b{ animation-duration:8.5s; animation-delay:1.2s; }
 
   /* ── Modal Transitions ── */
   .modal-backdrop{ transition: opacity .22s ease; }
   }
   @media (prefers-reduced-motion: reduce){
-    .marquee-track, .beam-wrap::before{ animation:none !important; }
+    html{ scroll-behavior:auto; }
+    .gpu-reveal{ opacity:1; transform:none; transition:none; }
+    .marquee-track, .beam-wrap::before, .float-chip{ animation:none !important; }
   }
 </style>
 </head>
 <body class="bg-black text-white antialiased">
 
-<!-- Scroll progress + spine lasers -->
+<!-- Scroll progress bar (native compositor) -->
 <div id="top-progress" aria-hidden="true"><div id="top-progress-bar"></div></div>
-<div id="spine-beam" class="hidden md:block" aria-hidden="true">
-  <div id="spine-base"></div>
-  <div id="spine-progress"></div>
-  <div id="spine-glow"></div>
-</div>
 
 <!-- ══════════ NAV ══════════ -->
-<header id="site-nav" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+<header id="site-nav" class="fixed top-0 left-0 right-0 z-50">
   <div class="max-w-[1200px] mx-auto px-5 md:px-8">
-    <div class="mt-4 flex items-center justify-between h-[52px] px-4 md:px-5 rounded-2xl border border-white/[0.08] bg-black/60 backdrop-blur-xl">
+    <div class="mt-4 flex items-center justify-between h-[52px] px-4 md:px-5 rounded-2xl border border-white/[0.08] bg-[#070708]/95">
       <a href="#top" class="flex items-center gap-3 shrink-0" aria-label="Abhinav Data Systems home">
         <span class="w-7 h-7 rounded-lg bg-white text-black flex items-center justify-center">
           <i data-lucide="database" class="w-4 h-4"></i>
@@ -322,9 +261,8 @@
 
 <!-- ══════════ HERO ══════════ -->
 <section id="top" class="relative overflow-hidden noise">
-  <canvas id="hero-canvas" class="absolute inset-0 w-full h-full pointer-events-none" aria-hidden="true"></canvas>
+  <div class="absolute inset-0 hero-beam pointer-events-none" aria-hidden="true"></div>
   <div class="absolute inset-0 grid-bg pointer-events-none" aria-hidden="true"></div>
-  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[420px] rounded-full bg-white/[0.05] blur-[110px] pointer-events-none" aria-hidden="true"></div>
   <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-black to-transparent pointer-events-none" aria-hidden="true"></div>
 
   <div class="relative max-w-[1200px] mx-auto px-5 md:px-8 pt-[104px] md:pt-[124px] pb-6 flex flex-col">
@@ -333,11 +271,11 @@
       <!-- ── LEFT · PITCH ── -->
       <div class="text-left">
         <div class="hero-fade flex flex-wrap items-center gap-2">
-          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-white/10 bg-white/[0.04] backdrop-blur-md">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-white/10 bg-[#0d0d10]">
             <span class="live-dot"></span>
             <span class="badge-mono text-zinc-300">100% Public US B2B Data &bull; CAN-SPAM Compliant</span>
           </div>
-          <div id="factory-pulse-badge" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-emerald-400/30 bg-emerald-500/10 backdrop-blur-md">
+          <div id="factory-pulse-badge" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-emerald-400/30 bg-emerald-500/10">
             <span class="live-dot"></span>
             <span class="mono text-[10.5px] text-emerald-200">5 Extraction Engines Active &bull; Last SMTP Verification: &lt;15m ago</span>
           </div>
@@ -388,12 +326,9 @@
 
       <!-- ── RIGHT · LIVE TERMINAL + WIREFRAME GLOBE ── -->
       <div class="relative hero-fade" id="hero-right-stage">
-        <div class="absolute -inset-10 rounded-[40px] bg-white/[0.04] blur-[90px] pointer-events-none" aria-hidden="true"></div>
-
         <div style="perspective:1400px">
-          <div id="hero-terminal" class="relative rounded-[20px] border border-white/[0.12] bg-[#070708]/95 backdrop-blur-xl overflow-hidden"
-               style="transform:rotateX(5deg) rotateY(-8deg); transform-style:preserve-3d; will-change:transform;
-                      box-shadow: 0 60px 120px -30px rgba(0,0,0,0.9), 0 0 0 1px rgba(255,255,255,0.04), 0 0 90px rgba(255,255,255,0.06);">
+          <div id="hero-terminal" class="relative rounded-[20px] border border-white/[0.12] bg-[#070708] overflow-hidden"
+               style="box-shadow: 0 36px 88px -24px rgba(0,0,0,0.9), 0 0 0 1px rgba(255,255,255,0.04);">
             <div class="specular-line absolute top-0 inset-x-0 z-10"></div>
 
             <div class="flex items-center justify-between px-4 py-3 border-b border-white/[0.07] bg-white/[0.02]">
@@ -559,13 +494,13 @@
 
 <div class="laser-divider" aria-hidden="true"><div class="beam"></div></div>
 
-<!-- ══════════ 1 · PINNED HORIZONTAL CINEMA TRACK ══════════ -->
-<section id="pipeline" class="relative bg-black">
+<!-- ══════════ 1 · HORIZONTAL PIPELINE TRACK ══════════ -->
+<section id="pipeline" class="below-fold gpu-reveal relative bg-black py-16 md:py-24">
   <div id="pipeline-pin" class="relative overflow-hidden flex flex-col justify-center">
     <div class="absolute inset-0 grid-bg opacity-60 pointer-events-none" aria-hidden="true"></div>
-    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[420px] rounded-full bg-white/[0.04] blur-[130px] pointer-events-none" aria-hidden="true"></div>
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[420px] rounded-full ambient-radial pointer-events-none" aria-hidden="true"></div>
 
-    <div class="relative max-w-[1200px] mx-auto px-5 md:px-8 w-full pt-24 shrink-0">
+    <div class="relative max-w-[1200px] mx-auto px-5 md:px-8 w-full shrink-0">
       <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-5">
         <div>
           <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/10 bg-white/[0.04]">
@@ -583,30 +518,14 @@
       <div class="flex items-center gap-3 mt-6">
         <span class="mono text-[11px] text-zinc-400" id="pipeline-step-label">01 / 05</span>
         <div class="flex-1 h-px bg-white/10 relative overflow-hidden rounded-full">
-          <div id="pipeline-progress" class="absolute inset-y-0 left-0 w-0 bg-white shadow-[0_0_12px_rgba(255,255,255,0.8)]"></div>
+          <div id="pipeline-progress" class="absolute inset-y-0 left-0 w-full bg-white/40"></div>
         </div>
-        <span class="mono text-[11px] text-zinc-600 hidden sm:inline">Vertical scroll → horizontal glide</span>
+        <span class="mono text-[11px] text-zinc-600 hidden sm:inline">Scroll horizontally to inspect all 5 pipelines</span>
       </div>
     </div>
 
-    <div id="cinema-viewport" class="relative mt-7 overflow-visible">
-      <div id="cinema-fade-l" class="absolute left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-black to-transparent z-20 pointer-events-none"></div>
-      <div id="cinema-fade-r" class="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-black to-transparent z-20 pointer-events-none"></div>
-
-      <div id="cinema-track" class="flex gap-5 md:gap-7 w-max items-stretch px-5 md:px-[max(2rem,calc((100vw-1200px)/2+2rem))]">
-        <svg id="laser-svg" aria-hidden="true">
-          <defs>
-            <linearGradient id="laser-grad" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0" stop-color="white" stop-opacity="0"/>
-              <stop offset="0.08" stop-color="white" stop-opacity="0.95"/>
-              <stop offset="0.92" stop-color="white" stop-opacity="0.95"/>
-              <stop offset="1" stop-color="white" stop-opacity="0"/>
-            </linearGradient>
-          </defs>
-          <path id="laser-glow" fill="none" stroke="white" stroke-opacity="0.16" stroke-width="7" stroke-linecap="round"/>
-          <path id="laser-path" class="laser-glow-path" fill="none" stroke="url(#laser-grad)" stroke-width="1.5" stroke-linecap="round"/>
-          <g id="laser-nodes"></g>
-        </svg>
+    <div id="cinema-viewport" class="relative mt-7 overflow-x-auto snap-x snap-mandatory scrollbar-none">
+      <div id="cinema-track" class="flex gap-5 md:gap-7 w-max items-stretch px-5 md:px-[max(2rem,calc((100vw-1200px)/2+2rem))] pb-2">
 
         <!-- CARD 01 -->
         <article class="cinema-card spot-card skew-target rounded-2xl p-7 md:p-9 min-h-[460px] md:min-h-[500px] flex flex-col" data-index="0">
@@ -764,35 +683,30 @@
   </div>
 </section>
 
-<!-- ══════════ 2 · GIANT TYPOGRAPHY PORTAL ZOOM-THROUGH ══════════ -->
-<section id="portal" class="relative bg-black">
-  <div id="portal-pin" class="relative flex items-center justify-center bg-black">
+<!-- ══════════ 2 · GIANT TYPOGRAPHY VAULT PORTAL ══════════ -->
+<section id="portal" class="below-fold gpu-reveal relative bg-black py-20 md:py-28">
+  <div id="portal-pin" class="relative flex items-center justify-center bg-black py-12">
     <div class="absolute inset-0 grid-bg opacity-50 pointer-events-none" aria-hidden="true"></div>
-    <div id="portal-vignette" class="absolute inset-0 pointer-events-none opacity-0" style="background:radial-gradient(ellipse 60% 55% at 50% 50%, rgba(255,255,255,0.10), transparent 70%)" aria-hidden="true"></div>
+    <div id="portal-vignette" class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse 60% 55% at 50% 50%, rgba(255,255,255,0.06), transparent 70%)" aria-hidden="true"></div>
     <div id="portal-ring2" aria-hidden="true"></div>
     <div id="portal-ring" aria-hidden="true"></div>
-    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[280px] rounded-full bg-white/[0.06] blur-[110px] pointer-events-none" aria-hidden="true"></div>
 
     <div class="relative z-10 text-center px-5">
-      <div id="portal-badge" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-white/10 bg-white/[0.04] backdrop-blur-md">
+      <div id="portal-badge" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-white/10 bg-[#0d0d10]">
         <i data-lucide="vault" class="w-3.5 h-3.5 text-zinc-300"></i>
         <span class="badge-mono text-zinc-300">15 Live Sample + 1,035 Sealed</span>
       </div>
       <h2 id="portal-text" class="display-tight metallic font-extrabold mt-6">INSIDE<br/>THE VAULT</h2>
-      <p id="portal-sub" class="mono text-[11px] md:text-[12px] tracking-[0.22em] uppercase text-zinc-500 mt-6">Scroll to inspect the live 15-row sample</p>
+      <p id="portal-sub" class="mono text-[11px] md:text-[12px] tracking-[0.22em] uppercase text-zinc-500 mt-6">Inspect the live 15-row sample below</p>
     </div>
 
-    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 z-10">
-      <span class="mono text-[10px] tracking-[0.2em] uppercase text-zinc-600">Entering vault</span>
-      <span class="block w-px h-10 bg-gradient-to-b from-white/50 to-transparent"></span>
-    </div>
-    <div id="portal-flash" class="absolute inset-0 bg-white opacity-0 pointer-events-none z-20" aria-hidden="true"></div>
+    <div id="portal-flash" class="hidden pointer-events-none" aria-hidden="true"></div>
   </div>
 </section>
 
 <!-- ══════════ DATA VAULT (15 UNLOCKED LIVE SAMPLE ROWS + FROSTED-GLASS BLURRED ROWS) ══════════ -->
-<section id="vault" class="relative bg-black border-t border-white/[0.07] overflow-hidden noise">
-  <div class="absolute top-1/3 left-1/2 -translate-x-1/2 w-[800px] h-[400px] rounded-full bg-white/[0.04] blur-[120px] pointer-events-none" aria-hidden="true"></div>
+<section id="vault" class="below-fold relative bg-black border-t border-white/[0.07] overflow-hidden noise">
+  <div class="absolute top-1/3 left-1/2 -translate-x-1/2 w-[800px] h-[400px] rounded-full ambient-radial pointer-events-none" aria-hidden="true"></div>
   <div class="relative max-w-[1200px] mx-auto px-5 md:px-8 py-24 md:py-32">
     <div class="text-center max-w-[700px] mx-auto">
       <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/10 bg-white/[0.04]">
@@ -830,7 +744,7 @@
       </div>
     </div>
 
-    <div class="relative z-30 mb-3 rounded-2xl border border-white/[0.09] bg-[#070708]/85 backdrop-blur-xl p-3.5 md:p-4">
+    <div class="relative z-30 mb-3 rounded-2xl border border-white/[0.09] bg-[#070708] p-3.5 md:p-4">
       <form id="live-finder-form" class="grid grid-cols-1 md:grid-cols-[1.15fr_1.05fr_auto] gap-3 items-center">
         <div id="finder-niche-combobox" class="ads-combo relative">
           <div data-combo-trigger="true" class="relative flex items-center rounded-xl border border-white/10 bg-black/75 px-3.5 py-2.5 focus-within:border-white/40 transition-colors">
@@ -838,7 +752,7 @@
             <input id="finder-niche-input" type="text" role="combobox" aria-label="Target US B2B Niche" aria-expanded="false" aria-autocomplete="list" aria-controls="finder-niche-listbox" placeholder="Type US niche (e.g. SaaS Hiring, Shopify, Agencies)..." class="w-full bg-transparent text-[13px] text-white placeholder-zinc-500 focus:outline-none pr-6" autocomplete="off" spellcheck="false" />
             <button id="finder-niche-toggle" type="button" tabindex="-1" aria-label="Toggle US niches" class="absolute right-2.5 text-zinc-400 hover:text-white p-1 cursor-pointer"><i data-lucide="chevron-down" class="w-3.5 h-3.5"></i></button>
           </div>
-          <div id="finder-niche-listbox" role="listbox" aria-label="US Niche Options" class="ads-combo-menu hidden fixed z-[210] overflow-y-auto rounded-xl border border-white/15 bg-[#09090b]/98 backdrop-blur-2xl p-1 shadow-[0_24px_64px_rgba(0,0,0,0.96)]"></div>
+          <div id="finder-niche-listbox" role="listbox" aria-label="US Niche Options" class="ads-combo-menu hidden fixed z-[210] overflow-y-auto rounded-xl border border-white/15 bg-[#09090b] p-1 shadow-[0_24px_64px_rgba(0,0,0,0.96)]"></div>
         </div>
         <div id="finder-state-combobox" class="ads-combo relative">
           <input id="finder-state-select" type="hidden" value="ALL" />
@@ -847,10 +761,10 @@
             <input id="finder-state-input" type="text" role="combobox" aria-label="Select US State or America Region" aria-expanded="false" aria-autocomplete="list" aria-controls="finder-state-listbox" value="United States — All 50 States" placeholder="Type United States, Texas, CA, NY..." class="w-full bg-transparent text-[13px] text-white placeholder-zinc-500 focus:outline-none pr-6" autocomplete="off" spellcheck="false" />
             <button id="finder-state-toggle" type="button" tabindex="-1" aria-label="Toggle US states" class="absolute right-2.5 text-zinc-400 hover:text-white p-1 cursor-pointer"><i data-lucide="chevron-down" class="w-3.5 h-3.5"></i></button>
           </div>
-          <div id="finder-state-listbox" role="listbox" aria-label="US State Options" class="ads-combo-menu hidden fixed z-[210] overflow-y-auto rounded-xl border border-white/15 bg-[#09090b]/98 backdrop-blur-2xl p-1 shadow-[0_24px_64px_rgba(0,0,0,0.96)]"></div>
+          <div id="finder-state-listbox" role="listbox" aria-label="US State Options" class="ads-combo-menu hidden fixed z-[210] overflow-y-auto rounded-xl border border-white/15 bg-[#09090b] p-1 shadow-[0_24px_64px_rgba(0,0,0,0.96)]"></div>
         </div>
         <div class="flex items-center gap-2">
-          <button id="finder-search-btn" type="submit" class="btn-white magnetic inline-flex items-center justify-center gap-2 px-5 py-2.5 text-[12.5px] font-semibold cursor-pointer">
+          <button id="finder-search-btn" type="submit" class="btn-white inline-flex items-center justify-center gap-2 px-5 py-2.5 text-[12.5px] font-semibold cursor-pointer">
             <span class="shimmer"></span>
             <i data-lucide="sparkles" class="w-3.5 h-3.5 relative z-[2]"></i>
             <span class="relative z-[2]">Preview 5 Verified Leads</span>
@@ -860,7 +774,7 @@
       </form>
     </div>
 
-    <div class="relative mb-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/[0.08] bg-[#070708]/80 backdrop-blur-xl px-4 py-3">
+    <div class="relative mb-4 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/[0.08] bg-[#070708] px-4 py-3">
       <div class="flex items-center gap-2 mono text-[10px] tracking-[0.14em] uppercase text-zinc-500">
         <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i> Lead Terminal Playground
       </div>
@@ -872,13 +786,8 @@
       <span id="filter-count" class="mono text-[10px] tracking-[0.12em] uppercase text-zinc-500">15 unlocked · 1,035 masked</span>
     </div>
 
-    <div id="vault-frame" class="skew-target relative rounded-[20px] border border-white/[0.09] bg-[#070708] overflow-hidden">
+    <div id="vault-frame" class="relative rounded-[20px] border border-white/[0.09] bg-[#070708] overflow-hidden">
       <div class="specular-line absolute top-0 inset-x-0 z-10"></div>
-      <div id="vault-scanner" class="pointer-events-none absolute left-0 right-0 top-0 z-[6] opacity-0" style="height:1px;transform:translate3d(0,0,0)">
-        <div class="absolute inset-x-0 -top-7 h-14" style="background:linear-gradient(180deg,transparent,rgba(255,255,255,0.08),transparent)"></div>
-        <div class="absolute inset-x-0 -top-px h-px" style="background:linear-gradient(90deg,transparent,rgba(255,255,255,0.95) 25%,#FFFFFF 50%,rgba(255,255,255,0.95) 75%,transparent);box-shadow:0 0 14px rgba(255,255,255,0.7)"></div>
-        <div class="absolute right-5 top-3 mono text-[10px] tracking-[0.14em] uppercase text-zinc-300 whitespace-nowrap px-2.5 py-1 rounded-full border border-white/15 bg-black/70">ROW VERIFIED // LIVE DNS MX // 2X BOUNCE GUARANTEE <span id="scanner-row" class="text-white">· R01</span></div>
-      </div>
 
       <div class="flex flex-wrap items-center justify-between gap-3 px-5 md:px-6 py-4 border-b border-white/[0.07] bg-white/[0.02]">
         <div class="flex items-center gap-3">
@@ -986,7 +895,7 @@
 <div class="laser-divider" aria-hidden="true"><div class="beam"></div></div>
 
 <!-- ══════════ GUIDED SPOTLIGHT · ZERO-CLUTTER COMMAND TABS ══════════ -->
-<section id="guided-spotlight" class="relative bg-black border-t border-white/[0.07] py-16 md:py-20">
+<section id="guided-spotlight" class="below-fold gpu-reveal relative bg-black border-t border-white/[0.07] py-16 md:py-20">
   <div class="max-w-[1200px] mx-auto px-5 md:px-8">
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
       <div>
@@ -1098,7 +1007,7 @@
 </section>
 
 <!-- ══════════ 3 · 3D STICKY CARD-STACKING DECK ══════════ -->
-<section id="architecture" class="relative bg-black overflow-x-clip">
+<section id="architecture" class="below-fold relative bg-black overflow-x-clip">
   <div class="absolute inset-0 grid-bg opacity-40 pointer-events-none" aria-hidden="true"></div>
   <div class="relative max-w-[1200px] mx-auto px-5 md:px-8 pt-24 md:pt-32 pb-6">
     <div class="text-center max-w-[680px] mx-auto">
@@ -1251,7 +1160,7 @@
 <div class="laser-divider" aria-hidden="true"><div class="beam"></div></div>
 
 <!-- ══════════ NETWORK GLOBE ══════════ -->
-<section id="network" class="relative bg-black overflow-hidden border-t border-white/[0.07]">
+<section id="network" class="below-fold gpu-reveal relative bg-black overflow-hidden border-t border-white/[0.07]">
   <div class="absolute inset-0 grid-bg opacity-40 pointer-events-none" aria-hidden="true"></div>
   <div class="relative max-w-[1200px] mx-auto px-5 md:px-8 pt-24 md:pt-32 pb-24">
     <div class="grid md:grid-cols-[1fr_1.1fr] gap-10 items-center">
@@ -1276,7 +1185,7 @@
 </section>
 
 <!-- ══════════ PRICING ══════════ -->
-<section id="pricing" class="relative bg-black overflow-hidden">
+<section id="pricing" class="below-fold gpu-reveal relative bg-black overflow-hidden">
   <div class="absolute inset-0 grid-bg opacity-40 pointer-events-none" aria-hidden="true"></div>
   <div class="relative max-w-[1200px] mx-auto px-5 md:px-8 py-24 md:py-32">
     <div class="text-center max-w-[660px] mx-auto">
@@ -1425,8 +1334,8 @@
 </section>
 
 <!-- ══════════ FINAL CTA ══════════ -->
-<section class="relative bg-black border-t border-white/[0.07] overflow-hidden noise">
-  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[300px] rounded-full bg-white/[0.05] blur-[100px] pointer-events-none" aria-hidden="true"></div>
+<section class="below-fold gpu-reveal relative bg-black border-t border-white/[0.07] overflow-hidden noise">
+  <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[300px] rounded-full ambient-radial pointer-events-none" aria-hidden="true"></div>
   <div class="relative max-w-[1200px] mx-auto px-5 md:px-8 py-24 md:py-32 text-center">
     <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/10 bg-white/[0.04]">
       <span class="live-dot"></span>
@@ -1520,7 +1429,7 @@
 </footer>
 
 <!-- ══════════ 2-COLUMN PURE-BLACK CHECKOUT MODAL (CARD / WISE) ══════════ -->
-<div id="checkout-modal" class="fixed inset-0 z-[120] hidden items-center justify-center bg-black/85 backdrop-blur-md p-2 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
+<div id="checkout-modal" class="fixed inset-0 z-[120] hidden items-center justify-center bg-black/92 p-2 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
   <div class="beam-wrap w-full max-w-[780px] shadow-[0_36px_120px_rgba(0,0,0,0.96)]">
     <div class="beam-inner max-h-[88vh] overflow-y-auto p-5 md:p-7 text-left">
       <div class="flex items-start justify-between gap-4 pb-5 border-b border-white/[0.08]">
@@ -1644,7 +1553,7 @@
                   <i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
                 </button>
               </div>
-              <div id="checkout-country-listbox" role="listbox" aria-label="Billing Country Options" class="ads-combo-menu hidden fixed z-[210] overflow-y-auto rounded-xl border border-white/15 bg-[#09090b]/98 backdrop-blur-2xl p-1 shadow-[0_24px_64px_rgba(0,0,0,0.96)]"></div>
+              <div id="checkout-country-listbox" role="listbox" aria-label="Billing Country Options" class="ads-combo-menu hidden fixed z-[210] overflow-y-auto rounded-xl border border-white/15 bg-[#09090b] p-1 shadow-[0_24px_64px_rgba(0,0,0,0.96)]"></div>
             </div>
             <p id="checkout-country-hint" class="mono text-[10px] text-zinc-500 mt-1.5">US Cards, Apple Pay, Google Pay &amp; USD ACH/Wise supported</p>
           </div>
@@ -1689,7 +1598,7 @@
 </div>
 
 <!-- ══════════ TERMS & REFUND POLICY MODAL ══════════ -->
-<div id="terms-modal" class="fixed inset-0 z-[125] hidden items-center justify-center bg-black/80 backdrop-blur-md p-4" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title">
+<div id="terms-modal" class="fixed inset-0 z-[125] hidden items-center justify-center bg-black/90 p-4" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title">
   <div class="beam-wrap w-full max-w-[520px] shadow-[0_32px_100px_rgba(0,0,0,0.95)]">
     <div class="beam-inner p-6 md:p-7 text-left">
       <div class="flex items-start justify-between gap-4">
@@ -1727,7 +1636,7 @@
 </div>
 
 <!-- ══════════ ORDER LOOKUP / RE-SEND DELIVERY MODAL (LAYER 3 GUARANTEE) ══════════ -->
-<div id="resend-modal" class="fixed inset-0 z-[126] hidden items-center justify-center bg-black/85 backdrop-blur-md p-4" role="dialog" aria-modal="true" aria-labelledby="resend-modal-title">
+<div id="resend-modal" class="fixed inset-0 z-[126] hidden items-center justify-center bg-black/92 p-4" role="dialog" aria-modal="true" aria-labelledby="resend-modal-title">
   <div class="beam-wrap w-full max-w-[540px] shadow-[0_32px_100px_rgba(0,0,0,0.95)]">
     <div class="beam-inner p-6 md:p-7 text-left">
       <div class="flex items-start justify-between gap-4">
@@ -1786,7 +1695,7 @@
 </div>
 
 <!-- ══════════ MONOCHROME EXIT-INTENT RESCUE BAR (MAX 1X PER SESSION) ══════════ -->
-<div id="exit-intent-rescue-bar" class="hidden fixed inset-x-0 bottom-0 z-[115] border-t border-white/20 bg-[#08080A]/95 backdrop-blur-xl px-4 sm:px-6 py-3.5 shadow-[0_-20px_60px_rgba(0,0,0,0.85)]" role="region" aria-label="Before you leave">
+<div id="exit-intent-rescue-bar" class="hidden fixed inset-x-0 bottom-0 z-[115] border-t border-white/20 bg-[#08080A] px-4 sm:px-6 py-3.5 shadow-[0_-20px_60px_rgba(0,0,0,0.85)]" role="region" aria-label="Before you leave">
   <div class="max-w-5xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
     <p class="text-xs sm:text-[13px] leading-relaxed text-zinc-200">
       <span class="mono inline-block rounded-full border border-white/20 bg-white/10 px-2 py-0.5 text-[10px] font-semibold text-white mr-2">WAIT</span>
@@ -1806,464 +1715,88 @@
 (function(){
   "use strict";
   try { if(window.lucide) lucide.createIcons(); } catch(err) {}
-  gsap.registerPlugin(ScrollTrigger);
-
-  /* ── Lenis smooth scroll ── */
-  var lenis = new Lenis({ lerp: 0.09, smoothWheel: true, wheelMultiplier: 1, touchMultiplier: 1.4 });
-  lenis.on("scroll", ScrollTrigger.update);
-  gsap.ticker.add(function(time){ lenis.raf(time * 1000); });
-  gsap.ticker.lagSmoothing(0);
 
   document.querySelectorAll('a[href^="#"]').forEach(function(a){
     a.addEventListener("click", function(e){
       var id = a.getAttribute("href");
-      if(id && id.length > 1 && document.querySelector(id)){
+      var targetEl = id && id.length > 1 ? document.querySelector(id) : null;
+      if(targetEl){
         e.preventDefault();
-        lenis.scrollTo(id, { offset: -20, duration: 1.5 });
+        if(targetEl.scrollIntoView) targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
       }
     });
   });
 
-  /* ── Word-mask headline reveals ── */
-  function splitWords(el){
-    var words = el.textContent.trim().split(/\s+/);
-    el.innerHTML = words.map(function(w){
-      return '<span class="word-mask"><span class="word-inner">' + w + '</span></span>';
-    }).join(" ");
-    return el.querySelectorAll(".word-inner");
-  }
-  ["pipeline-headline","vault-headline","architecture-headline","pricing-headline","cta-headline"].forEach(function(id){
-    var el = document.getElementById(id);
-    if(!el) return;
-    var inners = splitWords(el);
-    gsap.set(inners, { y: "110%" });
-    gsap.to(inners, {
-      y: 0, duration: 1.05, ease: "power4.out", stagger: 0.055,
-      scrollTrigger: { trigger: el, start: "top 90%", once: true }
-    });
-  });
-
-  /* Hero headline: plays immediately on load — no ScrollTrigger, guaranteed visible */
-  var heroHeadlineEl = document.getElementById("hero-headline");
-  if(heroHeadlineEl){
-    var heroWords = splitWords(heroHeadlineEl);
-    gsap.set(heroWords, { y: "110%", opacity: 1 });
-    gsap.to(heroWords, { y: 0, opacity: 1, duration: 1.05, ease: "power4.out", stagger: 0.06, delay: 0.3 });
-    setTimeout(function(){
-      var hw = heroHeadlineEl.querySelectorAll(".word-inner");
-      for(var wi = 0; wi < hw.length; wi++){ hw[wi].style.transform = "none"; hw[wi].style.opacity = "1"; }
-    }, 2600);
-  }
-
-  gsap.fromTo(".hero-fade", { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 1, ease: "power3.out", stagger: 0.09, delay: 0.15 });
-
-  /* ── Volumetric canvas: beam + particle dust ── */
-  var canvas = document.getElementById("hero-canvas");
-  var ctx = canvas.getContext("2d");
-  var W = 0, H = 0, DPR = Math.min(window.devicePixelRatio || 1, 2);
-  var mouse = { x: 0.5, y: 0.4, tx: 0.5, ty: 0.4 };
-  var particles = [];
-  var PARTICLE_COUNT = 110;
-
-  function resizeCanvas(){
-    var rect = canvas.parentElement.getBoundingClientRect();
-    W = rect.width; H = rect.height;
-    canvas.width = W * DPR; canvas.height = H * DPR;
-    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
-  }
-  function initParticles(){
-    particles = [];
-    for(var i = 0; i < PARTICLE_COUNT; i++){
-      particles.push({
-        x: Math.random() * W, y: Math.random() * H,
-        r: Math.random() * 1.6 + 0.4,
-        vx: (Math.random() - 0.5) * 0.14,
-        vy: -(Math.random() * 0.22 + 0.05),
-        a: Math.random() * 0.55 + 0.12,
-        depth: Math.random() * 0.9 + 0.1,
-        tw: Math.random() * Math.PI * 2
-      });
-    }
-  }
-  resizeCanvas(); initParticles();
-  window.addEventListener("resize", function(){ resizeCanvas(); initParticles(); });
-  window.addEventListener("mousemove", function(e){
-    mouse.tx = e.clientX / window.innerWidth;
-    mouse.ty = e.clientY / window.innerHeight;
-  }, { passive: true });
-
-  function drawCanvas(){
-    mouse.x += (mouse.tx - mouse.x) * 0.045;
-    mouse.y += (mouse.ty - mouse.y) * 0.045;
-    ctx.clearRect(0, 0, W, H);
-    var cx = W * 0.5 + (mouse.x - 0.5) * 60;
-    var beamW = Math.min(W * 0.62, 760);
-    var grad = ctx.createLinearGradient(0, 0, 0, H * 0.85);
-    grad.addColorStop(0, "rgba(255,255,255,0.10)");
-    grad.addColorStop(0.35, "rgba(255,255,255,0.045)");
-    grad.addColorStop(1, "rgba(255,255,255,0)");
-    ctx.beginPath();
-    ctx.moveTo(cx - 90, -20); ctx.lineTo(cx + 90, -20);
-    ctx.lineTo(cx + beamW / 2, H * 0.85); ctx.lineTo(cx - beamW / 2, H * 0.85);
-    ctx.closePath(); ctx.fillStyle = grad; ctx.fill();
-    var core = ctx.createLinearGradient(0, 0, 0, H * 0.7);
-    core.addColorStop(0, "rgba(255,255,255,0.07)");
-    core.addColorStop(1, "rgba(255,255,255,0)");
-    ctx.beginPath();
-    ctx.moveTo(cx - 34, -20); ctx.lineTo(cx + 34, -20);
-    ctx.lineTo(cx + beamW * 0.22, H * 0.7); ctx.lineTo(cx - beamW * 0.22, H * 0.7);
-    ctx.closePath(); ctx.fillStyle = core; ctx.fill();
-    ctx.strokeStyle = "rgba(255,255,255,0.05)";
-    ctx.lineWidth = 1;
-    ctx.beginPath();
-    ctx.moveTo(cx - 90, -20); ctx.lineTo(cx - beamW / 2, H * 0.85);
-    ctx.moveTo(cx + 90, -20); ctx.lineTo(cx + beamW / 2, H * 0.85);
-    ctx.stroke();
-    for(var i = 0; i < particles.length; i++){
-      var p = particles[i];
-      p.x += p.vx + (mouse.x - 0.5) * 14 * p.depth * 0.06;
-      p.y += p.vy;
-      p.tw += 0.02;
-      if(p.y < -10){ p.y = H + 10; p.x = Math.random() * W; }
-      if(p.x < -10) p.x = W + 10;
-      if(p.x > W + 10) p.x = -10;
-      var flicker = 0.65 + Math.sin(p.tw) * 0.35;
-      var px = p.x + (mouse.x - 0.5) * 26 * p.depth;
-      var py = p.y + (mouse.y - 0.5) * 16 * p.depth;
-      ctx.beginPath();
-      ctx.arc(px, py, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = "rgba(255,255,255," + (p.a * flicker).toFixed(3) + ")";
-      ctx.fill();
-    }
-    if(heroVisible){ canvasRaf = requestAnimationFrame(drawCanvas); } else { canvasRaf = 0; }
-  }
-  var canvasRaf = 0;
-  var heroVisible = true;
-  function startCanvas(){ if(!canvasRaf && heroVisible) canvasRaf = requestAnimationFrame(drawCanvas); }
-  var heroIO = new IntersectionObserver(function(en){
-    heroVisible = en[0].isIntersecting;
-    if(heroVisible) startCanvas();
-  }, { threshold: 0 });
-  heroIO.observe(canvas);
-  startCanvas();
-
-  /* ── 3D Terminal flatten on scroll ── */
-  gsap.to("#terminal-3d", {
-    rotateX: 0, scale: 1, ease: "none",
-    scrollTrigger: { trigger: "#terminal", start: "top 95%", end: "top 30%", scrub: 1.2 }
-  });
-  gsap.fromTo("#terminal-3d", { y: 60 }, {
-    y: 0, ease: "none",
-    scrollTrigger: { trigger: "#terminal", start: "top 100%", end: "top 35%", scrub: 1.2 }
-  });
-
+  /* ── Terminal progress animation (lightweight, off-screen safe) ── */
   var termCount = document.getElementById("terminal-count");
   var termBar = document.getElementById("terminal-bar");
   var termPct = document.getElementById("terminal-pct");
-  var termState = { v: 0 };
-  gsap.to(termState, {
-    v: 1050, duration: 6, ease: "power1.inOut", repeat: -1, repeatDelay: 1.2,
-    onUpdate: function(){
-      var v = Math.round(termState.v);
-      termCount.textContent = v.toLocaleString() + " / 1,050";
-      var pct = Math.round((v / 1050) * 100);
-      termBar.style.width = pct + "%";
-      termPct.textContent = pct + "%";
-    }
-  });
+  if(termCount && termBar && termPct){
+    termCount.textContent = "1,050 / 1,050";
+    termBar.style.width = "100%";
+    termPct.textContent = "100%";
+  }
 
-  /* ═════════ 1 · PINNED HORIZONTAL CINEMA TRACK ═════════ */
-  var track = document.getElementById("cinema-track");
-  var viewport = document.getElementById("cinema-viewport");
-  var cinemaCards = gsap.utils.toArray(".cinema-card");
+  /* ── Horizontal Pipeline Indicator (no continuous RAF / no scroll-jacking) ── */
+  var cinemaViewport = document.getElementById("cinema-viewport");
   var stepLabel = document.getElementById("pipeline-step-label");
-  var pipeProgress = document.getElementById("pipeline-progress");
-  var laserSvg = document.getElementById("laser-svg");
-  var laserPath = document.getElementById("laser-path");
-  var laserGlow = document.getElementById("laser-glow");
-  var laserNodesG = document.getElementById("laser-nodes");
-  var laserLen = 1000;
-  var laserNodeEls = [];
-
-  function layoutLaser(){
-    if(!track || !laserSvg) return;
-    var TW = track.scrollWidth;
-    var LH = 160;
-    laserSvg.setAttribute("width", TW);
-    laserSvg.setAttribute("height", LH);
-    laserSvg.setAttribute("viewBox", "0 0 " + TW + " " + LH);
-    var d = "M 24 80 H " + (TW - 24);
-    laserPath.setAttribute("d", d);
-    laserGlow.setAttribute("d", d);
-    try { laserLen = laserPath.getTotalLength(); } catch(err){ laserLen = TW; }
-    laserPath.style.strokeDasharray = String(laserLen);
-    laserGlow.style.strokeDasharray = String(laserLen);
-    laserPath.style.strokeDashoffset = String(laserLen);
-    laserGlow.style.strokeDashoffset = String(laserLen);
-    laserNodesG.innerHTML = "";
-    laserNodeEls = [];
-    var NS = "http://www.w3.org/2000/svg";
-    for(var i = 0; i < cinemaCards.length - 1; i++){
-      var a = cinemaCards[i], b = cinemaCards[i + 1];
-      var gapX = a.offsetLeft + a.offsetWidth + (b.offsetLeft - (a.offsetLeft + a.offsetWidth)) / 2;
-      var halo = document.createElementNS(NS, "circle");
-      halo.setAttribute("cx", gapX); halo.setAttribute("cy", 80);
-      halo.setAttribute("r", 10); halo.setAttribute("fill", "none");
-      halo.setAttribute("stroke", "white"); halo.setAttribute("stroke-opacity", "0.25");
-      halo.setAttribute("stroke-width", "1");
-      laserNodesG.appendChild(halo);
-      var dot = document.createElementNS(NS, "circle");
-      dot.setAttribute("cx", gapX); dot.setAttribute("cy", 80);
-      dot.setAttribute("r", 4); dot.setAttribute("fill", "#000");
-      dot.setAttribute("stroke", "white"); dot.setAttribute("stroke-width", "1.5");
-      dot.setAttribute("class", "laser-node");
-      dot.style.opacity = "0.25";
-      laserNodesG.appendChild(dot);
-      laserNodeEls.push({ dot: dot, halo: halo });
-    }
-  }
-
-  function getCinemaAmount(){
-    return Math.max(0, track.scrollWidth - viewport.clientWidth);
-  }
-
-  function updateCinemaLive(progress){
-    pipeProgress.style.width = (progress * 100) + "%";
-    var idx = Math.min(4, Math.floor(progress * 5));
-    stepLabel.textContent = "0" + (idx + 1) + " / 05";
-    var off = laserLen * (1 - progress);
-    laserPath.style.strokeDashoffset = String(off);
-    laserGlow.style.strokeDashoffset = String(off);
-    for(var i = 0; i < laserNodeEls.length; i++){
-      var threshold = (i + 1) / (laserNodeEls.length + 1);
-      var on = progress + 0.06 >= threshold;
-      laserNodeEls[i].dot.style.opacity = on ? "1" : "0.25";
-      laserNodeEls[i].dot.setAttribute("fill", on ? "#fff" : "#000");
-      laserNodeEls[i].dot.setAttribute("r", on ? "5" : "4");
-      laserNodeEls[i].halo.setAttribute("stroke-opacity", on ? "0.6" : "0.25");
-    }
-  }
-
-  var cardMetrics = [];
-  function cacheCinemaMetrics(){
-    cardMetrics = cinemaCards.map(function(c){
-      var r = c.getBoundingClientRect();
-      return { left: c.offsetLeft, w: c.offsetWidth, top: r.top, h: r.height };
-    });
-  }
-  function cinemaBox(idx){
-    var m = cardMetrics[idx];
-    if(!m) return null;
-    var tx = gsap.getProperty(track, "x") || 0;
-    return { l: m.left + tx, t: m.top, w: m.w, h: m.h };
-  }
-  function updateCinema3D(){
-    var vwCenter = window.innerWidth / 2;
-    var tx = gsap.getProperty(track, "x") || 0;
-    for(var i = 0; i < cinemaCards.length; i++){
-      var m = cardMetrics[i];
-      if(!m) continue;
-      var card = cinemaCards[i];
-      var center = m.left + m.w / 2 + tx;
-      var dist = center - vwCenter;
-      var norm = dist / window.innerWidth;
-      var rotY = gsap.utils.clamp(-14, 14, norm * -24);
-      var transZ = -Math.abs(norm) * 110;
-      gsap.set(card, { rotationY: rotY, z: transZ, transformPerspective: 1200 });
-      var inner = card.querySelector(".parallax-inner");
-      if(inner) gsap.set(inner, { x: norm * -52 });
-      if(Math.abs(dist) < m.w * 0.62) card.classList.add("is-active");
-      else card.classList.remove("is-active");
-    }
-  }
-
-  layoutLaser();
-
-  gsap.to(track, {
-    x: function(){ return -getCinemaAmount(); },
-    ease: "none",
-    scrollTrigger: {
-      trigger: "#pipeline",
-      start: "top top",
-      end: "+=2500",
-      pin: true,
-      scrub: 1,
-      anticipatePin: 1,
-      invalidateOnRefresh: true,
-      onUpdate: function(self){
-        updateCinemaLive(self.progress);
-        updateCinema3D();
-      },
-      onRefresh: function(){ layoutLaser(); }
-    }
-  });
-  gsap.ticker.add(function(){ updateCinema3D(); });
-
-  /* ═════════ 2 · GIANT TYPOGRAPHY PORTAL ZOOM-THROUGH ═════════ */
-  gsap.set("#portal-text", { scale: 1, opacity: 1 });
-  var portalTl = gsap.timeline({
-    scrollTrigger: {
-      trigger: "#portal",
-      start: "top top",
-      end: "+=2200",
-      pin: true,
-      scrub: 1,
-      anticipatePin: 1
-    }
-  });
-  portalTl.to("#portal-text", { scale: 18, ease: "power2.inOut", duration: 4 }, 0);
-  portalTl.to("#portal-ring", { scale: 9, opacity: 0, ease: "power2.in", duration: 4 }, 0);
-  portalTl.to("#portal-ring2", { scale: 12, opacity: 0, ease: "power2.in", duration: 4 }, 0);
-  portalTl.to("#portal-badge", { y: -120, opacity: 0, duration: 0.8, ease: "power2.out" }, 0);
-  portalTl.to("#portal-sub", { y: 120, opacity: 0, duration: 0.8, ease: "power2.out" }, 0);
-  portalTl.to("#portal-vignette", { opacity: 1, duration: 2 }, 1.2);
-  portalTl.to("#portal-text", { opacity: 0, duration: 0.6, ease: "power1.in" }, 3.4);
-  portalTl.to("#portal-flash", { opacity: 1, duration: 0.35, ease: "power1.in" }, 3.65);
-  portalTl.to("#portal-flash", { opacity: 0, duration: 0.4, ease: "power1.out" }, 3.9);
-
-  /* ═════════ 3 · 3D STICKY CARD-STACKING DECK ═════════ */
-  var stackCards = gsap.utils.toArray(".stack-card");
-  var stackLabel = document.getElementById("stack-step-label");
-  var stackBar = document.getElementById("stack-progress");
-
-  stackCards.forEach(function(card, i){
-    if(i === stackCards.length - 1) return;
-    gsap.to(card, {
-      scale: 0.92,
-      opacity: 0.55,
-      transformOrigin: "center top",
-      ease: "none",
-      scrollTrigger: {
-        trigger: stackCards[i + 1],
-        start: "top 92%",
-        end: "top 28%",
-        scrub: true
-      }
-    });
-  });
-  ScrollTrigger.create({
-    trigger: "#stack-deck",
-    start: "top 70%",
-    end: "bottom 45%",
-    scrub: true,
-    onUpdate: function(self){
-      var p = self.progress;
-      stackBar.style.width = (p * 100) + "%";
-      var s = Math.min(3, Math.floor(p * 4));
-      stackLabel.textContent = "STAGE 0" + (s + 1) + " / 04";
-    }
-  });
-  stackCards.forEach(function(card){
-    gsap.fromTo(card.querySelectorAll("h3, p, ul, .mono"),
-      { y: 26, opacity: 0 },
-      { y: 0, opacity: 1, duration: 0.9, ease: "power3.out", stagger: 0.06,
-        scrollTrigger: { trigger: card, start: "top 82%", once: true } }
-    );
-  });
-
-  /* ═════════ SCROLL-VELOCITY SKEW + SPINE LASERS ═════════ */
-  var lenisVel = 0;
-  var curSkew = 0;
-  var spineGlow = document.getElementById("spine-glow");
-  var spineProg = document.getElementById("spine-progress");
-  var topBar = document.getElementById("top-progress-bar");
-  var spineY = 0;
-
-  lenis.on("scroll", function(e){
-    lenisVel = (e && typeof e.velocity === "number") ? e.velocity : 0;
-  });
-
-  gsap.ticker.add(function(){
-    var target = gsap.utils.clamp(-5, 5, lenisVel * -0.26);
-    curSkew += (target - curSkew) * 0.09;
-    if(Math.abs(curSkew) > 0.02){
-      gsap.set(".skew-target", { skewY: curSkew, transformOrigin: "50% 0%" });
-    } else if(curSkew !== 0){
-      curSkew = 0;
-      gsap.set(".skew-target", { skewY: 0 });
-    }
-    lenisVel *= 0.9;
-    var intensity = Math.min(1, Math.abs(lenisVel) / 16);
-    if(spineGlow){
-      spineGlow.style.opacity = String(0.55 + intensity * 0.45);
-      spineGlow.style.transform = "translate3d(-50%, " + spineY.toFixed(1) + "px, 0) scaleX(" + (1 + intensity * 1.8) + ")";
-    }
-  });
-
-  ScrollTrigger.create({
-    start: 0,
-    end: "max",
-    onUpdate: function(self){
-      spineY = self.progress * window.innerHeight - 75;
-      if(spineProg) spineProg.style.transform = "scaleY(" + self.progress + ")";
-      if(topBar) topBar.style.transform = "scaleX(" + self.progress + ")";
-    }
-  });
-
-  /* ── Laser divider sweeps ── */
-  gsap.utils.toArray(".laser-divider .beam").forEach(function(beam){
-    gsap.fromTo(beam, { scaleX: 0 }, {
-      scaleX: 1, duration: 1.4, ease: "power3.out",
-      scrollTrigger: { trigger: beam.parentElement, start: "top 92%", once: true }
-    });
-  });
-
-  /* ── Cursor-tracking spotlight on all spot-cards ── */
-  document.querySelectorAll(".spot-card").forEach(function(card){
-    if(card.classList.contains("cinema-card")) return;
-    card.addEventListener("mousemove", function(e){
-      var r = card.getBoundingClientRect();
-      card.style.setProperty("--x", (e.clientX - r.left) + "px");
-      card.style.setProperty("--y", (e.clientY - r.top) + "px");
+  if(cinemaViewport && stepLabel){
+    cinemaViewport.addEventListener("scroll", function(){
+      var maxScroll = Math.max(1, cinemaViewport.scrollWidth - cinemaViewport.clientWidth);
+      var p = Math.min(1, Math.max(0, cinemaViewport.scrollLeft / maxScroll));
+      var idx = Math.min(4, Math.floor(p * 5));
+      stepLabel.textContent = "0" + (idx + 1) + " / 05";
     }, { passive: true });
-  });
+  }
 
-  /* ── Counters ── */
-  document.querySelectorAll(".counter").forEach(function(el){
+  /* ── One-time GPU IntersectionObserver reveals (translate3d + opacity) & counters ── */
+  function animateCounterEl(el){
     var target = parseFloat(el.getAttribute("data-target"));
-    var decimals = parseInt(el.getAttribute("data-decimals"), 10);
+    var decimals = parseInt(el.getAttribute("data-decimals"), 10) || 0;
     var suffix = el.getAttribute("data-suffix") || "";
-    var obj = { v: 0 };
-    gsap.to(obj, {
-      v: target, duration: 2.0, ease: "power3.out",
-      scrollTrigger: { trigger: el, start: "top 92%", once: true },
-      onUpdate: function(){
-        el.textContent = obj.v.toFixed(decimals).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + suffix;
-      }
+    if(isNaN(target)) return;
+    var start = performance.now();
+    var dur = 900;
+    function step(now){
+      var t = Math.min(1, (now - start) / dur);
+      var eased = 1 - Math.pow(1 - t, 3);
+      var val = target * eased;
+      el.textContent = val.toFixed(decimals).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + suffix;
+      if(t < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var revealTargets = document.querySelectorAll(".gpu-reveal");
+  if(reduceMotion || typeof IntersectionObserver !== "function"){
+    revealTargets.forEach(function(el){ el.classList.add("is-in"); });
+    document.querySelectorAll(".counter").forEach(function(el){
+      var t = parseFloat(el.getAttribute("data-target"));
+      var d = parseInt(el.getAttribute("data-decimals"), 10) || 0;
+      var s = el.getAttribute("data-suffix") || "";
+      if(!isNaN(t)) el.textContent = t.toFixed(d).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + s;
     });
-  });
+  } else {
+    var gpuIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add("is-in");
+          gpuIO.unobserve(en.target);
+        }
+      });
+    }, { rootMargin: "0px 0px -40px 0px", threshold: 0.04 });
+    revealTargets.forEach(function(el){ gpuIO.observe(el); });
 
-  /* ── Magnetic buttons ── */
-  document.querySelectorAll(".magnetic").forEach(function(btn){
-    var strength = 0.28;
-    var mc = null;
-    btn.addEventListener("mouseenter", function(){
-      var r = btn.getBoundingClientRect();
-      mc = {
-        x: r.left + r.width / 2 - (gsap.getProperty(btn, "x") || 0),
-        y: r.top + window.scrollY + r.height / 2 - (gsap.getProperty(btn, "y") || 0)
-      };
-    });
-    btn.addEventListener("mousemove", function(e){
-      if(!mc) return;
-      var dx = e.clientX - mc.x;
-      var dy = e.clientY + window.scrollY - mc.y;
-      gsap.to(btn, { x: dx * strength, y: dy * strength, duration: 0.4, ease: "power3.out" });
-    });
-    btn.addEventListener("mouseleave", function(){
-      gsap.to(btn, { x: 0, y: 0, duration: 0.7, ease: "elastic.out(1, 0.4)" });
-    });
-  });
-
-  /* ── Nav hide/show ── */
-  var nav = document.getElementById("site-nav");
-  var lastY = 0;
-  lenis.on("scroll", function(e){
-    var y = e.scroll;
-    if(y > 140 && y > lastY + 4){ gsap.to(nav, { yPercent: -130, duration: 0.45, ease: "power3.out" }); }
-    else if(y < lastY - 4 || y < 140){ gsap.to(nav, { yPercent: 0, duration: 0.45, ease: "power3.out" }); }
-    lastY = y;
-  });
+    var counterIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          animateCounterEl(en.target);
+          counterIO.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll(".counter").forEach(function(el){ counterIO.observe(el); });
+  }
 
   /* ── 2-Column Checkout Modal (Card / Wise) & Terms Modals ── */
   var WISE_URL = "https://wise.com/pay/me/mukeshkumars150";
@@ -2500,6 +2033,8 @@
           }
         }
 
+        function handleWinResize() { if (isOpen) positionMenu(); }
+        function handleWinScroll(e) { if (isOpen && e.target !== menuEl && !menuEl.contains(e.target)) closeMenu(true); }
         function openMenu(showAll) {
           isOpen = true;
           menuEl.classList.remove('hidden');
@@ -2507,6 +2042,10 @@
           activeIdx = 0;
           renderMenu(showAll ? '' : inputEl.value, false);
           positionMenu();
+          if (useFixedPortal) {
+            window.addEventListener('resize', handleWinResize, { passive: true });
+            window.addEventListener('scroll', handleWinScroll, { passive: true, capture: true });
+          }
         }
 
         function closeMenu(restoreLabel) {
@@ -2514,6 +2053,10 @@
           menuEl.classList.add('hidden');
           inputEl.setAttribute('aria-expanded', 'false');
           inputEl.removeAttribute('aria-activedescendant');
+          if (useFixedPortal) {
+            window.removeEventListener('resize', handleWinResize);
+            window.removeEventListener('scroll', handleWinScroll, true);
+          }
           if (restoreLabel && !allowFreeText && selectedItem) {
             inputEl.value = selectedItem.label;
           }
@@ -2640,10 +2183,7 @@
         });
 
         if (useFixedPortal) {
-          window.addEventListener('resize', function () { if (isOpen) positionMenu(); });
-          window.addEventListener('scroll', function (e) {
-            if (isOpen && e.target !== menuEl && !menuEl.contains(e.target)) positionMenu();
-          }, true);
+          // Scroll/resize listeners managed dynamically while dropdown is open
         }
 
         return {
@@ -3181,48 +2721,7 @@
     if(e.key === "Escape"){ closeCheckoutModal(); closeTermsModal(); closeResendModal(); }
   });
 
-  window.addEventListener("load", function(){
-    layoutLaser();
-    ScrollTrigger.refresh();
-    updateCinemaLive(0);
-    updateCinema3D();
-  });
-  window.addEventListener("resize", function(){
-    layoutLaser();
-  });
-
-  /* ═════════ CACHED GEOMETRY · refreshed on resize / enter only ═════════ */
-  cacheCinemaMetrics();
-  window.addEventListener("load", cacheCinemaMetrics);
-
-  var fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  /* ═════════ 4a · 3D MAGNETIC TILT + SPOTLIGHT ON PIPELINE CARDS ═════════ */
-  cinemaCards.forEach(function(card, idx){
-    var inner = card.querySelector(".parallax-inner");
-    var rx = gsap.quickTo(inner, "rotationX", { duration: 0.7, ease: "power3.out" });
-    var ry = gsap.quickTo(inner, "rotationY", { duration: 0.7, ease: "power3.out" });
-    card.addEventListener("mouseenter", function(){
-      var r = card.getBoundingClientRect();
-      if(cardMetrics[idx]){ cardMetrics[idx].top = r.top; cardMetrics[idx].h = r.height; }
-    });
-    card.addEventListener("mousemove", function(e){
-      var b = cinemaBox(idx);
-      if(!b) return;
-      var lx = e.clientX - b.l;
-      var ly = e.clientY - b.t;
-      card.style.setProperty("--x", lx + "px");
-      card.style.setProperty("--y", ly + "px");
-      if(fine && !reduce){
-        ry((lx / b.w - 0.5) * 12);
-        rx(-(ly / b.h - 0.5) * 12);
-      }
-    }, { passive: true });
-    card.addEventListener("mouseleave", function(){ rx(0); ry(0); });
-  });
-
-  /* ═════════ 2 · LEAD TERMINAL PLAYGROUND (REAL PUBLIC SAMPLE ROWS + TextScramble) ═════════ */
+  /* ═════════ 2 · LEAD TERMINAL PLAYGROUND (REAL PUBLIC SAMPLE ROWS) ═════════ */
   var SCR_CHARS = "!<>-_\\/[]{}=+*^?#";
   var REAL_15 = [
     ["SimpleTiger", "simpletiger.com", "https://www.simpletiger.com", "sean@simpletiger.com", "SaaS SEO Agency · Sean Smith (CEO)", "Sarasota, FL | Web", "Scaling US SaaS SEO retainers — zero cold-list bounce guarantee."],
@@ -3328,13 +2827,7 @@
       if(vaultLockHeadline) vaultLockHeadline.textContent = "Rows 16–1,050 are masked offline";
       if(vaultFooterCount) vaultFooterCount.innerHTML = 'Showing 15 / 1,050 rows · <span class="text-zinc-300">1,035 masked in offline vault</span>';
     }
-    gsap.to(vtbody, {
-      opacity: 0, y: 8, duration: 0.2, ease: "power2.in",
-      onComplete: function(){
-        renderRows(key);
-        gsap.to(vtbody, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" });
-      }
-    });
+    renderRows(key);
   }
   document.querySelectorAll("[data-filter]").forEach(function(btn){
     btn.addEventListener("click", function(){ setFilter(btn.getAttribute("data-filter")); });
@@ -3456,427 +2949,115 @@
     });
   }
 
-  /* ═════════ 3 · DRAGGABLE X-RAY VAULT SCANNER ═════════ */
-  var scanner = document.getElementById("vault-scanner");
-  var frameEl = document.getElementById("vault-frame");
-  var scanRow = document.getElementById("scanner-row");
-  var scan = { y: 0, target: 0, active: false, drag: false, locked: false, box: null, lastRow: "" };
-  function cacheFrame(){
-    if(!frameEl) return;
-    var r = frameEl.getBoundingClientRect();
-    scan.box = { t: r.top + window.scrollY, h: r.height };
-  }
-  function applyScanFromEvent(e){
-    if(!scan.box) cacheFrame();
-    if(!scan.box) return;
-    var y = e.clientY + window.scrollY - scan.box.t;
-    scan.target = gsap.utils.clamp(0, scan.box.h - 2, y);
-    var maxRows = (DATA[activeFilter] || REAL_15).length;
-    var idx = Math.min(maxRows, Math.max(1, Math.floor((scan.target - 108) / 45) + 1));
-    var label = "· R" + (idx < 10 ? "0" : "") + idx + (scan.locked ? " · LOCK" : "");
-    if(scanRow && label !== scan.lastRow){ scanRow.textContent = label; scan.lastRow = label; }
-  }
-  if(frameEl && scanner){
-    frameEl.addEventListener("mouseenter", function(e){
-      cacheFrame();
-      scan.active = true;
-      gsap.to(scanner, { opacity: 1, duration: 0.4, ease: "power2.out" });
-      applyScanFromEvent(e);
-    });
-    frameEl.addEventListener("mouseleave", function(){
-      scan.active = false;
-      scan.drag = false;
-      gsap.to(scanner, { opacity: 0, duration: 0.4, ease: "power2.out" });
-    });
-    frameEl.addEventListener("mousemove", function(e){
-      if(scan.active && (!scan.locked || scan.drag)) applyScanFromEvent(e);
-    }, { passive: true });
-    frameEl.addEventListener("pointerdown", function(e){
-      if(e.target.closest("button, a")) return;
-      scan.drag = true;
-      applyScanFromEvent(e);
-    });
-    window.addEventListener("pointerup", function(){ scan.drag = false; });
-    frameEl.addEventListener("click", function(e){
-      if(e.target.closest("button, a")) return;
-      scan.locked = !scan.locked;
-      scan.lastRow = "";
-    });
-    gsap.ticker.add(function(){
-      scan.y += (scan.target - scan.y) * 0.16;
-      scanner.style.transform = "translate3d(0," + scan.y.toFixed(2) + "px,0)";
-    });
-  }
-
-  /* ═════════ 1 · GLOBE · dot-matrix US network (canvas, pauses off-screen) ═════════ */
-  var gCanvas = document.getElementById("globe-canvas");
-  if(gCanvas){
-    var gctx = gCanvas.getContext("2d");
+  /* ═════════ 1 · GLOBE · static vector render + drag only on interaction (0 idle RAF) ═════════ */
+  function createStaticInteractiveGlobe(canvasId, dotCount, hubStrokeColor){
+    var canvasEl = document.getElementById(canvasId);
+    if(!canvasEl) return;
+    var gctx = canvasEl.getContext("2d");
     var gDPR = Math.min(window.devicePixelRatio || 1, 2);
     var gW = 0, gH = 0, gR = 0;
-    var gVisible = true, gRaf = 0;
-    var yaw = 1.57, pitch = 0.32, yawVel = 0.0016;
-    var dragging = false, lastDX = 0;
-    var lastSY = window.scrollY;
+    var yaw = 1.57, pitch = 0.32;
+    var dragging = false, lastDX = 0, rafPending = 0;
     var DOTS = [];
-    var DOT_N = 1100;
-    for(var k = 0; k < DOT_N; k++){
-      var yy = 1 - (k / (DOT_N - 1)) * 2;
+    for(var k = 0; k < dotCount; k++){
+      var yy = 1 - (k / (dotCount - 1)) * 2;
       var rr = Math.sqrt(1 - yy * yy);
       var th = k * 2.399963229728653;
       DOTS.push([Math.cos(th) * rr, yy, Math.sin(th) * rr]);
     }
-    function toVec(lat, lon){
-      var la = lat * Math.PI / 180, lo = lon * Math.PI / 180;
+    var HUBS = [ [30.27,-97.74],[40.71,-74.0],[41.88,-87.63],[34.05,-118.24],[29.76,-95.37],[33.75,-84.39],[39.74,-104.99],[47.61,-122.33],[25.76,-80.19],[42.36,-71.06],[37.77,-122.42],[32.78,-96.8] ].map(function(ll){
+      var la = ll[0] * Math.PI / 180, lo = ll[1] * Math.PI / 180;
       return [Math.cos(la) * Math.sin(lo), Math.sin(la), Math.cos(la) * Math.cos(lo)];
+    });
+    var LINKS = [[0,1],[1,2],[2,3],[3,10],[4,5],[6,7],[8,9],[10,11]];
+    function arcPt(a, b, t){
+      var x = a[0]*(1-t)+b[0]*t, y = a[1]*(1-t)+b[1]*t, z = a[2]*(1-t)+b[2]*t;
+      var l = Math.sqrt(x*x+y*y+z*z) || 1;
+      var lift = 1 + 0.2 * Math.sin(Math.PI * t);
+      return [x/l*lift, y/l*lift, z/l*lift];
     }
-    var HUBS = [
-      toVec(30.27, -97.74), toVec(40.71, -74.0), toVec(41.88, -87.63), toVec(34.05, -118.24),
-      toVec(29.76, -95.37), toVec(33.75, -84.39), toVec(39.74, -104.99), toVec(47.61, -122.33),
-      toVec(25.76, -80.19), toVec(42.36, -71.06), toVec(37.77, -122.42), toVec(32.78, -96.8)
-    ];
-    var pulses = [];
-    function spawnPulse(){
-      var a = Math.floor(Math.random() * HUBS.length);
-      var b = Math.floor(Math.random() * HUBS.length);
-      if(a === b) return;
-      pulses.push({ a: HUBS[a], b: HUBS[b], t: 0, sp: 0.006 + Math.random() * 0.006 });
-    }
-    function arcPoint(a, b, t){
-      var x = a[0] * (1 - t) + b[0] * t, y = a[1] * (1 - t) + b[1] * t, z = a[2] * (1 - t) + b[2] * t;
-      var l = Math.sqrt(x * x + y * y + z * z) || 1;
-      var lift = 1 + 0.22 * Math.sin(Math.PI * t);
-      return [x / l * lift, y / l * lift, z / l * lift];
-    }
-    function rotateView(p){
+    function rot(p){
       var cy = Math.cos(yaw), sy = Math.sin(yaw);
-      var x1 = p[0] * cy + p[2] * sy;
-      var z1 = -p[0] * sy + p[2] * cy;
-      var y1 = p[1];
+      var x1 = p[0]*cy + p[2]*sy, z1 = -p[0]*sy + p[2]*cy;
       var cp = Math.cos(pitch), sp = Math.sin(pitch);
-      return [x1, y1 * cp - z1 * sp, y1 * sp + z1 * cp];
+      return [x1, p[1]*cp - z1*sp, p[1]*sp + z1*cp];
     }
-    function resizeGlobe(){
-      var rect = gCanvas.getBoundingClientRect();
-      gW = rect.width; gH = rect.height;
-      gCanvas.width = Math.floor(gW * gDPR);
-      gCanvas.height = Math.floor(gH * gDPR);
-      gctx.setTransform(gDPR, 0, 0, gDPR, 0, 0);
-      gR = Math.min(gW, gH) * 0.44;
-    }
-    function drawGlobe(now){
-      if(!gVisible){ gRaf = 0; return; }
-      yaw += yawVel;
-      yawVel += (0.0016 - yawVel) * 0.035;
+    function paint(){
+      rafPending = 0;
+      if(!gW || !gH) return;
       var cx = gW / 2, cy = gH / 2;
       gctx.clearRect(0, 0, gW, gH);
-      var halo = gctx.createRadialGradient(cx, cy, gR * 0.6, cx, cy, gR * 1.25);
+      var halo = gctx.createRadialGradient(cx, cy, gR * 0.58, cx, cy, gR * 1.25);
       halo.addColorStop(0, "rgba(255,255,255,0)");
       halo.addColorStop(0.7, "rgba(255,255,255,0.05)");
       halo.addColorStop(1, "rgba(255,255,255,0)");
       gctx.fillStyle = halo;
       gctx.fillRect(0, 0, gW, gH);
-
       for(var i = 0; i < DOTS.length; i++){
-        var p = rotateView(DOTS[i]);
+        var p = rot(DOTS[i]);
         if(p[2] <= 0) continue;
         var a = 0.08 + 0.7 * Math.pow(p[2], 1.6);
         gctx.fillStyle = "rgba(255,255,255," + a.toFixed(3) + ")";
-        gctx.fillRect(cx + p[0] * gR - 0.7, cy - p[1] * gR - 0.7, 1.4, 1.4);
+        gctx.fillRect(cx + p[0]*gR - 0.7, cy - p[1]*gR - 0.7, 1.4, 1.4);
       }
-
+      for(var l = 0; l < LINKS.length; l++){
+        var ha = HUBS[LINKS[l][0]], hb = HUBS[LINKS[l][1]];
+        gctx.beginPath();
+        var started = false;
+        for(var s = 0; s <= 12; s++){
+          var pr = rot(arcPt(ha, hb, s / 12));
+          if(pr[2] <= 0){ started = false; continue; }
+          var px = cx + pr[0]*gR, py = cy - pr[1]*gR;
+          if(!started){ gctx.moveTo(px, py); started = true; } else gctx.lineTo(px, py);
+        }
+        gctx.strokeStyle = hubStrokeColor;
+        gctx.lineWidth = 1;
+        gctx.stroke();
+      }
       for(var h = 0; h < HUBS.length; h++){
-        var q = rotateView(HUBS[h]);
+        var q = rot(HUBS[h]);
         if(q[2] <= 0) continue;
-        var sx = cx + q[0] * gR, sy = cy - q[1] * gR;
-        var ha = 0.35 + 0.65 * q[2];
         gctx.beginPath();
-        gctx.arc(sx, sy, 2.4, 0, Math.PI * 2);
-        gctx.fillStyle = "rgba(255,255,255," + ha.toFixed(3) + ")";
+        gctx.arc(cx + q[0]*gR, cy - q[1]*gR, 2.4, 0, Math.PI * 2);
+        gctx.fillStyle = "rgba(255,255,255," + (0.35 + 0.65 * q[2]).toFixed(3) + ")";
         gctx.fill();
-        gctx.beginPath();
-        gctx.arc(sx, sy, 7 + 2 * Math.sin(now * 0.003 + h), 0, Math.PI * 2);
-        gctx.strokeStyle = "rgba(255,255,255," + (0.25 * ha).toFixed(3) + ")";
-        gctx.lineWidth = 1;
-        gctx.stroke();
       }
-
-      if(Math.random() < 0.035 && pulses.length < 9) spawnPulse();
-      for(var j = pulses.length - 1; j >= 0; j--){
-        var pu = pulses[j];
-        pu.t += pu.sp;
-        if(pu.t >= 1){ pulses.splice(j, 1); continue; }
-        gctx.beginPath();
-        var started = false;
-        for(var s = 0; s <= 16; s++){
-          var tt = pu.t * s / 16;
-          var pr = rotateView(arcPoint(pu.a, pu.b, tt));
-          if(pr[2] <= 0){ started = false; continue; }
-          var px = cx + pr[0] * gR, py = cy - pr[1] * gR;
-          if(!started){ gctx.moveTo(px, py); started = true; } else { gctx.lineTo(px, py); }
-        }
-        gctx.strokeStyle = "rgba(255,255,255,0.12)";
-        gctx.lineWidth = 1;
-        gctx.stroke();
-        for(var n = 0; n < 8; n++){
-          var t2 = pu.t - n * 0.012;
-          if(t2 < 0) break;
-          var hp = rotateView(arcPoint(pu.a, pu.b, t2));
-          if(hp[2] <= 0) continue;
-          var fade = (1 - n / 8) * (0.2 + 0.8 * hp[2]);
-          gctx.beginPath();
-          gctx.arc(cx + hp[0] * gR, cy - hp[1] * gR, n === 0 ? 2.2 : 1.4, 0, Math.PI * 2);
-          gctx.fillStyle = "rgba(255,255,255," + (n === 0 ? Math.min(1, fade * 1.3) : fade).toFixed(3) + ")";
-          gctx.fill();
-        }
-      }
-      gRaf = requestAnimationFrame(drawGlobe);
     }
-    resizeGlobe();
-    var gIO = new IntersectionObserver(function(en){
-      gVisible = en[0].isIntersecting;
-      if(gVisible && !gRaf) gRaf = requestAnimationFrame(drawGlobe);
-    }, { threshold: 0 });
-    gIO.observe(gCanvas);
-    gRaf = requestAnimationFrame(drawGlobe);
-
-    gCanvas.addEventListener("pointerdown", function(e){
-      dragging = true;
-      lastDX = e.clientX;
-      gCanvas.setPointerCapture(e.pointerId);
-      gCanvas.style.cursor = "grabbing";
+    function schedulePaint(){ if(!rafPending) rafPending = requestAnimationFrame(paint); }
+    function resize(){
+      var rect = canvasEl.getBoundingClientRect();
+      gW = rect.width; gH = rect.height;
+      canvasEl.width = Math.floor(gW * gDPR);
+      canvasEl.height = Math.floor(gH * gDPR);
+      gctx.setTransform(gDPR, 0, 0, gDPR, 0, 0);
+      gR = Math.min(gW, gH) * 0.45;
+      paint();
+    }
+    resize();
+    canvasEl.addEventListener("pointerdown", function(e){
+      dragging = true; lastDX = e.clientX;
+      canvasEl.setPointerCapture(e.pointerId);
+      canvasEl.style.cursor = "grabbing";
     });
-    gCanvas.addEventListener("pointermove", function(e){
+    canvasEl.addEventListener("pointermove", function(e){
       if(!dragging) return;
-      var dx = e.clientX - lastDX;
+      yaw += (e.clientX - lastDX) * 0.008;
       lastDX = e.clientX;
-      yawVel = dx * 0.006;
-    });
-    var endGlobeDrag = function(){ dragging = false; gCanvas.style.cursor = "grab"; };
-    gCanvas.addEventListener("pointerup", endGlobeDrag);
-    gCanvas.addEventListener("pointercancel", endGlobeDrag);
-    window.addEventListener("scroll", function(){
-      var dy = window.scrollY - lastSY;
-      lastSY = window.scrollY;
-      yawVel += Math.max(-0.05, Math.min(0.05, dy * 0.00018));
+      schedulePaint();
     }, { passive: true });
-    window.addEventListener("resize", resizeGlobe);
+    var endDrag = function(){ dragging = false; canvasEl.style.cursor = "grab"; };
+    canvasEl.addEventListener("pointerup", endDrag);
+    canvasEl.addEventListener("pointercancel", endDrag);
+    window.addEventListener("resize", resize, { passive: true });
   }
-
-  /* ═════════ 4b · MINIMAL DIFFERENCE CURSOR RING (snaps to buttons) ═════════ */
-  var ring = document.getElementById("cursor-ring");
-  if(ring && fine && !reduce){
-    document.documentElement.classList.add("has-cursor");
-    gsap.set(ring, { xPercent: -50, yPercent: -50 });
-    var ringX = gsap.quickTo(ring, "x", { duration: 0.28, ease: "power3.out" });
-    var ringY = gsap.quickTo(ring, "y", { duration: 0.28, ease: "power3.out" });
-    var snapEl = null;
-    var ringShown = false;
-    window.addEventListener("mousemove", function(e){
-      if(!ringShown){
-        ringShown = true;
-        gsap.to(ring, { opacity: 1, duration: 0.3 });
-      }
-      if(!snapEl){ ringX(e.clientX); ringY(e.clientY); }
-    }, { passive: true });
-    document.addEventListener("mouseover", function(e){
-      var t = e.target.closest ? e.target.closest("a, button, .btn-white, .btn-ghost, [data-action]") : null;
-      if(!t || t === snapEl) return;
-      snapEl = t;
-      var r = t.getBoundingClientRect();
-      var pill = t.tagName === "BUTTON" || t.classList.contains("btn-white") || t.classList.contains("btn-ghost");
-      gsap.to(ring, {
-        x: r.left + r.width / 2,
-        y: r.top + r.height / 2,
-        width: r.width + 14,
-        height: r.height + 14,
-        borderRadius: pill ? 999 : 10,
-        duration: 0.45,
-        ease: "expo.out",
-        overwrite: "auto"
-      });
-    });
-    document.addEventListener("mouseout", function(e){
-      if(!snapEl) return;
-      if(e.relatedTarget && snapEl.contains(e.relatedTarget)) return;
-      snapEl = null;
-      gsap.to(ring, { width: 26, height: 26, borderRadius: 999, duration: 0.4, ease: "expo.out" });
-    });
-    document.documentElement.addEventListener("mouseleave", function(){ gsap.to(ring, { opacity: 0, duration: 0.25 }); });
-    document.documentElement.addEventListener("mouseenter", function(){ if(ringShown) gsap.to(ring, { opacity: 1, duration: 0.25 }); });
-  }
-
-  /* ═════════ HERO · 3D dark-glass terminal tilt ═════════ */
-  var heroStage = document.getElementById("hero-right-stage");
-  var heroTerm = document.getElementById("hero-terminal");
-  if(heroStage && heroTerm && fine && !reduce){
-    var baseRX = 5, baseRY = -8;
-    var stageBox = null;
-    var hrx = gsap.quickTo(heroTerm, "rotationX", { duration: 0.7, ease: "power3.out" });
-    var hry = gsap.quickTo(heroTerm, "rotationY", { duration: 0.7, ease: "power3.out" });
-    heroStage.addEventListener("mouseenter", function(){
-      var r = heroStage.getBoundingClientRect();
-      stageBox = { l: r.left, t: r.top, w: r.width, h: r.height };
-    });
-    heroStage.addEventListener("mousemove", function(e){
-      if(!stageBox) return;
-      var nx = (e.clientX - stageBox.l) / stageBox.w;
-      var ny = (e.clientY - stageBox.t) / stageBox.h;
-      hry(baseRY + (nx - 0.5) * 10);
-      hrx(baseRX - (ny - 0.5) * 10);
-    }, { passive: true });
-    heroStage.addEventListener("mouseleave", function(){ stageBox = null; hrx(baseRX); hry(baseRY); });
-  }
-
-  /* ═════════ HERO · wireframe US data globe (green MX pulses) ═════════ */
-  var hgCanvas = document.getElementById("hero-globe-canvas");
-  if(hgCanvas){
-    var hgCtx = hgCanvas.getContext("2d");
-    var hgDPR = Math.min(window.devicePixelRatio || 1, 2);
-    var hgW = 0, hgH = 0, hgR = 0;
-    var hgVisible = true, hgRaf = 0;
-    var hgYaw = 1.57, hgPitch = 0.32, hgYawVel = 0.0022;
-    var hgDragging = false, hgLastDX = 0, hgLastSY = window.scrollY;
-    var HG_DOTS = [];
-    for(var hk = 0; hk < 950; hk++){
-      var hyy = 1 - (hk / 949) * 2;
-      var hrr = Math.sqrt(1 - hyy * hyy);
-      var hth = hk * 2.399963229728653;
-      HG_DOTS.push([Math.cos(hth) * hrr, hyy, Math.sin(hth) * hrr]);
-    }
-    var HG_HUBS = [ [30.27,-97.74],[40.71,-74.0],[41.88,-87.63],[34.05,-118.24],[29.76,-95.37],[33.75,-84.39],[39.74,-104.99],[47.61,-122.33],[25.76,-80.19],[42.36,-71.06],[37.77,-122.42],[32.78,-96.8] ].map(function(ll){
-      var la = ll[0] * Math.PI / 180, lo = ll[1] * Math.PI / 180;
-      return [Math.cos(la) * Math.sin(lo), Math.sin(la), Math.cos(la) * Math.cos(lo)];
-    });
-    var hgPulses = [], hgRings = [];
-    function hgArc(a, b, t){
-      var x = a[0] * (1 - t) + b[0] * t, y = a[1] * (1 - t) + b[1] * t, z = a[2] * (1 - t) + b[2] * t;
-      var l = Math.sqrt(x * x + y * y + z * z) || 1;
-      var lift = 1 + 0.22 * Math.sin(Math.PI * t);
-      return [x / l * lift, y / l * lift, z / l * lift];
-    }
-    function hgRot(p){
-      var cy = Math.cos(hgYaw), sy = Math.sin(hgYaw);
-      var x1 = p[0] * cy + p[2] * sy;
-      var z1 = -p[0] * sy + p[2] * cy;
-      var cp = Math.cos(hgPitch), sp = Math.sin(hgPitch);
-      return [x1, p[1] * cp - z1 * sp, p[1] * sp + z1 * cp];
-    }
-    function resizeHeroGlobe(){
-      var rect = hgCanvas.getBoundingClientRect();
-      hgW = rect.width; hgH = rect.height;
-      hgCanvas.width = Math.floor(hgW * hgDPR);
-      hgCanvas.height = Math.floor(hgH * hgDPR);
-      hgCtx.setTransform(hgDPR, 0, 0, hgDPR, 0, 0);
-      hgR = Math.min(hgW, hgH) * 0.46;
-    }
-    function drawHeroGlobe(){
-      if(!hgVisible){ hgRaf = 0; return; }
-      hgYaw += hgYawVel;
-      hgYawVel += (0.0022 - hgYawVel) * 0.03;
-      var cx = hgW / 2, cy = hgH / 2;
-      hgCtx.clearRect(0, 0, hgW, hgH);
-      var halo = hgCtx.createRadialGradient(cx, cy, hgR * 0.55, cx, cy, hgR * 1.3);
-      halo.addColorStop(0, "rgba(255,255,255,0)");
-      halo.addColorStop(0.68, "rgba(255,255,255,0.06)");
-      halo.addColorStop(1, "rgba(255,255,255,0)");
-      hgCtx.fillStyle = halo; hgCtx.fillRect(0, 0, hgW, hgH);
-      for(var i = 0; i < HG_DOTS.length; i++){
-        var p = hgRot(HG_DOTS[i]);
-        if(p[2] <= 0) continue;
-        hgCtx.fillStyle = "rgba(255,255,255," + (0.08 + 0.7 * Math.pow(p[2], 1.6)).toFixed(3) + ")";
-        hgCtx.fillRect(cx + p[0] * hgR - 0.7, cy - p[1] * hgR - 0.7, 1.4, 1.4);
-      }
-      for(var h = 0; h < HG_HUBS.length; h++){
-        var q = hgRot(HG_HUBS[h]);
-        if(q[2] <= 0) continue;
-        hgCtx.beginPath();
-        hgCtx.arc(cx + q[0] * hgR, cy - q[1] * hgR, 2.3, 0, Math.PI * 2);
-        hgCtx.fillStyle = "rgba(255,255,255," + (0.35 + 0.65 * q[2]).toFixed(3) + ")";
-        hgCtx.fill();
-      }
-      if(Math.random() < 0.05 && hgPulses.length < 7){
-        var a = Math.floor(Math.random() * HG_HUBS.length);
-        var b = Math.floor(Math.random() * HG_HUBS.length);
-        if(a !== b) hgPulses.push({ a: HG_HUBS[a], b: HG_HUBS[b], t: 0, sp: 0.008 + Math.random() * 0.007 });
-      }
-      for(var j = hgPulses.length - 1; j >= 0; j--){
-        var pu = hgPulses[j];
-        pu.t += pu.sp;
-        if(pu.t >= 1){ hgRings.push({ hub: pu.b, t: 0 }); hgPulses.splice(j, 1); continue; }
-        hgCtx.beginPath();
-        var started = false;
-        for(var s = 0; s <= 14; s++){
-          var pr = hgRot(hgArc(pu.a, pu.b, pu.t * s / 14));
-          if(pr[2] <= 0){ started = false; continue; }
-          var px = cx + pr[0] * hgR, py = cy - pr[1] * hgR;
-          if(!started){ hgCtx.moveTo(px, py); started = true; } else { hgCtx.lineTo(px, py); }
-        }
-        hgCtx.strokeStyle = "rgba(34,197,94,0.18)";
-        hgCtx.lineWidth = 1; hgCtx.stroke();
-        for(var n = 0; n < 7; n++){
-          var t2 = pu.t - n * 0.014;
-          if(t2 < 0) break;
-          var hp = hgRot(hgArc(pu.a, pu.b, t2));
-          if(hp[2] <= 0) continue;
-          var fade = (1 - n / 7) * (0.25 + 0.75 * hp[2]);
-          var sx = cx + hp[0] * hgR, syy = cy - hp[1] * hgR;
-          if(n === 0){
-            hgCtx.beginPath(); hgCtx.arc(sx, syy, 4.5, 0, Math.PI * 2);
-            hgCtx.fillStyle = "rgba(34,197,94," + (fade * 0.25).toFixed(3) + ")"; hgCtx.fill();
-            hgCtx.beginPath(); hgCtx.arc(sx, syy, 1.9, 0, Math.PI * 2);
-            hgCtx.fillStyle = "rgba(34,197,94," + Math.min(1, fade * 1.2).toFixed(3) + ")"; hgCtx.fill();
-          } else {
-            hgCtx.beginPath(); hgCtx.arc(sx, syy, 1.3, 0, Math.PI * 2);
-            hgCtx.fillStyle = "rgba(255,255,255," + (fade * 0.6).toFixed(3) + ")"; hgCtx.fill();
-          }
-        }
-      }
-      for(var rg = hgRings.length - 1; rg >= 0; rg--){
-        var ring = hgRings[rg];
-        ring.t += 0.028;
-        if(ring.t >= 1){ hgRings.splice(rg, 1); continue; }
-        var rq = hgRot(ring.hub);
-        if(rq[2] <= 0) continue;
-        hgCtx.beginPath();
-        hgCtx.arc(cx + rq[0] * hgR, cy - rq[1] * hgR, 3 + ring.t * 14, 0, Math.PI * 2);
-        hgCtx.strokeStyle = "rgba(34,197,94," + ((1 - ring.t) * 0.5).toFixed(3) + ")";
-        hgCtx.lineWidth = 1; hgCtx.stroke();
-      }
-      hgRaf = requestAnimationFrame(drawHeroGlobe);
-    }
-    resizeHeroGlobe();
-    new IntersectionObserver(function(en){
-      hgVisible = en[0].isIntersecting;
-      if(hgVisible && !hgRaf) hgRaf = requestAnimationFrame(drawHeroGlobe);
-    }, { threshold: 0 }).observe(hgCanvas);
-    hgRaf = requestAnimationFrame(drawHeroGlobe);
-    hgCanvas.addEventListener("pointerdown", function(e){
-      hgDragging = true; hgLastDX = e.clientX;
-      hgCanvas.setPointerCapture(e.pointerId);
-      hgCanvas.style.cursor = "grabbing";
-    });
-    hgCanvas.addEventListener("pointermove", function(e){
-      if(!hgDragging) return;
-      hgYawVel = (e.clientX - hgLastDX) * 0.006;
-      hgLastDX = e.clientX;
-    });
-    var hgEnd = function(){ hgDragging = false; hgCanvas.style.cursor = "grab"; };
-    hgCanvas.addEventListener("pointerup", hgEnd);
-    hgCanvas.addEventListener("pointercancel", hgEnd);
-    window.addEventListener("scroll", function(){
-      var dy = window.scrollY - hgLastSY;
-      hgLastSY = window.scrollY;
-      hgYawVel += Math.max(-0.05, Math.min(0.05, dy * 0.0002));
-    }, { passive: true });
-    window.addEventListener("resize", resizeHeroGlobe);
-  }
+  createStaticInteractiveGlobe("globe-canvas", 750, "rgba(255,255,255,0.16)");
+  createStaticInteractiveGlobe("hero-globe-canvas", 650, "rgba(34,197,94,0.28)");
 
   /* ═════════ HERO · streaming real public sample rows ═════════ */
   var heroRowsEl = document.getElementById("hero-live-rows");
   if(heroRowsEl && REAL_15){
     var heroIdx = 0;
-    function pushHeroRow(animate){
+    function pushHeroRow(){
       var r = REAL_15[heroIdx % REAL_15.length]; heroIdx++;
       var node = document.createElement("div");
       node.className = "flex items-center justify-between gap-3 rounded-xl border border-white/[0.07] bg-white/[0.02] px-3.5 py-2.5";
@@ -3887,17 +3068,10 @@
         '<span class="inline-flex items-center gap-1.5 mono text-[10px] px-2 py-1 rounded-full border border-white/10 bg-black/40 text-zinc-300 shrink-0"><span class="live-dot" style="width:5px;height:5px"></span>DNS MX</span>';
       heroRowsEl.insertBefore(node, heroRowsEl.firstChild);
       while(heroRowsEl.children.length > 4) heroRowsEl.removeChild(heroRowsEl.lastChild);
-      if(animate) gsap.fromTo(node, { y: -16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, ease: "power3.out" });
     }
-    for(var ps = 0; ps < 4; ps++) pushHeroRow(false);
-    setInterval(function(){ if(!document.hidden) pushHeroRow(true); }, 2300);
+    for(var ps = 0; ps < 4; ps++) pushHeroRow();
+    setInterval(function(){ if(!document.hidden) pushHeroRow(); }, 3200);
   }
-
-  window.addEventListener("resize", function(){
-    cacheCinemaMetrics();
-    cacheFrame();
-    scan.lastRow = "";
-  });
 
   /* ── Psychology Part 2: Passive Behavior X-Ray & Monochrome Exit-Intent Rescue ── */
   (function initPortalPsychologyPart2(){
@@ -3960,21 +3134,8 @@
     document.addEventListener("mouseleave", function(e){
       if(e && e.clientY <= 10) showExitRescueBar();
     }, { passive: true });
-
-    var lastY = window.scrollY || 0;
-    var lastT = Date.now();
-    window.addEventListener("scroll", function(){
-      var curY = window.scrollY || 0;
-      var now = Date.now();
-      if(curY > 420 && lastY - curY > 120 && now - lastT < 450){
-        showExitRescueBar();
-      }
-      lastY = curY;
-      lastT = now;
-    }, { passive: true });
   })();
 })();
 </script>
-<div id="cursor-ring" aria-hidden="true"></div>
 </body>
 </html>
