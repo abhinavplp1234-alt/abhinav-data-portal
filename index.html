@@ -1657,6 +1657,11 @@
               <span class="relative z-[2]">Continue to Dodo Card Checkout &rarr;</span>
             </a>
             <p class="mono text-[10.5px] text-zinc-500 text-center">Opens encrypted Dodo Payments checkout in a new tab &bull; Instant delivery</p>
+            <div class="checkout-risk-reversal rounded-xl border border-white/10 bg-white/[0.02] px-3.5 py-2.5 grid gap-1 text-[11px] text-zinc-300">
+              <div>&#10003; Instant CSV + VIP Data Room in &lt;2 mins</div>
+              <div>&#10003; 2x Free Replacement if any email bounces</div>
+              <div>&#10003; Zero recurring charge on $19 &amp; $49 packs</div>
+            </div>
           </div>
 
           <!-- Action Panel B: Wise Transfer (1-Field Delivery Email) -->
@@ -1671,6 +1676,11 @@
               <span class="relative z-[2]">Continue to Wise &rarr;</span>
             </button>
             <p id="wise-action-note" class="mono text-[10.5px] text-zinc-500 text-center">Wise Instant Transfer (wise.com/pay/me/mukeshkumars150) &bull; Zero card fee</p>
+            <div class="checkout-risk-reversal rounded-xl border border-white/10 bg-white/[0.02] px-3.5 py-2.5 grid gap-1 text-[11px] text-zinc-300">
+              <div>&#10003; Instant CSV + VIP Data Room in &lt;2 mins</div>
+              <div>&#10003; 2x Free Replacement if any email bounces</div>
+              <div>&#10003; Zero recurring charge on $19 &amp; $49 packs</div>
+            </div>
           </form>
         </div>
       </div>
@@ -1771,6 +1781,23 @@
         <span>Backed by 72h VIP Data Room + 7-Day Watchdog</span>
         <button id="resend-modal-ok" type="button" class="text-zinc-300 hover:text-white underline cursor-pointer">Close</button>
       </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ MONOCHROME EXIT-INTENT RESCUE BAR (MAX 1X PER SESSION) ══════════ -->
+<div id="exit-intent-rescue-bar" class="hidden fixed inset-x-0 bottom-0 z-[115] border-t border-white/20 bg-[#08080A]/95 backdrop-blur-xl px-4 sm:px-6 py-3.5 shadow-[0_-20px_60px_rgba(0,0,0,0.85)]" role="region" aria-label="Before you leave">
+  <div class="max-w-5xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+    <p class="text-xs sm:text-[13px] leading-relaxed text-zinc-200">
+      <span class="mono inline-block rounded-full border border-white/20 bg-white/10 px-2 py-0.5 text-[10px] font-semibold text-white mr-2">WAIT</span>
+      Leaving already? Test the first 3 verified decision-makers above in 1 click for $0 &mdash; or grab the 7-Deal Fast Test Pack for just $19 before the 24h Territory Lock expires.
+    </p>
+    <div class="flex shrink-0 items-center gap-2">
+      <a id="exit-rescue-19-btn" href="https://checkout.dodopayments.com/buy/pdt_0Nv89yGUcx5OmA7pyu6BN?quantity=1&metadata_order_id=EXIT-19&redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Fast-Start 7 Ready Deals Pack" data-checkout-price="$19" data-checkout-summary="Top 7 Unlocked Deals + 1-Click Gmail drafts · UTF-8 BOM CSV + VIP Data Room" target="_blank" rel="noopener noreferrer" class="btn-white inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold whitespace-nowrap">
+        <span class="shimmer"></span>
+        <span class="relative z-[2]">Unlock 7 Deals &mdash; $19</span>
+      </a>
+      <button id="exit-rescue-dismiss" type="button" class="mono text-[12px] px-2.5 py-2 text-zinc-400 hover:text-white cursor-pointer" aria-label="Dismiss">&times;</button>
     </div>
   </div>
 </div>
@@ -2764,6 +2791,50 @@
     }
   }
 
+  var xraySessionId = "sx_" + Math.random().toString(36).slice(2, 10);
+  var xrayState = {
+    secondsOnPage: 0,
+    checkoutOpened: false,
+    checkoutTier: "",
+    hoveredRow: "",
+    inspectedTier: "",
+    hesitatedOnTier: "",
+    sessionActions: []
+  };
+  var checkoutPayClicked = false;
+  var checkoutHesitationTimer = null;
+
+  function emitPortalXray(eventType, actionDetail, extra){
+    try {
+      if(navigator && navigator.webdriver === true) return;
+      if(xrayState.sessionActions.indexOf(eventType) === -1) xrayState.sessionActions.push(eventType);
+      if(extra && extra.hoveredRow) xrayState.hoveredRow = extra.hoveredRow;
+      if(extra && extra.inspectedTier) xrayState.inspectedTier = extra.inspectedTier;
+      if(extra && extra.hesitatedOnTier) xrayState.hesitatedOnTier = extra.hesitatedOnTier;
+      var payload = JSON.stringify({
+        orderId: "PORTAL-MAIN",
+        sessionId: xraySessionId,
+        eventType: eventType,
+        company: "AdsLeads Portal Visitor",
+        segment: "portal_organic",
+        actionDetail: String(actionDetail || "").slice(0, 120),
+        secondsOnPage: xrayState.secondsOnPage,
+        sessionActions: xrayState.sessionActions,
+        sessionSummary: xrayState,
+        href: (window.location && window.location.href) ? String(window.location.href).slice(0, 220) : "https://adsleads.vercel.app/",
+        ts: new Date().toISOString()
+      });
+      var trackUrl = "https://adsleads.vercel.app/api/track";
+      if(navigator && typeof navigator.sendBeacon === "function"){
+        navigator.sendBeacon(trackUrl, new Blob([payload], { type: "application/json" }));
+        return;
+      }
+      if(window.fetch){
+        fetch(trackUrl, { method: "POST", headers: { "Content-Type": "application/json" }, body: payload, keepalive: true }).catch(function(){});
+      }
+    } catch(err){}
+  }
+
   function openCheckoutModal(opts){
     var tierName = (opts && opts.tier) || "Starter Verified B2B Lead Pack";
     var tierPrice = (opts && opts.price) || "$49";
@@ -2795,11 +2866,27 @@
       checkoutModal.classList.remove("hidden");
       checkoutModal.classList.add("flex");
     }
+
+    xrayState.checkoutOpened = true;
+    xrayState.checkoutTier = tierPrice;
+    checkoutPayClicked = false;
+    if(checkoutHesitationTimer) clearTimeout(checkoutHesitationTimer);
+    checkoutHesitationTimer = setTimeout(function(){
+      if(!checkoutPayClicked && checkoutModal && !checkoutModal.classList.contains("hidden")){
+        emitPortalXray("checkout_hesitation", tierPrice, { hesitatedOnTier: tierPrice });
+      }
+    }, 12000);
+    emitPortalXray("pricing_tier_inspected", tierPrice, { inspectedTier: tierPrice });
+    emitPortalXray("checkout_modal_open", tierPrice);
   }
   document.querySelectorAll("[data-plan-key]").forEach(function(pillBtn){
     pillBtn.addEventListener("click", function(){
       var key = pillBtn.getAttribute("data-plan-key") || "starter";
       applyCheckoutPlanSelection(key, PLAN_CATALOG);
+      var planInfo = PLAN_CATALOG[key];
+      if(planInfo && planInfo.price){
+        emitPortalXray("pricing_tier_inspected", planInfo.price, { inspectedTier: planInfo.price });
+      }
     });
   });
 
@@ -2854,6 +2941,10 @@
     });
   })();
   function closeCheckoutModal(){
+    if(checkoutHesitationTimer){
+      clearTimeout(checkoutHesitationTimer);
+      checkoutHesitationTimer = null;
+    }
     if(checkoutModal){
       checkoutModal.classList.add("hidden");
       checkoutModal.classList.remove("flex");
@@ -2942,12 +3033,16 @@
             startedAt: new Date().toISOString()
           }));
         } catch(err){}
+        checkoutPayClicked = true;
+        if(checkoutHesitationTimer){ clearTimeout(checkoutHesitationTimer); checkoutHesitationTimer = null; }
         closeCheckoutModal();
         window.open(WISE_URL, "_blank", "noopener,noreferrer");
       });
     }
     if(cardProceedBtn){
       cardProceedBtn.addEventListener("click", function(){
+        checkoutPayClicked = true;
+        if(checkoutHesitationTimer){ clearTimeout(checkoutHesitationTimer); checkoutHesitationTimer = null; }
         try {
           var em = (wiseEmailInput && wiseEmailInput.value.trim()) || localStorage.getItem("ad_delivery_email") || "";
           if(em && em.indexOf("@") > 0){
@@ -3808,6 +3903,81 @@
     cacheFrame();
     scan.lastRow = "";
   });
+
+  /* ── Psychology Part 2: Passive Behavior X-Ray & Monochrome Exit-Intent Rescue ── */
+  (function initPortalPsychologyPart2(){
+    var fired30 = false;
+    var fired60 = false;
+    setInterval(function(){
+      if(document.hidden) return;
+      xrayState.secondsOnPage += 5;
+      if(!fired30 && xrayState.secondsOnPage >= 30){
+        fired30 = true;
+        emitPortalXray("time_on_vault_sec", "30s_milestone");
+      }
+      if(!fired60 && xrayState.secondsOnPage >= 60){
+        fired60 = true;
+        emitPortalXray("time_on_vault_sec", "60s_milestone");
+      }
+    }, 5000);
+
+    var hoveredRowsSent = {};
+    var activeHoverTimer = null;
+    var vaultTbodyEl = document.getElementById("vault-tbody");
+    if(vaultTbodyEl){
+      vaultTbodyEl.addEventListener("mouseover", function(e){
+        var tr = e.target && e.target.closest ? e.target.closest("tr") : null;
+        if(!tr) return;
+        var rowIdxEl = tr.querySelector("td");
+        var coEl = tr.querySelector(".scr");
+        var rowLabel = (rowIdxEl ? "#" + rowIdxEl.textContent.trim() : "Row") + (coEl && coEl.getAttribute("data-final") ? " (" + coEl.getAttribute("data-final") + ")" : "");
+        if(hoveredRowsSent[rowLabel]) return;
+        if(activeHoverTimer) clearTimeout(activeHoverTimer);
+        activeHoverTimer = setTimeout(function(){
+          hoveredRowsSent[rowLabel] = true;
+          emitPortalXray("row_hover_interest", rowLabel, { hoveredRow: rowLabel });
+        }, 2000);
+      }, { passive: true });
+      vaultTbodyEl.addEventListener("mouseout", function(){
+        if(activeHoverTimer){ clearTimeout(activeHoverTimer); activeHoverTimer = null; }
+      }, { passive: true });
+    }
+
+    var rescueBar = document.getElementById("exit-intent-rescue-bar");
+    var rescueDismiss = document.getElementById("exit-rescue-dismiss");
+    var rescueKey = "ad_exit_rescue_shown";
+    function showExitRescueBar(){
+      if(!rescueBar) return;
+      try {
+        if(window.sessionStorage && sessionStorage.getItem(rescueKey)) return;
+        if(window.localStorage && localStorage.getItem("ad_checkout_attempt")) return;
+      } catch(e){}
+      if(checkoutModal && !checkoutModal.classList.contains("hidden")) return;
+      if(resendModal && !resendModal.classList.contains("hidden")) return;
+      try { if(window.sessionStorage) sessionStorage.setItem(rescueKey, "1"); } catch(e){}
+      rescueBar.classList.remove("hidden");
+    }
+    if(rescueDismiss){
+      rescueDismiss.addEventListener("click", function(){
+        if(rescueBar) rescueBar.classList.add("hidden");
+      });
+    }
+    document.addEventListener("mouseleave", function(e){
+      if(e && e.clientY <= 10) showExitRescueBar();
+    }, { passive: true });
+
+    var lastY = window.scrollY || 0;
+    var lastT = Date.now();
+    window.addEventListener("scroll", function(){
+      var curY = window.scrollY || 0;
+      var now = Date.now();
+      if(curY > 420 && lastY - curY > 120 && now - lastT < 450){
+        showExitRescueBar();
+      }
+      lastY = curY;
+      lastT = now;
+    }, { passive: true });
+  })();
 })();
 </script>
 <div id="cursor-ring" aria-hidden="true"></div>
