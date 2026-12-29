@@ -1150,7 +1150,28 @@
       <p class="text-[15px] leading-relaxed text-[#A1A1AA] mt-4">Unlock in 1 click via Credit Card or Apple Pay (Dodo Payments Checkout) — or choose Wise Transfer with zero card fees. Transparent one-time &amp; monthly pricing.</p>
     </div>
 
-    <div class="grid md:grid-cols-3 gap-4 mt-12 items-stretch">
+    <!-- $19 Fast-Start Tripwire Bar -->
+    <div id="portal-tripwire-19" class="mt-10 glass pricing-pop rounded-2xl p-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div>
+        <div class="inline-flex items-center gap-2">
+          <span class="mono text-[10px] tracking-[0.14em] uppercase px-2.5 py-0.5 rounded-full border border-emerald-400/50 bg-emerald-500/20 text-emerald-200 font-semibold">Instant Test</span>
+          <span class="mono text-[11px] text-zinc-400">One-time &bull; Low-Friction Entry</span>
+        </div>
+        <h3 class="display-tight text-[20px] md:text-[22px] font-semibold text-white mt-2">Fast-Start 7 Ready Deals Pack &mdash; <span class="metallic-soft">$19</span></h3>
+        <p class="text-[13px] text-[#A1A1AA] mt-1">Top 7 unlocked direct decision-maker deals with Live Pain signals &amp; custom 1-Click Pitch in Gmail drafts + UTF-8 BOM CSV.</p>
+      </div>
+      <div class="flex shrink-0 flex-wrap items-center gap-2.5">
+        <a id="plan-fast-start" href="https://checkout.dodopayments.com/buy/pdt_0Nv89yGUcx5OmA7pyu6BN?quantity=1&metadata_order_id=PORTAL-FAST19&redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Fast-Start 7 Ready Deals Pack" data-checkout-price="$19" data-checkout-summary="Top 7 Ready Deals + Live Pain signals + custom 1-Click Gmail drafts · UTF-8 BOM CSV + VIP Data Room" target="_blank" rel="noopener noreferrer" class="btn-white magnetic inline-flex items-center justify-center gap-2 px-5 py-3 text-[13px] font-semibold">
+          <span class="shimmer"></span>
+          <span class="relative z-[2]">Unlock Top 7 Deals &mdash; $19</span>
+        </a>
+        <button type="button" data-wise-transfer="Fast-Start 7 Ready Deals Pack" data-wise-amount="$19" data-wise-desc="Top 7 Ready Deals + custom 1-Click Gmail drafts (One-Time)" class="btn-ghost magnetic inline-flex items-center justify-center gap-2 px-4 py-3 text-[12px] font-medium cursor-pointer">
+          <span>Wise ($19)</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-4 mt-8 items-stretch">
       <!-- TIER 1: $49 / 1,050 LEADS -->
       <article class="skew-target glass rounded-2xl p-7 flex flex-col">
         <div class="flex items-center justify-between">
@@ -1366,8 +1387,17 @@
           <span class="mono text-[10px] tracking-[0.16em] uppercase text-zinc-500">Select Plan Tier</span>
           <span class="mono text-[10px] text-zinc-400">Switch anytime before checkout</span>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+          <button id="tier-pill-fast-start" type="button" role="radio" aria-checked="false" data-plan-key="fast_start_19" class="group relative text-left rounded-xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.05] px-3.5 py-3 transition-all cursor-pointer">
+            <span class="absolute -top-2.5 right-3 mono text-[9px] tracking-[0.12em] uppercase px-2 py-0.5 rounded-full border border-emerald-400/50 bg-emerald-500/20 text-emerald-300 font-semibold">Instant Test</span>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[13px] font-semibold text-zinc-200">Fast-Start &mdash; $19</span>
+            </div>
+            <p class="text-[11px] text-zinc-400 mt-1 leading-snug">Top 7 Ready Deals &bull; Instant Test</p>
+          </button>
+
           <button id="tier-pill-starter" type="button" role="radio" aria-checked="true" data-plan-key="starter" class="group relative text-left rounded-xl border border-white/50 bg-white/[0.1] px-3.5 py-3 transition-all cursor-pointer">
+            <span class="absolute -top-2.5 right-3 mono text-[9px] tracking-[0.12em] uppercase px-2 py-0.5 rounded-full bg-white text-black font-semibold">Most Popular</span>
             <div class="flex items-center justify-between gap-2">
               <span class="text-[13px] font-semibold text-white">Starter Batch &mdash; $49</span>
             </div>
@@ -1375,7 +1405,6 @@
           </button>
 
           <button id="tier-pill-growth" type="button" role="radio" aria-checked="false" data-plan-key="growth" class="group relative text-left rounded-xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.05] px-3.5 py-3 transition-all cursor-pointer">
-            <span class="absolute -top-2.5 right-3 mono text-[9px] tracking-[0.12em] uppercase px-2 py-0.5 rounded-full bg-white text-black font-semibold">Most Popular</span>
             <div class="flex items-center justify-between gap-2">
               <span class="text-[13px] font-semibold text-zinc-200">Growth Custom &mdash; $149</span>
             </div>
@@ -2079,10 +2108,17 @@
   var resendMailtoLink = document.getElementById("resend-mailto-link");
 
   var TIER_DODO_MAP = {
+    "Fast-Start 7 Ready Deals Pack": "https://checkout.dodopayments.com/buy/pdt_0Nv89yGUcx5OmA7pyu6BN?quantity=1&metadata_order_id=PORTAL-FAST19&redirect_url=https%3A%2F%2Fadsleads.vercel.app",
     "Growth Custom Scrape & Verified Pack": "https://checkout.dodopayments.com/buy/pdt_0Nv4BAwiAs9i5m7o8AKDp?quantity=1&metadata_order_id=PORTAL-GROWTH&redirect_url=https%3A%2F%2Fadsleads.vercel.app",
     "Autopilot Weekly Fresh Leads": "https://checkout.dodopayments.com/buy/pdt_0Nv4BAz0Cz8nr1krETJwr?quantity=1&metadata_order_id=PORTAL-AUTOPILOT&redirect_url=https%3A%2F%2Fadsleads.vercel.app"
   };
   var PLAN_CATALOG = {
+    fast_start_19: {
+      tier: "Fast-Start 7 Ready Deals Pack",
+      price: "$19",
+      summary: "Top 7 unlocked ready deals with Live Pain signals + custom 1-Click Gmail drafts · UTF-8 BOM CSV + VIP Data Room",
+      dodoUrl: TIER_DODO_MAP["Fast-Start 7 Ready Deals Pack"]
+    },
     starter: {
       tier: "Starter Verified B2B Lead Pack",
       price: "$49",
@@ -2109,6 +2145,7 @@
         var txt = (String(tierName || '') + ' ' + String(priceText || '')).toLowerCase();
         if (txt.indexOf('199') !== -1 || txt.indexOf('autopilot') !== -1 || txt.indexOf('weekly') !== -1) return 'autopilot';
         if (txt.indexOf('149') !== -1 || txt.indexOf('growth') !== -1 || txt.indexOf('custom') !== -1) return 'growth';
+        if (/(?:^|[^0-9])19(?:[^0-9]|$)/.test(txt) || txt.indexOf('fast-start') !== -1 || txt.indexOf('fast start') !== -1 || txt.indexOf('7 ready') !== -1) return 'fast_start_19';
         return 'starter';
       }
       function applyCheckoutPlanSelection(planKey, planCatalog, overrides) {
@@ -2443,6 +2480,10 @@
           }
           if (priceTxt.indexOf('49') !== -1) {
             checkoutCountryHintEl.textContent = 'India Intl Cards supported \u2022 Wise INR option: ~\u20B94,100 INR (Zero Card Fee)';
+            return;
+          }
+          if (priceTxt.indexOf('19') !== -1) {
+            checkoutCountryHintEl.textContent = 'India Intl Cards supported \u2022 Wise INR option: ~\u20B91,600 INR (Zero Card Fee)';
             return;
           }
         }
