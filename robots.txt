@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Allow: /packs/
 Allow: /us-leads/
 Allow: /us-directory/
 Allow: /tools/
