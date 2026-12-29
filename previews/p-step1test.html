@@ -161,7 +161,6 @@
       z-index:9999; opacity:0; will-change:transform;
     }
     .has-cursor, .has-cursor *{ cursor:none !important; }
-    }
     @media (prefers-reduced-motion: reduce){
       .beam-wrap::before{ animation:none !important; }
     }
@@ -172,13 +171,13 @@
   <canvas id="hero-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-75" aria-hidden="true"></canvas>
   <div class="fixed inset-0 grid-bg pointer-events-none z-0" aria-hidden="true"></div>
 
-  <!-- Sticky 24-Hour Rival Territory Lock Banner (Weapon 1) -->
-  <div id="rival-territory-lock-banner" class="sticky top-0 z-[55] border-b border-amber-400/25 bg-[#090806]/95 backdrop-blur-xl px-4 py-2.5 text-center text-[11.5px] sm:text-xs text-amber-100">
+  <!-- 24-Hour Rival Territory Lock Banner (Top Flow Banner - Zero Overlap on Mobile Scroll) -->
+  <div id="rival-territory-lock-banner" class="relative z-[55] border-b border-amber-400/25 bg-[#090806]/95 backdrop-blur-xl px-4 py-2.5 text-center text-[11.5px] sm:text-xs text-amber-100">
     <span>&#128274; 1-Buyer Territory Lock for <strong class="text-white">SimpleTiger</strong>: Reserved exclusively for <strong id="countdownRival" class="mono text-amber-300 tabular-nums">24:00:00</strong>. If unclaimed, this pack auto-transfers to another competing US B2B Growth &amp; Outbound Agencies agency so fresh signals aren't wasted.</span>
   </div>
 
   <!-- Sticky Monochrome Header -->
-  <header class="sticky top-[38px] z-50">
+  <header class="sticky top-0 z-50">
     <div class="mx-auto max-w-[1200px] px-5 md:px-8 pt-4">
       <div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-white/[0.08] bg-black/70 px-4 md:px-5 py-2.5 backdrop-blur-xl">
         <a href="https://adsleads.vercel.app/" class="flex items-center gap-3 text-sm font-semibold tracking-tight text-white">
@@ -196,7 +195,7 @@
     </div>
   </header>
 
-  <main class="relative z-10 mx-auto max-w-[1200px] px-5 md:px-8 pt-12 pb-16">
+  <main class="relative z-10 mx-auto max-w-[1200px] px-5 md:px-8 pt-12 pb-24 md:pb-16">
     <!-- Hero -->
     <div class="mb-10">
       <div class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3.5 py-1.5 backdrop-blur-md">
@@ -268,8 +267,8 @@
         <a class="btn-white magnetic inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold" href="https://checkout.dodopayments.com/buy/pdt_0Nv89yGUcx5OmA7pyu6BN?quantity=1&amp;metadata_order_id=AD-STEP1&amp;metadata_reference_id=AD-STEP1&amp;metadata_target_niche=Fast-Start+7+Ready+Deals+-+US+B2B+Growth+%26+Outbound+Agencies+%28Order+%23AD-STEP1%29&amp;email=sean%40simpletiger.com&amp;fullName=SimpleTiger&amp;redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Fast-Start 7 Ready Deals Pack" data-checkout-price="$19" data-checkout-summary="Unlock Top 7 Ready Deals + custom 1-Click Gmail drafts &middot; UTF-8 BOM CSV + VIP Data Room" target="_blank" rel="noopener noreferrer">
           <span>Unlock Top 7 Deals &mdash; $19</span>
         </a>
-        <a class="btn-ghost magnetic inline-flex items-center gap-1.5 px-4 py-2 text-xs font-medium" href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e?quantity=1&amp;metadata_order_id=AD-STEP1&amp;metadata_reference_id=AD-STEP1&amp;metadata_target_niche=US+B2B+Growth+%26+Outbound+Agencies+%28Order+%23AD-STEP1%29&amp;email=sean%40simpletiger.com&amp;fullName=SimpleTiger&amp;redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Starter 25 Verified Leads" data-checkout-price="$15" data-checkout-summary="Unlock all 25 verified US B2B leads &middot; UTF-8 BOM CSV + Google Sheets + P0802 Invoice" target="_blank" rel="noopener noreferrer">
-          <span>Unlock Full Pack &mdash; $15</span>
+        <a class="btn-ghost magnetic inline-flex items-center gap-1.5 px-4 py-2 text-xs font-medium" href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e?quantity=1&amp;metadata_order_id=AD-STEP1&amp;metadata_reference_id=AD-STEP1&amp;metadata_target_niche=US+B2B+Growth+%26+Outbound+Agencies+%28Order+%23AD-STEP1%29&amp;email=sean%40simpletiger.com&amp;fullName=SimpleTiger&amp;redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Starter 25 Verified Leads" data-checkout-price="$49" data-checkout-summary="Unlock all 25 verified US B2B leads &middot; UTF-8 BOM CSV + Google Sheets + P0802 Invoice" target="_blank" rel="noopener noreferrer">
+          <span>Unlock Full Pack &mdash; $49</span>
         </a>
       </div>
     </div>
@@ -449,14 +448,14 @@
                     <span class="relative z-[2]">Unlock Top 7 Ready Deals — Instant Test</span>
                     <span class="relative z-[2] mono text-[11px] px-2 py-0.5 rounded-full bg-black/10 text-black font-semibold">$19</span>
                   </a>
-                  <a id="vault-dodo-btn" class="btn-ghost magnetic inline-flex w-full items-center justify-center gap-2 px-5 py-3 text-[13px] font-semibold" href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e?quantity=1&amp;metadata_order_id=AD-STEP1&amp;metadata_reference_id=AD-STEP1&amp;metadata_target_niche=US+B2B+Growth+%26+Outbound+Agencies+%28Order+%23AD-STEP1%29&amp;email=sean%40simpletiger.com&amp;fullName=SimpleTiger&amp;redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Starter 25 Verified Leads" data-checkout-price="$15" data-checkout-summary="Unlock all 25 verified US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice" target="_blank" rel="noopener noreferrer">
+                  <a id="vault-dodo-btn" class="btn-ghost magnetic inline-flex w-full items-center justify-center gap-2 px-5 py-3 text-[13px] font-semibold" href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e?quantity=1&amp;metadata_order_id=AD-STEP1&amp;metadata_reference_id=AD-STEP1&amp;metadata_target_niche=US+B2B+Growth+%26+Outbound+Agencies+%28Order+%23AD-STEP1%29&amp;email=sean%40simpletiger.com&amp;fullName=SimpleTiger&amp;redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Starter 25 Verified Leads" data-checkout-price="$49" data-checkout-summary="Unlock all 25 verified US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice" target="_blank" rel="noopener noreferrer">
                     <i data-lucide="credit-card" class="relative z-[2] h-4 w-4"></i>
                     <span class="relative z-[2]">Pay via Credit Card / Apple Pay — Instant</span>
-                    <span class="relative z-[2] mono text-[11px] px-2 py-0.5 rounded-full bg-white/15 text-white font-semibold">$15</span>
+                    <span class="relative z-[2] mono text-[11px] px-2 py-0.5 rounded-full bg-white/15 text-white font-semibold">$49</span>
                   </a>
-                  <a class="btn-ghost magnetic inline-flex w-full items-center justify-center gap-2 px-4 py-2.5 text-xs font-medium" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" data-wise-transfer="Starter 25 Verified Leads" data-wise-amount="$15" data-wise-summary="Unlock all 25 verified US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice" data-wise-skip="true">
+                  <a class="btn-ghost magnetic inline-flex w-full items-center justify-center gap-2 px-4 py-2.5 text-xs font-medium" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" data-wise-transfer="Starter 25 Verified Leads" data-wise-amount="$49" data-wise-summary="Unlock all 25 verified US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice" data-wise-skip="true">
                     <i data-lucide="landmark" class="h-3.5 w-3.5"></i>
-                    <span>Pay via Wise Transfer — Zero Card Fee ($19 / $15)</span>
+                    <span>Pay via Wise Transfer — Zero Card Fee ($19 / $49)</span>
                   </a>
                 </div>
               </div>
@@ -581,7 +580,7 @@
             <span class="mono rounded-full bg-white px-2.5 py-0.5 text-[10px] font-semibold text-black">BEST VALUE &bull; MOST POPULAR</span>
           </div>
           <div class="mt-4 flex items-baseline gap-1.5">
-            <span class="display-tight text-4xl font-bold text-white">$15</span>
+            <span class="display-tight text-4xl font-bold text-white">$49</span>
             <span class="mono text-xs text-zinc-400">one-time</span>
           </div>
           <ul class="mt-5 space-y-2.5 border-t border-white/10 pt-4 text-xs text-zinc-200">
@@ -591,13 +590,13 @@
           </ul>
         </div>
         <div class="mt-6 flex flex-col gap-2">
-          <a class="btn-white magnetic inline-flex w-full items-center justify-center gap-2 px-4 py-3 text-xs font-semibold" href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e?quantity=1&amp;metadata_order_id=AD-STEP1&amp;metadata_reference_id=AD-STEP1&amp;metadata_target_niche=US+B2B+Growth+%26+Outbound+Agencies+%28Order+%23AD-STEP1%29&amp;email=sean%40simpletiger.com&amp;fullName=SimpleTiger&amp;redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Starter 25 Verified Leads" data-checkout-price="$15" data-checkout-summary="Unlock all 25 verified US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice" target="_blank" rel="noopener noreferrer">
+          <a class="btn-white magnetic inline-flex w-full items-center justify-center gap-2 px-4 py-3 text-xs font-semibold" href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e?quantity=1&amp;metadata_order_id=AD-STEP1&amp;metadata_reference_id=AD-STEP1&amp;metadata_target_niche=US+B2B+Growth+%26+Outbound+Agencies+%28Order+%23AD-STEP1%29&amp;email=sean%40simpletiger.com&amp;fullName=SimpleTiger&amp;redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Starter 25 Verified Leads" data-checkout-price="$49" data-checkout-summary="Unlock all 25 verified US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice" target="_blank" rel="noopener noreferrer">
             <span class="shimmer"></span>
             <i data-lucide="credit-card" class="relative z-[2] h-3.5 w-3.5"></i>
-            <span class="relative z-[2]">Unlock Best Value &mdash; $15</span>
+            <span class="relative z-[2]">Unlock Best Value &mdash; $49</span>
           </a>
-          <a class="btn-ghost magnetic inline-flex w-full items-center justify-center gap-2 px-4 py-2 text-xs font-medium" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" data-wise-transfer="Starter 25 Verified Leads" data-wise-amount="$15" data-wise-summary="Unlock all 25 verified US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice" data-wise-skip="true">
-            <span>Wise Zero-Fee ($15)</span>
+          <a class="btn-ghost magnetic inline-flex w-full items-center justify-center gap-2 px-4 py-2 text-xs font-medium" href="https://wise.com/pay/me/mukeshkumars150" target="_blank" rel="noopener noreferrer" data-wise-transfer="Starter 25 Verified Leads" data-wise-amount="$49" data-wise-summary="Unlock all 25 verified US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice" data-wise-skip="true">
+            <span>Wise Zero-Fee ($49)</span>
           </a>
         </div>
       </div>
@@ -661,10 +660,10 @@
   <!-- Sticky Mobile Bottom Conversion Bar -->
   <div class="sticky-mobile-bar md:hidden fixed inset-x-0 bottom-0 z-50 flex items-center justify-between gap-3 border-t border-white/10 bg-black/90 px-4 py-2.5 backdrop-blur-xl">
     <div class="text-xs text-zinc-400">
-      <strong class="block mono text-white">$15 &middot; Order #AD-STEP1</strong>
+      <strong class="block mono text-white">$49 &middot; Order #AD-STEP1</strong>
       <span>Expires in <span id="countdownMobile" class="mono text-zinc-300">24:00:00</span></span>
     </div>
-    <a class="btn-white inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold whitespace-nowrap" href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e?quantity=1&amp;metadata_order_id=AD-STEP1&amp;metadata_reference_id=AD-STEP1&amp;metadata_target_niche=US+B2B+Growth+%26+Outbound+Agencies+%28Order+%23AD-STEP1%29&amp;email=sean%40simpletiger.com&amp;fullName=SimpleTiger&amp;redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Starter 25 Verified Leads" data-checkout-price="$15" data-checkout-summary="Unlock all 25 verified US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice" target="_blank" rel="noopener noreferrer">
+    <a class="btn-white inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold whitespace-nowrap" href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e?quantity=1&amp;metadata_order_id=AD-STEP1&amp;metadata_reference_id=AD-STEP1&amp;metadata_target_niche=US+B2B+Growth+%26+Outbound+Agencies+%28Order+%23AD-STEP1%29&amp;email=sean%40simpletiger.com&amp;fullName=SimpleTiger&amp;redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Starter 25 Verified Leads" data-checkout-price="$49" data-checkout-summary="Unlock all 25 verified US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice" target="_blank" rel="noopener noreferrer">
       <span class="shimmer"></span>
       <span class="relative z-[2]">Pay via Card / Apple Pay</span>
       <i data-lucide="arrow-up-right" class="relative z-[2] h-3.5 w-3.5"></i>
@@ -672,9 +671,9 @@
   </div>
 
   <!-- 2-Column Pure-Black Checkout Modal (Card / Wise) -->
-  <div id="checkout-modal" class="fixed inset-0 z-[120] hidden items-center justify-center bg-black/85 backdrop-blur-md p-4" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
+  <div id="checkout-modal" class="fixed inset-0 z-[120] hidden items-center justify-center bg-black/85 backdrop-blur-md p-2 sm:p-4" role="dialog" aria-modal="true" aria-labelledby="checkout-modal-title">
     <div class="beam-wrap w-full max-w-[780px] shadow-[0_36px_120px_rgba(0,0,0,0.96)]">
-      <div class="beam-inner max-h-[92vh] overflow-y-auto p-6 md:p-8 text-left">
+      <div class="beam-inner max-h-[88vh] overflow-y-auto p-5 md:p-7 text-left">
         <div class="flex items-start justify-between gap-4 pb-5 border-b border-white/[0.08]">
           <div>
             <div class="inline-flex items-center gap-2">
@@ -705,7 +704,7 @@
           <button id="tier-pill-starter" type="button" role="radio" aria-checked="true" data-plan-key="starter" class="group relative text-left rounded-xl border border-white/50 bg-white/[0.1] px-3 py-3 transition-all cursor-pointer">
             <span class="absolute -top-2.5 right-3 mono text-[9px] tracking-[0.12em] uppercase px-2 py-0.5 rounded-full bg-white text-black font-semibold">Most Popular &bull; Best Value</span>
             <div class="flex items-center justify-between gap-2">
-              <span class="text-[12.5px] font-semibold text-white">Starter Batch &mdash; $15</span>
+              <span class="text-[12.5px] font-semibold text-white">Starter Batch &mdash; $49</span>
             </div>
             <p class="text-[10.5px] text-zinc-300 mt-1 leading-snug">25 Verified Leads &bull; One-time</p>
           </button>
@@ -780,7 +779,7 @@
 
               <div class="mt-3 flex items-baseline justify-between gap-3">
                 <h4 id="checkout-plan-title" class="display-tight text-lg font-semibold text-white">Starter 25 Verified Leads</h4>
-                <span id="checkout-plan-price" class="display-tight text-2xl font-bold metallic-soft shrink-0">$15</span>
+                <span id="checkout-plan-price" class="display-tight text-2xl font-bold metallic-soft shrink-0">$49</span>
               </div>
               <p id="checkout-plan-summary" class="text-xs leading-relaxed text-zinc-400 mt-1.5">Unlock all 25 verified US B2B leads &middot; UTF-8 BOM CSV + Google Sheets + P0802 Invoice</p>
             </div>
@@ -1053,7 +1052,7 @@
         },
         starter: {
           tier: 'Starter 25 Verified Leads',
-          price: '$15',
+          price: '$49',
           summary: 'Unlock all 25 verified US B2B leads · UTF-8 BOM CSV + Google Sheets + Personalized_Icebreaker + P0802 Invoice',
           dodoUrl: defaultDodoUrl
         },
@@ -1548,7 +1547,7 @@
 
       function openCheckoutModal(opts) {
         var tierName = (opts && opts.tier) || 'Starter 25 Verified Leads';
-        var tierPrice = (opts && opts.price) || '$15';
+        var tierPrice = (opts && opts.price) || '$49';
         var tierSummary = (opts && opts.summary) || 'Unlock all 25 verified US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice';
         var dodoUrl = (opts && opts.dodoUrl) || tierDodoMap[tierName] || defaultDodoUrl;
         var initialMethod = (opts && opts.method) || defaultCheckoutMethod;
@@ -1657,7 +1656,7 @@
           var tierName = el.getAttribute('data-wise-transfer') || 'Starter 25 Verified Leads';
           openCheckoutModal({
             tier: tierName,
-            price: el.getAttribute('data-wise-amount') || '$15',
+            price: el.getAttribute('data-wise-amount') || '$49',
             summary: el.getAttribute('data-wise-summary') || 'Unlock all 25 verified US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice',
             dodoUrl: tierDodoMap[tierName] || defaultDodoUrl,
             method: 'wise'
@@ -1940,6 +1939,7 @@
 
       var exitBarEl = document.getElementById('exit-intent-rescue-bar');
       var exitDismissBtn = document.getElementById('exit-rescue-dismiss');
+      var stickyMobileBarEl = document.querySelector('.sticky-mobile-bar');
       var exitShownKey = 'ad_exit_rescue_shown_' + orderId;
       function triggerExitRescueBar() {
         if (!exitBarEl) return;
@@ -1950,11 +1950,13 @@
         if (checkoutModal && !checkoutModal.classList.contains('hidden')) return;
         if (resendModal && !resendModal.classList.contains('hidden')) return;
         try { if (window.sessionStorage) sessionStorage.setItem(exitShownKey, '1'); } catch (err) {}
+        if (stickyMobileBarEl) stickyMobileBarEl.classList.add('hidden');
         exitBarEl.classList.remove('hidden');
       }
       if (exitDismissBtn) {
         exitDismissBtn.addEventListener('click', function () {
           if (exitBarEl) exitBarEl.classList.add('hidden');
+          if (stickyMobileBarEl) stickyMobileBarEl.classList.remove('hidden');
         });
       }
       document.addEventListener('mouseleave', function (e) {
