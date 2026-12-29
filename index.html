@@ -332,9 +332,15 @@
 
       <!-- ── LEFT · PITCH ── -->
       <div class="text-left">
-        <div class="hero-fade inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-white/10 bg-white/[0.04] backdrop-blur-md">
-          <span class="live-dot"></span>
-          <span class="badge-mono text-zinc-300">100% Public US B2B Data &bull; CAN-SPAM Compliant</span>
+        <div class="hero-fade flex flex-wrap items-center gap-2">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-white/10 bg-white/[0.04] backdrop-blur-md">
+            <span class="live-dot"></span>
+            <span class="badge-mono text-zinc-300">100% Public US B2B Data &bull; CAN-SPAM Compliant</span>
+          </div>
+          <div id="factory-pulse-badge" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-emerald-400/30 bg-emerald-500/10 backdrop-blur-md">
+            <span class="live-dot"></span>
+            <span class="mono text-[10.5px] text-emerald-200">5 Extraction Engines Active &bull; Last SMTP Verification: &lt;15m ago</span>
+          </div>
         </div>
 
         <h1 id="hero-headline" class="display-tight metallic font-bold leading-[0.98] mt-6 text-[40px] sm:text-[52px] lg:text-[60px] xl:text-[66px]">
@@ -802,7 +808,29 @@
     </div>
 
     <!-- INSTANT 5-LEAD LIVE FINDER BAR -->
-    <div class="relative z-30 mt-12 mb-3 rounded-2xl border border-white/[0.09] bg-[#070708]/85 backdrop-blur-xl p-3.5 md:p-4">
+    <div id="pipeline-leak-meter" class="mt-10 mb-4 rounded-2xl border border-amber-400/30 bg-amber-950/20 px-5 py-4 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+      <div class="text-[13px] leading-relaxed text-amber-100">
+        &#128184; <strong class="text-white">Estimated Pipeline Leak:</strong> Ignoring active switch-ready buyers costs the average US agency <strong id="leak-amount-label" class="text-amber-300">~$4,800/mo</strong> in missed retainers &mdash; test 3 live deals below for <strong class="text-white">$0</strong>.
+      </div>
+      <div class="flex shrink-0 flex-wrap items-center gap-1.5" role="group" aria-label="Agency retainer benchmark">
+        <button type="button" data-leak-retainers="1" data-leak-value="~$4,800/mo" class="mono text-[10.5px] px-2.5 py-1 rounded-full bg-white text-black font-semibold cursor-pointer">1 Client (~$4.8k)</button>
+        <button type="button" data-leak-retainers="2" data-leak-value="~$9,600/mo" class="mono text-[10.5px] px-2.5 py-1 rounded-full border border-white/20 text-zinc-300 hover:text-white cursor-pointer">2 Clients (~$9.6k)</button>
+        <button type="button" data-leak-retainers="3" data-leak-value="~$14,400/mo" class="mono text-[10.5px] px-2.5 py-1 rounded-full border border-white/20 text-zinc-300 hover:text-white cursor-pointer">3+ (~$14.4k)</button>
+      </div>
+    </div>
+
+    <div id="micro-yes-bar" class="mb-4 rounded-2xl border border-emerald-400/30 bg-emerald-950/20 px-5 py-3.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-2.5 text-xs">
+        <span class="mono text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-full bg-white/10 text-zinc-200">Step 1 · Try $0 Action</span>
+        <span class="text-zinc-300">Click once to test live sample speed before unlocking:</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <button id="micro-yes-btn" type="button" class="btn-white px-4 py-2 text-xs font-semibold cursor-pointer">&#9889; Test Free 1-Click Gmail Draft</button>
+        <span id="micro-yes-confirm" class="hidden inline-flex items-center gap-1.5 rounded-full border border-emerald-400/50 bg-emerald-500/20 px-3 py-1.5 mono text-[11px] font-semibold text-emerald-200">&#10003; Step 1 Complete &mdash; 22 More Verified Deals Ready Below <a href="#pricing" class="underline text-white ml-1">Unlock &rarr;</a></span>
+      </div>
+    </div>
+
+    <div class="relative z-30 mb-3 rounded-2xl border border-white/[0.09] bg-[#070708]/85 backdrop-blur-xl p-3.5 md:p-4">
       <form id="live-finder-form" class="grid grid-cols-1 md:grid-cols-[1.15fr_1.05fr_auto] gap-3 items-center">
         <div id="finder-niche-combobox" class="ads-combo relative">
           <div data-combo-trigger="true" class="relative flex items-center rounded-xl border border-white/10 bg-black/75 px-3.5 py-2.5 focus-within:border-white/40 transition-colors">
@@ -956,6 +984,118 @@
 </section>
 
 <div class="laser-divider" aria-hidden="true"><div class="beam"></div></div>
+
+<!-- ══════════ GUIDED SPOTLIGHT · ZERO-CLUTTER COMMAND TABS ══════════ -->
+<section id="guided-spotlight" class="relative bg-black border-t border-white/[0.07] py-16 md:py-20">
+  <div class="max-w-[1200px] mx-auto px-5 md:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+      <div>
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-white/[0.04]">
+          <span class="live-dot"></span>
+          <span class="badge-mono text-zinc-300">Guided Spotlight Command Drawer</span>
+        </div>
+        <h2 class="display-tight metallic font-bold text-[28px] md:text-[40px] mt-3 leading-tight">Everything organized. Zero clutter.</h2>
+      </div>
+      <div class="flex flex-wrap gap-2" role="tablist" aria-label="Spotlight Capabilities">
+        <button type="button" role="tab" aria-selected="true" data-spotlight-tab="engines" class="mono text-[11px] px-4 py-2 rounded-full bg-white text-black font-semibold cursor-pointer">5 Apify Engines</button>
+        <button type="button" role="tab" aria-selected="false" data-spotlight-tab="packs" class="mono text-[11px] px-4 py-2 rounded-full border border-white/15 bg-white/[0.03] text-zinc-300 hover:text-white cursor-pointer">Ready-Made Packs</button>
+        <button type="button" role="tab" aria-selected="false" data-spotlight-tab="tools" class="mono text-[11px] px-4 py-2 rounded-full border border-white/15 bg-white/[0.03] text-zinc-300 hover:text-white cursor-pointer">3 Free Micro-Tools</button>
+        <button type="button" role="tab" aria-selected="false" data-spotlight-tab="compliance" class="mono text-[11px] px-4 py-2 rounded-full border border-white/15 bg-white/[0.03] text-zinc-300 hover:text-white cursor-pointer">Compliance &amp; Proofs</button>
+      </div>
+    </div>
+
+    <div class="rounded-[20px] border border-white/[0.1] bg-[#070708] p-6 md:p-8">
+      <div id="spotlight-panel-engines" data-spotlight-panel="engines" class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <a href="https://apify.com/abhinav1/ashbyhq-jobs-extractor" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-white/10 bg-white/[0.02] hover:border-white/30 p-4 transition-colors">
+          <div class="mono text-[10px] text-emerald-300">01 &bull; HIRING SIGNALS</div>
+          <div class="text-sm font-semibold text-white mt-1">AshbyHQ Jobs &amp; Hiring Extractor</div>
+          <p class="text-xs text-zinc-400 mt-1.5">Targets companies actively expanding US SDR/AE/Growth teams.</p>
+        </a>
+        <a href="https://apify.com/abhinav1/shopify-store-product-price-extractor" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-white/10 bg-white/[0.02] hover:border-white/30 p-4 transition-colors">
+          <div class="mono text-[10px] text-emerald-300">02 &bull; DTC E-COMMERCE</div>
+          <div class="text-sm font-semibold text-white mt-1">Shopify Product &amp; Price Extractor</div>
+          <p class="text-xs text-zinc-400 mt-1.5">Live US Shopify catalog pricing, SKU counts &amp; store contacts.</p>
+        </a>
+        <a href="https://apify.com/abhinav1/business-website-lead-extractor" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-white/10 bg-white/[0.02] hover:border-white/30 p-4 transition-colors">
+          <div class="mono text-[10px] text-emerald-300">03 &bull; FOUNDER SNIPER</div>
+          <div class="text-sm font-semibold text-white mt-1">Business Website Contact Extractor</div>
+          <p class="text-xs text-zinc-400 mt-1.5">Inspects /about &amp; /team for verified personal work emails.</p>
+        </a>
+        <a href="https://apify.com/abhinav1/substack-leads-extractor" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-white/10 bg-white/[0.02] hover:border-white/30 p-4 transition-colors">
+          <div class="mono text-[10px] text-emerald-300">04 &bull; CREATOR SPONSORS</div>
+          <div class="text-sm font-semibold text-white mt-1">Substack Creators &amp; Sponsors</div>
+          <p class="text-xs text-zinc-400 mt-1.5">Newsletter publishers accepting B2B sponsorship deals.</p>
+        </a>
+        <a href="https://apify.com/abhinav1/local-business-osm-lead-finder" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-white/10 bg-white/[0.02] hover:border-white/30 p-4 transition-colors">
+          <div class="mono text-[10px] text-emerald-300">05 &bull; LOCAL US B2B</div>
+          <div class="text-sm font-semibold text-white mt-1">OpenStreetMap Local Lead Finder</div>
+          <p class="text-xs text-zinc-400 mt-1.5">State-by-state verified clinics, legal, HVAC &amp; SMB desks.</p>
+        </a>
+        <a href="#pipeline" class="rounded-xl border border-white/15 bg-white/[0.04] hover:border-white/40 p-4 transition-colors flex flex-col justify-between">
+          <div class="mono text-[10px] text-zinc-400">ARCHITECTURE</div>
+          <div class="text-sm font-semibold text-white mt-1">Inspect Live Extraction Pipeline &rarr;</div>
+          <p class="text-xs text-zinc-400 mt-1.5">5 Extraction Engines Active &bull; Last SMTP Verification: &lt;15m ago</p>
+        </a>
+      </div>
+
+      <div id="spotlight-panel-packs" data-spotlight-panel="packs" class="hidden grid md:grid-cols-3 gap-4">
+        <a href="./packs/index.html" class="rounded-xl border border-emerald-400/35 bg-emerald-500/[0.06] hover:border-emerald-400/60 p-5 transition-colors">
+          <div class="mono text-[10px] text-emerald-300">NEW &bull; 48H UNCLAIMED STOREFRONT</div>
+          <div class="text-base font-semibold text-white mt-1">Public Ready-Made Packs (/packs/)</div>
+          <p class="text-xs text-zinc-300 mt-1.5">Test 3 free 1-Click Gmail deals inside any unclaimed niche pack, unlock 7 deals for $19 or full packs for $49.</p>
+        </a>
+        <a href="./us-leads/index.html" class="rounded-xl border border-white/10 bg-white/[0.02] hover:border-white/30 p-5 transition-colors">
+          <div class="mono text-[10px] text-zinc-400">50 US NICHES</div>
+          <div class="text-base font-semibold text-white mt-1">50 US Niche Lead Directories</div>
+          <p class="text-xs text-zinc-400 mt-1.5">Dedicated SEO sample pages across SaaS, Shopify DTC, Recruiting &amp; Agencies.</p>
+        </a>
+        <a href="./us-directory/index.html" class="rounded-xl border border-white/10 bg-white/[0.02] hover:border-white/30 p-5 transition-colors">
+          <div class="mono text-[10px] text-zinc-400">200 PAGES</div>
+          <div class="text-base font-semibold text-white mt-1">50 States &times; Niches Matrix</div>
+          <p class="text-xs text-zinc-400 mt-1.5">Granular state-targeted US public business directories.</p>
+        </a>
+      </div>
+
+      <div id="spotlight-panel-tools" data-spotlight-panel="tools" class="hidden grid md:grid-cols-3 gap-4">
+        <a href="./tools/b2b-roi-calculator.html" class="rounded-xl border border-white/10 bg-white/[0.02] hover:border-white/30 p-5 transition-colors">
+          <div class="mono text-[10px] text-zinc-400">FREE TOOL 01</div>
+          <div class="text-base font-semibold text-white mt-1">Cold Email ROI Calculator</div>
+          <p class="text-xs text-zinc-400 mt-1.5">Model reply-rate math, CAC &amp; agency retainer upside in seconds.</p>
+        </a>
+        <a href="./tools/csv-lead-cleaner.html" class="rounded-xl border border-white/10 bg-white/[0.02] hover:border-white/30 p-5 transition-colors">
+          <div class="mono text-[10px] text-zinc-400">FREE TOOL 02</div>
+          <div class="text-base font-semibold text-white mt-1">Browser CSV Lead Cleaner</div>
+          <p class="text-xs text-zinc-400 mt-1.5">Deduplicate domains &amp; strip risky role emails 100% client-side.</p>
+        </a>
+        <a href="./tools/can-spam-checker.html" class="rounded-xl border border-white/10 bg-white/[0.02] hover:border-white/30 p-5 transition-colors">
+          <div class="mono text-[10px] text-zinc-400">FREE TOOL 03</div>
+          <div class="text-base font-semibold text-white mt-1">Spam &amp; CAN-SPAM Grader</div>
+          <p class="text-xs text-zinc-400 mt-1.5">Pre-audit cold copy before hitting Send to protect domain health.</p>
+        </a>
+      </div>
+
+      <div id="spotlight-panel-compliance" data-spotlight-panel="compliance" class="hidden grid md:grid-cols-3 gap-4">
+        <div class="rounded-xl border border-white/10 bg-white/[0.02] p-5">
+          <div class="mono text-[10px] text-emerald-300">2X GUARANTEE</div>
+          <div class="text-base font-semibold text-white mt-1">2x Free Bounce-Replacement</div>
+          <p class="text-xs text-zinc-400 mt-1.5">Any verified hard bounce receives 2 fresh MX-checked replacements automatically.</p>
+        </div>
+        <div class="rounded-xl border border-white/10 bg-white/[0.02] p-5">
+          <div class="mono text-[10px] text-zinc-400">EXPORT INVOICE P0802</div>
+          <div class="text-base font-semibold text-white mt-1">Paid Commercial Invoices &amp; Legal</div>
+          <p class="text-xs text-zinc-400 mt-1.5">Every pack ships with RBI Code P0802 receipts, <a href="./terms.html" class="underline text-white">Terms</a>, <a href="./privacy.html" class="underline text-white">Privacy</a> &amp; <a href="./refunds.html" class="underline text-white">Refunds</a>.</p>
+        </div>
+        <div class="rounded-xl border border-white/10 bg-white/[0.02] p-5 flex flex-col justify-between gap-3">
+          <div>
+            <div class="mono text-[10px] text-zinc-400">SELF-SERVE RESCUE</div>
+            <div class="text-base font-semibold text-white mt-1">Order Lookup / Re-Send VIP Room</div>
+          </div>
+          <button type="button" data-open-resend="true" class="btn-ghost px-4 py-2 text-xs font-medium cursor-pointer text-left">Open Instant Re-Send Modal &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ══════════ 3 · 3D STICKY CARD-STACKING DECK ══════════ -->
 <section id="architecture" class="relative bg-black overflow-x-clip">
@@ -1171,102 +1311,116 @@
       </div>
     </div>
 
-    <div class="grid md:grid-cols-3 gap-4 mt-8 items-stretch">
-      <!-- TIER 1: $49 / 1,050 LEADS -->
-      <article class="skew-target glass rounded-2xl p-7 flex flex-col">
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mt-8 items-stretch">
+      <!-- TIER 1 ($499/mo PRICE ANCHOR): VIP DAILY AGENCY SYNC -->
+      <article class="skew-target glass rounded-2xl border border-amber-400/35 bg-amber-500/[0.03] p-6 flex flex-col">
         <div class="flex items-center justify-between">
-          <span class="w-10 h-10 rounded-xl bg-white/[0.06] border border-white/10 flex items-center justify-center"><i data-lucide="zap" class="w-4 h-4 text-white"></i></span>
-          <span class="mono text-[10px] tracking-[0.14em] uppercase text-zinc-500">One-time</span>
+          <span class="w-9 h-9 rounded-xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center"><i data-lucide="crown" class="w-4 h-4 text-amber-300"></i></span>
+          <span class="mono text-[10px] tracking-[0.14em] uppercase text-amber-300 font-semibold">VIP Anchor &bull; Scale</span>
         </div>
-        <h3 class="display-tight text-[20px] font-semibold mt-5">Starter Verified B2B Lead Pack</h3>
-        <p class="text-[13px] text-[#A1A1AA] mt-1.5 leading-relaxed">1,050 verified public US B2B leads (1,000 + 50 bonus rows).</p>
-        <div class="mt-6 flex items-end gap-1.5">
-          <span class="display-tight text-[44px] font-bold leading-none metallic-soft">$49</span>
-          <span class="mono text-[11px] text-zinc-500 pb-1.5">/ 1,050 leads</span>
+        <h3 class="display-tight text-[19px] font-semibold mt-4 text-amber-100">VIP Daily Agency Sync</h3>
+        <p class="text-[12.5px] text-[#A1A1AA] mt-1.5 leading-relaxed">Daily real-time verified US B2B + Live Pain + 1-Click Drafts synced straight into your CRM.</p>
+        <div class="mt-5 flex items-end gap-1.5">
+          <span class="display-tight text-[40px] font-bold leading-none text-amber-200">$499</span>
+          <span class="mono text-[11px] text-zinc-400 pb-1.5">/ mo</span>
         </div>
-        <ul class="mt-6 space-y-3 text-[13px] text-zinc-400 flex-1">
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>1,050 Verified Leads / Batch</li>
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>Live DNS MX Verification</li>
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>UTF-8 BOM CSV + Google Sheets + P0802 Invoice</li>
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>2x Free Bounce-Replacement Guarantee</li>
+        <ul class="mt-5 space-y-2.5 text-[12.5px] text-zinc-300 flex-1">
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-300 shrink-0 mt-0.5"></i>Daily Verified US Pipeline (8,000+/mo)</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-300 shrink-0 mt-0.5"></i>Live Reddit + Ashby Hiring Signals</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-amber-300 shrink-0 mt-0.5"></i>White-Label Partner Priority &amp; P0802</li>
         </ul>
-        <div class="mt-7 flex flex-col gap-2">
-          <a id="plan-instant" href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e?quantity=1&metadata_order_id=PORTAL-STARTER&redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Starter Verified B2B Lead Pack" data-checkout-price="$49" data-checkout-summary="1,050 MX-verified public US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice" target="_blank" rel="noopener noreferrer" class="btn-white magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-3 text-[13px] font-semibold">
-            <span class="shimmer"></span>
-            <i data-lucide="credit-card" class="w-4 h-4 relative z-[2]"></i>
-            <span class="relative z-[2]">Pay via Credit Card / Apple Pay — Instant</span>
+        <div class="mt-6 flex flex-col gap-2">
+          <a id="plan-vip-daily" href="https://checkout.dodopayments.com/buy/pdt_0Nv8W3YGApgz2CyCIYTGf?quantity=1&metadata_order_id=PORTAL-VIP499&redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-plan-key="vip_daily_499" data-checkout-tier="VIP Daily Agency Sync" data-checkout-price="$499/mo" data-checkout-summary="Daily real-time verified US B2B + Live Pain + 1-Click Drafts synced to your agency CRM · White-label priority" target="_blank" rel="noopener noreferrer" class="btn-ghost w-full inline-flex items-center justify-center gap-2 px-4 py-3 text-[12.5px] font-semibold border-amber-400/40 text-amber-100 hover:bg-amber-500/15">
+            <span>Select VIP Daily &mdash; $499/mo</span>
           </a>
-          <button type="button" data-wise-transfer="Starter Verified B2B Lead Pack" data-wise-amount="$49" data-wise-desc="1,050 Verified Public US B2B Leads (One-Time)" class="btn-ghost magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 text-[12px] font-medium cursor-pointer">
-            <span>Pay via Wise Transfer — Zero Card Fee</span>
-          </button>
+          <button type="button" data-wise-transfer="VIP Daily Agency Sync" data-wise-amount="$499/mo" data-wise-desc="Daily Verified US Agency Sync (Monthly)" class="mono text-[11px] text-zinc-400 hover:text-white underline decoration-white/25 underline-offset-4 cursor-pointer text-center">Wise Transfer ($499/mo)</button>
         </div>
       </article>
 
-      <!-- TIER 2: $149 ONE-TIME / GROWTH CUSTOM SCRAPE -->
-      <article class="skew-target glass pricing-pop rounded-2xl p-7 flex flex-col relative md:-my-3 md:py-10">
-        <span class="absolute -top-3 left-1/2 -translate-x-1/2 mono text-[10px] tracking-[0.14em] uppercase bg-white text-black font-semibold px-3 py-1 rounded-full">Most Popular</span>
+      <!-- TIER 2: $199/MO AUTOPILOT -->
+      <article class="skew-target glass rounded-2xl p-6 flex flex-col">
         <div class="flex items-center justify-between">
-          <span class="w-10 h-10 rounded-xl bg-white text-black flex items-center justify-center"><i data-lucide="layers" class="w-4 h-4"></i></span>
-          <span class="mono text-[10px] tracking-[0.14em] uppercase text-zinc-500">One-time</span>
-        </div>
-        <h3 class="display-tight text-[20px] font-semibold mt-5">Growth Custom Scrape &amp; Verified Pack</h3>
-        <p class="text-[13px] text-[#A1A1AA] mt-1.5 leading-relaxed">Custom-scraped 3,000-lead US B2B niche batch with CEO/Founder sniper.</p>
-        <div class="mt-6 flex items-end gap-1.5">
-          <span class="display-tight text-[44px] font-bold leading-none metallic-soft">$149</span>
-          <span class="mono text-[11px] text-zinc-500 pb-1.5">/ 3,000 leads</span>
-        </div>
-        <ul class="mt-6 space-y-3 text-[13px] text-zinc-300 flex-1">
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>Custom 3,000 Verified US Leads</li>
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>Custom niche, role &amp; state filters</li>
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>AI Personalized_Icebreaker lines per row</li>
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>Live DNS MX Verification (&lt;24h fresh)</li>
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>2x Free Bounce-Replacement Guarantee</li>
-        </ul>
-        <div class="mt-7 flex flex-col gap-2">
-          <a id="plan-growth" href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAwiAs9i5m7o8AKDp?quantity=1&metadata_order_id=PORTAL-GROWTH&redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Growth Custom Scrape & Verified Pack" data-checkout-price="$149" data-checkout-summary="Custom-scraped 3,000-lead US B2B niche batch · CEO/Founder enrichment + P0802 Invoice" target="_blank" rel="noopener noreferrer" class="btn-white magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-3.5 text-[13px] font-semibold tracking-tight">
-            <span class="shimmer"></span>
-            <i data-lucide="credit-card" class="w-4 h-4 relative z-[2]"></i>
-            <span class="relative z-[2]">Pay via Credit Card / Apple Pay — Instant</span>
-          </a>
-          <button type="button" data-wise-transfer="Growth Custom Scrape & Verified Pack" data-wise-amount="$149" data-wise-desc="Custom 3,000 Verified US B2B Leads (One-Time)" class="btn-ghost magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 text-[12px] font-medium cursor-pointer">
-            <span>Pay via Wise Transfer — Zero Card Fee</span>
-          </button>
-        </div>
-      </article>
-
-      <!-- TIER 3: $199/MO / AUTOPILOT WEEKLY FRESH LEADS -->
-      <article class="skew-target glass rounded-2xl p-7 flex flex-col">
-        <div class="flex items-center justify-between">
-          <span class="w-10 h-10 rounded-xl bg-white/[0.06] border border-white/10 flex items-center justify-center"><i data-lucide="refresh-cw" class="w-4 h-4 text-white"></i></span>
+          <span class="w-9 h-9 rounded-xl bg-white/[0.06] border border-white/10 flex items-center justify-center"><i data-lucide="refresh-cw" class="w-4 h-4 text-white"></i></span>
           <span class="mono text-[10px] tracking-[0.14em] uppercase text-zinc-500">Monthly</span>
         </div>
-        <h3 class="display-tight text-[20px] font-semibold mt-5">Autopilot Weekly Fresh Leads</h3>
-        <p class="text-[13px] text-[#A1A1AA] mt-1.5 leading-relaxed">Weekly 1,000 fresh non-duplicate leads delivered automatically every Monday.</p>
-        <div class="mt-6 flex items-end gap-1.5">
-          <span class="display-tight text-[44px] font-bold leading-none metallic-soft">$199</span>
+        <h3 class="display-tight text-[19px] font-semibold mt-4">Autopilot Weekly Fresh Leads</h3>
+        <p class="text-[12.5px] text-[#A1A1AA] mt-1.5 leading-relaxed">Weekly 1,000 fresh non-duplicate leads delivered automatically every Monday.</p>
+        <div class="mt-5 flex items-end gap-1.5">
+          <span class="display-tight text-[40px] font-bold leading-none metallic-soft">$199</span>
           <span class="mono text-[11px] text-zinc-500 pb-1.5">/ mo</span>
         </div>
-        <ul class="mt-6 space-y-3 text-[13px] text-zinc-400 flex-1">
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>Weekly 1,000 Fresh Leads (4,000/mo)</li>
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>All 5 live Apify Store pipelines</li>
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>SHA-256 hash-rotated zero overlap</li>
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>Paid P0802 Commercial Invoices</li>
-          <li class="flex gap-2.5"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>2x Free Bounce-Replacement Guarantee</li>
+        <ul class="mt-5 space-y-2.5 text-[12.5px] text-zinc-400 flex-1">
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>Weekly 1,000 Fresh Leads (4,000/mo)</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>SHA-256 hash-rotated zero overlap</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>2x Free Bounce-Replacement Guarantee</li>
         </ul>
-        <div class="mt-7 flex flex-col gap-2">
-          <a id="plan-autopilot" href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAz0Cz8nr1krETJwr?quantity=1&metadata_order_id=PORTAL-AUTOPILOT&redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Autopilot Weekly Fresh Leads" data-checkout-price="$199/mo" data-checkout-summary="Weekly 1,000 fresh non-duplicate US B2B leads every Monday · SHA-256 zero overlap + P0802 Invoice" target="_blank" rel="noopener noreferrer" class="btn-white magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-3 text-[13px] font-semibold">
+        <div class="mt-6 flex flex-col gap-2">
+          <a id="plan-autopilot" href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAz0Cz8nr1krETJwr?quantity=1&metadata_order_id=PORTAL-AUTOPILOT&redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Autopilot Weekly Fresh Leads" data-checkout-price="$199/mo" data-checkout-summary="Weekly 1,000 fresh non-duplicate US B2B leads every Monday · SHA-256 zero overlap + P0802 Invoice" target="_blank" rel="noopener noreferrer" class="btn-white magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-3 text-[12.5px] font-semibold">
             <span class="shimmer"></span>
-            <i data-lucide="credit-card" class="w-4 h-4 relative z-[2]"></i>
-            <span class="relative z-[2]">Pay via Credit Card / Apple Pay — Instant</span>
+            <i data-lucide="credit-card" class="w-3.5 h-3.5 relative z-[2]"></i>
+            <span class="relative z-[2]">Card / Apple Pay &mdash; $199/mo</span>
           </a>
-          <button type="button" data-wise-transfer="Autopilot Weekly Fresh Leads" data-wise-amount="$199/mo" data-wise-desc="Weekly 1,000 Fresh Non-Duplicate US B2B Leads" class="btn-ghost magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 text-[12px] font-medium cursor-pointer">
-            <span>Pay via Wise Transfer — Zero Card Fee</span>
-          </button>
+          <button type="button" data-wise-transfer="Autopilot Weekly Fresh Leads" data-wise-amount="$199/mo" data-wise-desc="Weekly 1,000 Fresh Non-Duplicate US B2B Leads" class="btn-ghost magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-2 text-[11.5px] font-medium cursor-pointer">Wise Zero-Fee</button>
+        </div>
+      </article>
+
+      <!-- TIER 3: $149 GROWTH CUSTOM -->
+      <article class="skew-target glass rounded-2xl p-6 flex flex-col">
+        <div class="flex items-center justify-between">
+          <span class="w-9 h-9 rounded-xl bg-white/[0.06] border border-white/10 flex items-center justify-center"><i data-lucide="layers" class="w-4 h-4 text-white"></i></span>
+          <span class="mono text-[10px] tracking-[0.14em] uppercase text-zinc-500">One-time</span>
+        </div>
+        <h3 class="display-tight text-[19px] font-semibold mt-4">Growth Custom Scrape Pack</h3>
+        <p class="text-[12.5px] text-[#A1A1AA] mt-1.5 leading-relaxed">Custom-scraped 3,000-lead US B2B niche batch with CEO/Founder sniper.</p>
+        <div class="mt-5 flex items-end gap-1.5">
+          <span class="display-tight text-[40px] font-bold leading-none metallic-soft">$149</span>
+          <span class="mono text-[11px] text-zinc-500 pb-1.5">/ 3,000 leads</span>
+        </div>
+        <ul class="mt-5 space-y-2.5 text-[12.5px] text-zinc-300 flex-1">
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>Custom niche, role &amp; state filters</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>AI Personalized_Icebreaker per row</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-white shrink-0 mt-0.5"></i>Live DNS MX (&lt;24h fresh) + 2x Replace</li>
+        </ul>
+        <div class="mt-6 flex flex-col gap-2">
+          <a id="plan-growth" href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAwiAs9i5m7o8AKDp?quantity=1&metadata_order_id=PORTAL-GROWTH&redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Growth Custom Scrape & Verified Pack" data-checkout-price="$149" data-checkout-summary="Custom-scraped 3,000-lead US B2B niche batch · CEO/Founder enrichment + P0802 Invoice" target="_blank" rel="noopener noreferrer" class="btn-white magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-3 text-[12.5px] font-semibold">
+            <span class="shimmer"></span>
+            <i data-lucide="credit-card" class="w-3.5 h-3.5 relative z-[2]"></i>
+            <span class="relative z-[2]">Card / Apple Pay &mdash; $149</span>
+          </a>
+          <button type="button" data-wise-transfer="Growth Custom Scrape & Verified Pack" data-wise-amount="$149" data-wise-desc="Custom 3,000 Verified US B2B Leads (One-Time)" class="btn-ghost magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-2 text-[11.5px] font-medium cursor-pointer">Wise Zero-Fee</button>
+        </div>
+      </article>
+
+      <!-- TIER 4 ($49 BEST VALUE ANCHORED AGAINST $499): STARTER PACK -->
+      <article class="skew-target glass pricing-pop rounded-2xl border border-white/40 p-6 flex flex-col relative md:-my-2 md:py-8">
+        <span class="absolute -top-3 left-1/2 -translate-x-1/2 mono text-[10px] tracking-[0.14em] uppercase bg-white text-black font-semibold px-3 py-1 rounded-full whitespace-nowrap">Best Value &bull; Most Popular</span>
+        <div class="flex items-center justify-between">
+          <span class="w-9 h-9 rounded-xl bg-white text-black flex items-center justify-center"><i data-lucide="zap" class="w-4 h-4"></i></span>
+          <span class="mono text-[10px] tracking-[0.14em] uppercase text-emerald-300 font-semibold">90% vs $499</span>
+        </div>
+        <h3 class="display-tight text-[19px] font-semibold mt-4 text-white">Starter Verified B2B Lead Pack</h3>
+        <p class="text-[12.5px] text-zinc-300 mt-1.5 leading-relaxed">Full 25 Ready Deals + 1,050 verified US B2B leads &amp; 1-Click Gmail drafts.</p>
+        <div class="mt-5 flex items-end gap-2">
+          <span class="display-tight text-[42px] font-bold leading-none text-white">$49</span>
+          <span class="mono text-[11px] text-zinc-400 pb-1.5">one-time</span>
+        </div>
+        <ul class="mt-5 space-y-2.5 text-[12.5px] text-zinc-200 flex-1">
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-300 shrink-0 mt-0.5"></i>Full 25 Ready Deals + 1,050 Verified Leads</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-300 shrink-0 mt-0.5"></i>UTF-8 BOM CSV + Google Sheets + P0802</li>
+          <li class="flex gap-2"><i data-lucide="check" class="w-4 h-4 text-emerald-300 shrink-0 mt-0.5"></i>2x Free Bounce-Replacement Guarantee</li>
+        </ul>
+        <div class="mt-6 flex flex-col gap-2">
+          <a id="plan-instant" href="https://checkout.dodopayments.com/buy/pdt_0Nv4BAujpXffb1cNk3z4e?quantity=1&metadata_order_id=PORTAL-STARTER&redirect_url=https%3A%2F%2Fadsleads.vercel.app" data-checkout-trigger="true" data-checkout-tier="Starter Verified B2B Lead Pack" data-checkout-price="$49" data-checkout-summary="Full 25 Ready Deals + 1,050 MX-verified US B2B leads · UTF-8 BOM CSV + Google Sheets + P0802 Invoice" target="_blank" rel="noopener noreferrer" class="btn-white magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-3 text-[12.5px] font-semibold">
+            <span class="shimmer"></span>
+            <i data-lucide="credit-card" class="w-3.5 h-3.5 relative z-[2]"></i>
+            <span class="relative z-[2]">Unlock Best Value &mdash; $49</span>
+          </a>
+          <button type="button" data-wise-transfer="Starter Verified B2B Lead Pack" data-wise-amount="$49" data-wise-desc="1,050 Verified Public US B2B Leads (One-Time)" class="btn-ghost magnetic w-full inline-flex items-center justify-center gap-2 px-4 py-2 text-[11.5px] font-medium cursor-pointer">Wise Zero-Fee ($49)</button>
         </div>
       </article>
     </div>
 
-    <p class="text-center mono text-[11px] tracking-[0.1em] uppercase text-zinc-500 mt-10">Clear Pricing: $49 Starter &middot; $149 Growth Custom Scrape &middot; $199/mo Autopilot &middot; 2x Free Bounce-Replacement Guarantee</p>
+    <p class="text-center mono text-[11px] tracking-[0.1em] uppercase text-zinc-500 mt-10">Clear Pricing: $19 Fast Test &middot; $49 Starter (Best Value) &middot; $149 Custom &middot; $199/mo Autopilot &middot; $499/mo VIP Daily Anchor &middot; 2x Bounce Guarantee</p>
   </div>
 </section>
 
@@ -1387,35 +1541,43 @@
           <span class="mono text-[10px] tracking-[0.16em] uppercase text-zinc-500">Select Plan Tier</span>
           <span class="mono text-[10px] text-zinc-400">Switch anytime before checkout</span>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
-          <button id="tier-pill-fast-start" type="button" role="radio" aria-checked="false" data-plan-key="fast_start_19" class="group relative text-left rounded-xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.05] px-3.5 py-3 transition-all cursor-pointer">
-            <span class="absolute -top-2.5 right-3 mono text-[9px] tracking-[0.12em] uppercase px-2 py-0.5 rounded-full border border-emerald-400/50 bg-emerald-500/20 text-emerald-300 font-semibold">Instant Test</span>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2">
+          <button id="tier-pill-fast-start" type="button" role="radio" aria-checked="false" data-plan-key="fast_start_19" class="group relative text-left rounded-xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.05] px-3 py-3 transition-all cursor-pointer">
+            <span class="absolute -top-2.5 right-3 mono text-[9px] tracking-[0.12em] uppercase px-2 py-0.5 rounded-full border border-emerald-400/50 bg-emerald-500/20 text-emerald-300 font-semibold">Fast Test</span>
             <div class="flex items-center justify-between gap-2">
-              <span class="text-[13px] font-semibold text-zinc-200">Fast-Start &mdash; $19</span>
+              <span class="text-[12.5px] font-semibold text-zinc-200">Fast-Start &mdash; $19</span>
             </div>
-            <p class="text-[11px] text-zinc-400 mt-1 leading-snug">Top 7 Ready Deals &bull; Instant Test</p>
+            <p class="text-[10.5px] text-zinc-400 mt-1 leading-snug">Top 7 Ready Deals &bull; Instant Test</p>
           </button>
 
-          <button id="tier-pill-starter" type="button" role="radio" aria-checked="true" data-plan-key="starter" class="group relative text-left rounded-xl border border-white/50 bg-white/[0.1] px-3.5 py-3 transition-all cursor-pointer">
-            <span class="absolute -top-2.5 right-3 mono text-[9px] tracking-[0.12em] uppercase px-2 py-0.5 rounded-full bg-white text-black font-semibold">Most Popular</span>
+          <button id="tier-pill-starter" type="button" role="radio" aria-checked="true" data-plan-key="starter" class="group relative text-left rounded-xl border border-white/50 bg-white/[0.1] px-3 py-3 transition-all cursor-pointer">
+            <span class="absolute -top-2.5 right-3 mono text-[9px] tracking-[0.12em] uppercase px-2 py-0.5 rounded-full bg-white text-black font-semibold">Most Popular &bull; Best Value</span>
             <div class="flex items-center justify-between gap-2">
-              <span class="text-[13px] font-semibold text-white">Starter Batch &mdash; $49</span>
+              <span class="text-[12.5px] font-semibold text-white">Starter Batch &mdash; $49</span>
             </div>
-            <p class="text-[11px] text-zinc-300 mt-1 leading-snug">1,050 Verified Leads &bull; One-time</p>
+            <p class="text-[10.5px] text-zinc-300 mt-1 leading-snug">Full 25 Deals + Vault &bull; One-time</p>
           </button>
 
-          <button id="tier-pill-growth" type="button" role="radio" aria-checked="false" data-plan-key="growth" class="group relative text-left rounded-xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.05] px-3.5 py-3 transition-all cursor-pointer">
+          <button id="tier-pill-growth" type="button" role="radio" aria-checked="false" data-plan-key="growth" class="group relative text-left rounded-xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.05] px-3 py-3 transition-all cursor-pointer">
             <div class="flex items-center justify-between gap-2">
-              <span class="text-[13px] font-semibold text-zinc-200">Growth Custom &mdash; $149</span>
+              <span class="text-[12.5px] font-semibold text-zinc-200">Growth Custom &mdash; $149</span>
             </div>
-            <p class="text-[11px] text-zinc-400 mt-1 leading-snug">Custom 3,000-Lead Niche Pack</p>
+            <p class="text-[10.5px] text-zinc-400 mt-1 leading-snug">Custom 3,000-Lead Niche Pack</p>
           </button>
 
-          <button id="tier-pill-autopilot" type="button" role="radio" aria-checked="false" data-plan-key="autopilot" class="group relative text-left rounded-xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.05] px-3.5 py-3 transition-all cursor-pointer">
+          <button id="tier-pill-autopilot" type="button" role="radio" aria-checked="false" data-plan-key="autopilot" class="group relative text-left rounded-xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.05] px-3 py-3 transition-all cursor-pointer">
             <div class="flex items-center justify-between gap-2">
-              <span class="text-[13px] font-semibold text-zinc-200">Weekly Autopilot &mdash; $199/mo</span>
+              <span class="text-[12.5px] font-semibold text-zinc-200">Weekly Autopilot &mdash; $199/mo</span>
             </div>
-            <p class="text-[11px] text-zinc-400 mt-1 leading-snug">1,000 Fresh Leads Every Monday</p>
+            <p class="text-[10.5px] text-zinc-400 mt-1 leading-snug">1,000 Fresh Leads Every Monday</p>
+          </button>
+
+          <button id="tier-pill-vip-daily" type="button" role="radio" aria-checked="false" data-plan-key="vip_daily_499" class="group relative text-left rounded-xl border border-amber-400/35 bg-amber-500/[0.05] hover:bg-amber-500/[0.1] px-3 py-3 transition-all cursor-pointer">
+            <span class="absolute -top-2.5 right-3 mono text-[9px] tracking-[0.12em] uppercase px-2 py-0.5 rounded-full border border-amber-400/50 bg-amber-500/20 text-amber-200 font-semibold">VIP Anchor</span>
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[12.5px] font-semibold text-amber-100">VIP Daily Sync &mdash; $499/mo</span>
+            </div>
+            <p class="text-[10.5px] text-zinc-400 mt-1 leading-snug">Daily Live Agency Pipeline Sync</p>
           </button>
         </div>
       </div>
@@ -2110,7 +2272,8 @@
   var TIER_DODO_MAP = {
     "Fast-Start 7 Ready Deals Pack": "https://checkout.dodopayments.com/buy/pdt_0Nv89yGUcx5OmA7pyu6BN?quantity=1&metadata_order_id=PORTAL-FAST19&redirect_url=https%3A%2F%2Fadsleads.vercel.app",
     "Growth Custom Scrape & Verified Pack": "https://checkout.dodopayments.com/buy/pdt_0Nv4BAwiAs9i5m7o8AKDp?quantity=1&metadata_order_id=PORTAL-GROWTH&redirect_url=https%3A%2F%2Fadsleads.vercel.app",
-    "Autopilot Weekly Fresh Leads": "https://checkout.dodopayments.com/buy/pdt_0Nv4BAz0Cz8nr1krETJwr?quantity=1&metadata_order_id=PORTAL-AUTOPILOT&redirect_url=https%3A%2F%2Fadsleads.vercel.app"
+    "Autopilot Weekly Fresh Leads": "https://checkout.dodopayments.com/buy/pdt_0Nv4BAz0Cz8nr1krETJwr?quantity=1&metadata_order_id=PORTAL-AUTOPILOT&redirect_url=https%3A%2F%2Fadsleads.vercel.app",
+    "VIP Daily Agency Sync": "https://checkout.dodopayments.com/buy/pdt_0Nv8W3YGApgz2CyCIYTGf?quantity=1&metadata_order_id=PORTAL-VIP499&redirect_url=https%3A%2F%2Fadsleads.vercel.app"
   };
   var PLAN_CATALOG = {
     fast_start_19: {
@@ -2136,13 +2299,20 @@
       price: "$199/mo",
       summary: "Weekly 1,000 fresh non-duplicate US B2B leads every Monday · All 5 Apify pipelines · SHA-256 zero overlap + P0802 Invoice",
       dodoUrl: TIER_DODO_MAP["Autopilot Weekly Fresh Leads"]
+    },
+    vip_daily_499: {
+      tier: "VIP Daily Agency Sync",
+      price: "$499/mo",
+      summary: "Daily real-time verified US B2B + Live Pain + 1-Click Drafts synced straight into your CRM · White-label priority + P0802 Invoice",
+      dodoUrl: TIER_DODO_MAP["VIP Daily Agency Sync"]
     }
   };
 
-      var PLAN_PILL_ACTIVE_CLS = 'group relative text-left rounded-xl border border-white/50 bg-white/[0.1] px-3.5 py-3 transition-all cursor-pointer shadow-[0_0_24px_rgba(255,255,255,0.08)]';
-      var PLAN_PILL_IDLE_CLS = 'group relative text-left rounded-xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.05] px-3.5 py-3 transition-all cursor-pointer';
+      var PLAN_PILL_ACTIVE_CLS = 'group relative text-left rounded-xl border border-white/50 bg-white/[0.1] px-3 py-3 transition-all cursor-pointer shadow-[0_0_24px_rgba(255,255,255,0.08)]';
+      var PLAN_PILL_IDLE_CLS = 'group relative text-left rounded-xl border border-white/10 bg-white/[0.02] hover:bg-white/[0.05] px-3 py-3 transition-all cursor-pointer';
       function resolvePlanKeyFromTier(tierName, priceText) {
         var txt = (String(tierName || '') + ' ' + String(priceText || '')).toLowerCase();
+        if (txt.indexOf('499') !== -1 || txt.indexOf('vip daily') !== -1 || txt.indexOf('agency sync') !== -1) return 'vip_daily_499';
         if (txt.indexOf('199') !== -1 || txt.indexOf('autopilot') !== -1 || txt.indexOf('weekly') !== -1) return 'autopilot';
         if (txt.indexOf('149') !== -1 || txt.indexOf('growth') !== -1 || txt.indexOf('custom') !== -1) return 'growth';
         if (/(?:^|[^0-9])19(?:[^0-9]|$)/.test(txt) || txt.indexOf('fast-start') !== -1 || txt.indexOf('fast start') !== -1 || txt.indexOf('7 ready') !== -1) return 'fast_start_19';
@@ -2470,6 +2640,10 @@
         if (!checkoutCountryHintEl) return;
         var priceTxt = (planPriceEl && planPriceEl.textContent) || '$49';
         if (countryItem && countryItem.value === 'IN') {
+          if (priceTxt.indexOf('499') !== -1) {
+            checkoutCountryHintEl.textContent = 'India Intl Cards supported \u2022 Wise INR option: ~\u20B941,600 INR (Zero Card Fee)';
+            return;
+          }
           if (priceTxt.indexOf('199') !== -1) {
             checkoutCountryHintEl.textContent = 'India Intl Cards supported \u2022 Wise INR option: ~\u20B916,600 INR (Zero Card Fee)';
             return;
@@ -2628,6 +2802,57 @@
       applyCheckoutPlanSelection(key, PLAN_CATALOG);
     });
   });
+
+  // Guided Spotlight tabs, Leak Meter & Micro-Yes Commitment interactive wiring
+  (function initGuidedPsychology() {
+    var tabButtons = document.querySelectorAll("[data-spotlight-tab]");
+    var tabPanels = document.querySelectorAll("[data-spotlight-panel]");
+    var SPOT_ON = "mono text-[11px] px-4 py-2 rounded-full bg-white text-black font-semibold cursor-pointer";
+    var SPOT_OFF = "mono text-[11px] px-4 py-2 rounded-full border border-white/15 bg-white/[0.03] text-zinc-300 hover:text-white cursor-pointer";
+    tabButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var target = btn.getAttribute("data-spotlight-tab");
+        tabButtons.forEach(function (b) {
+          var active = b.getAttribute("data-spotlight-tab") === target;
+          b.setAttribute("aria-selected", active ? "true" : "false");
+          b.className = active ? SPOT_ON : SPOT_OFF;
+        });
+        tabPanels.forEach(function (p) {
+          p.classList.toggle("hidden", p.getAttribute("data-spotlight-panel") !== target);
+        });
+      });
+    });
+
+    var leakLabel = document.getElementById("leak-amount-label");
+    var leakBtns = document.querySelectorAll("[data-leak-value]");
+    var LEAK_ON = "mono text-[10.5px] px-2.5 py-1 rounded-full bg-white text-black font-semibold cursor-pointer";
+    var LEAK_OFF = "mono text-[10.5px] px-2.5 py-1 rounded-full border border-white/20 text-zinc-300 hover:text-white cursor-pointer";
+    leakBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var val = btn.getAttribute("data-leak-value") || "~$4,800/mo";
+        if (leakLabel) leakLabel.textContent = val;
+        leakBtns.forEach(function (b) {
+          b.className = b === btn ? LEAK_ON : LEAK_OFF;
+        });
+      });
+    });
+
+    var microYesBtn = document.getElementById("micro-yes-btn");
+    var microYesConfirm = document.getElementById("micro-yes-confirm");
+    function markMicroYesComplete() {
+      if (microYesConfirm) microYesConfirm.classList.remove("hidden");
+    }
+    if (microYesBtn) {
+      microYesBtn.addEventListener("click", function () {
+        markMicroYesComplete();
+        var vaultTbody = document.getElementById("vault-tbody");
+        if (vaultTbody && vaultTbody.scrollIntoView) vaultTbody.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+    }
+    document.querySelectorAll("[data-action='filter-leads']").forEach(function (fb) {
+      fb.addEventListener("click", markMicroYesComplete);
+    });
+  })();
   function closeCheckoutModal(){
     if(checkoutModal){
       checkoutModal.classList.add("hidden");
